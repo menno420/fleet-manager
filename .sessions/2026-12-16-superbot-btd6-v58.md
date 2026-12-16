@@ -1,6 +1,6 @@
 # 2026-12-16 — superbot BTD6 data refresh to v58.1 (record only)
 
-> **Status:** `in-progress`
+> **Status:** `complete`
 
 - **📊 Model:** opus-5 · medium · docs-only
 - **📍 Venue:** cloud-container
@@ -27,3 +27,9 @@ latest BTD Mod Helper export, and make sure the AI answers correctly from it.
 The work is in superbot (sb #2470 — details in that repo's
 `.sessions/2026-12-16-btd6-data-v58-1.md`). This repo gets one thread entry in
 `docs/repos/superbot/README.md` so the next session finds it.
+
+## Outcome
+
+sb #2470 merged (`28f54a3e`) after a clean Codex pass on its pre-flip head and green CI;
+the production deploy succeeded and its boot log shows the Postgres store auto-seeded
+77 blobs to 58.1. Docs-only here; no Codex round requested for this record PR ([D-0019]).

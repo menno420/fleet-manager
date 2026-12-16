@@ -55,7 +55,7 @@ Three facts a fresh session needs that the repo will not volunteer
 
 ## Threads
 
-### Thread: BTD6 data → game v58.1 — **PR open, sb #2470** (2026-12-16)
+### Thread: BTD6 data → game v58.1 — **landed and live, sb #2470** (2026-12-16)
 
 Owner-directed live: refresh the bot's BTD6 data from the BTD Mod Helper export
 (`Btd6ModHelper/btd6-game-data`) and make the AI answer from it. `MEASURED`:
@@ -68,7 +68,11 @@ re-seeds on the `towers.json` `game_version` bump — not on the file change
 alone. Pre-existing gaps left for the owner are listed in the sb card
 `.sessions/2026-12-16-btd6-data-v58-1.md`.
 
-Next step: none beyond landing #2470. The freeze reading of this repo
+`MEASURED` after merge (`28f54a3e`): Railway deployment SUCCESS, and the boot
+log reads "BTD6 auto-seed: deployed files are a newer game version than the
+store — synced 77 blobs", with no drift warning after it.
+
+Next step: none queued; the pre-existing gaps are owner calls. The freeze reading of this repo
 ("maintenance class only") did not stop a live owner directive; this was one.
 
 ### Thread: the rebuild review — **plan written, one owner question open** (2026-09-04)
