@@ -55,6 +55,20 @@ Three facts a fresh session needs that the repo will not volunteer
 
 ## Threads
 
+### Thread: prohibited-word filter v2 — **landed and live, sb #2476** (2026-12-17)
+
+Owner-directed live (screenshot: a banned `tiktok` evaded as `Tiktoks`, and by
+editing a clean message into it). `MEASURED` fixes: plural/possessive matching,
+an `on_raw_message_edit` re-check (edited commands keep their exemption), and
+deliberate letter-stretch matching in strict mode. Per-word opt-in stem match:
+configure `fuck*` to catch `fucking`/`fucker` — blanket suffixes were rejected
+because they delete real words (`spic`→`spices`, Codex round 1). Codex: round 1
+four findings (incl. a P1 ReDoS), all fixed; round 2 clean. Deployed `ec9a83e`,
+Railway SUCCESS, cleanup cog loaded.
+
+Open owner call: whether strict (anti-evasion) mode is ON in his guild was not
+read — digit swaps like `Tikt0k` are only caught with it on (`!word` panel).
+
 ### Thread: BTD6 data → game v58.1 — **landed and live, sb #2470** (2026-12-16)
 
 Owner-directed live: refresh the bot's BTD6 data from the BTD Mod Helper export
