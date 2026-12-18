@@ -48,6 +48,15 @@ have taught the next session the wrong rule.
 
 <!-- newest entry goes directly below this line -->
 
+### 2026-12-18 — mornight-library: Day 5 + Day 6 readied in /admin; week plan; local-session prompt
+
+- **venue:** `cloud-container`
+- **agent:** claude-code
+- **touched:** mornight-library live /admin (day-06 retitled 'One Step at a Time', short draft; owner un-drafted Day 5 + Day 6)
+- **why:** Owner: keep days small, save the big letters for later in the week; singing recording not ready for Day 6
+- **state left:** Days 1-6 live and opened. Day 7 (Sat 19 Dec 00:00 UTC) draft with artwork placeholder. secret-window + secret-spell still drafts (CRESCENT blocked). Singing letter parked in docs/ideas/letter-drafts-2026-12-12.md
+- **next:** Owner local session: Day 7 before 00:00 UTC 19 Dec, then the secrets chain and the week plan
+
 ### 2026-08-28 — Laptop: instant file search wired and Start-menu web search disabled
 
 - **venue:** `local-desktop`
