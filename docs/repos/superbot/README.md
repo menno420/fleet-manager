@@ -55,6 +55,23 @@ Three facts a fresh session needs that the repo will not volunteer
 
 ## Threads
 
+### Thread: AI persona — playful, length-matched — **landed and live, sb #2477** (2026-12-19)
+
+Owner-directed live: replies were long and monotone; make the AI fun to chat with,
+play along with jokes, do innocent prank requests ("repeat this word 100 times"),
+keep abuse guardrails. `MEASURED`: `_BOT_AI_POLICY` in
+`disbot/services/ai_instruction_service.py` went from "helpful, terse, factual" to a
+witty server regular, with three new rules: tone and length match the message, play
+along / do harmless pranks in one message under ~1800 chars, and decline harassment,
+slurs, sexual content, doxxing, threats/self-harm, staff impersonation and channel
+floods. `_SYSTEM_SAFETY` and BTD6 grounding are unchanged; replies already send with
+`AllowedMentions.none()`. Codex round 1 clean; GitHub deployment status for
+`9241843` is `success`.
+
+Open: live tone not yet tried in Discord. The container's `RAILWAY_API_KEY` answered
+"Not Authorized" on 2026-12-19 (even `me`), so the deploy was read from GitHub's
+deployment status instead; the 2026-12-16/17 threads read Railway directly.
+
 ### Thread: prohibited-word filter v2 — **landed and live, sb #2476** (2026-12-17)
 
 Owner-directed live (screenshot: a banned `tiktok` evaded as `Tiktoks`, and by
