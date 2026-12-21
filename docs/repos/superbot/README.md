@@ -55,6 +55,37 @@ Three facts a fresh session needs that the repo will not volunteer
 
 ## Threads
 
+### Thread: fresh-server test fixes (ChatGPT, 2026-12-20) — **4 batches landed and live, sb #2482–#2485** (2026-12-21)
+
+Owner-directed, unattended overnight. ChatGPT tested the bot end to end in the fresh server
+"SuperBot Test 2026-12-20". Each finding was traced in code (and, where possible, in production
+logs) before it was fixed. `MEASURED` for each batch: one PR with regression tests, merged on green
+CI, then the Railway deploy read directly, SUCCESS with every cog loaded and no tracebacks, before
+the next merge.
+
+- **sb #2482 — privacy** (deploy `55ca8542`): message edit/delete logs redact content that the log
+  channel's audience can't already see; the bot's own command-cleanup deletes are no longer logged;
+  log channels the bot creates are staff-only; a public log channel gets a warning.
+- **sb #2483 — AI** (`cf7d8911`): natural-language replies no longer fire on prefix commands, in
+  counting/word-chain channels or in open tickets; the default provider is stored as "inherit"
+  rather than pinned; `!ai status` reports the provider that actually answers; the ticket-offer
+  wording no longer claims a ticket exists before the button is pressed.
+- **sb #2484 — broken commands** (`e25d5c21`): Dex button (an empty select value caused HTTP 400,
+  plus an invariant test across all views); bare `!deathmatch` opens the panel; new farms no longer
+  stay at 0 eggs forever (worse than reported); `!help <group sub>` works; `!economy`, `!counting`
+  and `!wordchain` aliases; `!setupstatus`.
+- **sb #2485 — setup consistency** (`d3288678`): one shared "N of 6 essentials" count across Check
+  my setup, Server Management and `/setup-status` (the help desk now counts); duplicate moderation
+  and role-change log entries deduplicated; voice channels allowed in the counter picker; a "Create a
+  Staff role" button.
+
+Not reproducible: the bot-duel "This interaction failed". Codex reached its usage limit after #2483's
+first round; #2483–#2485 were verified with the free-key Gemini route instead, and the residue is
+disclosed on each PR. Open: whether to migrate `ai_guild_policy` rows already pinned to
+`deterministic`; the test server's existing public log channels were warned about, not changed;
+SuperBot's own bans may still show a third audit entry (unverified); the farm clock-start SQL is
+unit-tested only. Full record: superbot `.sessions/2026-12-20-test-report-b{1..4}-*.md`.
+
 ### Thread: AI persona — playful, length-matched — **landed and live, sb #2477** (2026-12-19)
 
 Owner-directed live: replies were long and monotone; make the AI fun to chat with,
