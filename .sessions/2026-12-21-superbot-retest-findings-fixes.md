@@ -63,3 +63,10 @@ how this line of superbot sessions has carried owner asks.
 
 Four superbot PRs merged and live. This record is fm #1063. Records-only: no Codex round ([D-0019] as amended
 2026-09-02); flips on `python3 bootstrap.py check --strict` exit 0.
+
+## Addendum (same session, after fm #1063)
+
+Owner, live, with a screenshot: every level-up posted twice. Fixed in sb #2493: one message, in
+the level-up channel if one is set, otherwise the economy log. Merge `4cbf066`. Railway deploy
+`cdb9b252`: SUCCESS, 60 cogs, no errors. Codex was clean on round 1. The superbot thread is
+updated. This was an extra PR because the owner's ask came after fm #1063 had already landed.
