@@ -2,7 +2,8 @@
 
 > **Status:** `living-ledger`
 
-> **Live, added 2026-12-21 (fifth):**
+> **Added 2026-12-21 (fifth), consumed the same day** by the session that landed sb #2501, #2502 and
+> #2503:
 > [`2026-12-21-superbot-live-test-3-fixes-continuation.md`](2026-12-21-superbot-live-test-3-fixes-continuation.md) —
 > continuation prompt for the Claude session that fixes ChatGPT's third live test of SuperBot
 > (after sb #2495–#2500): ticket transcript audience, #proof permission restore, uwulock off

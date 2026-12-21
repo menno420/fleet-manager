@@ -56,9 +56,10 @@ Master handover + priority order: [PROJECT-CLOSEOUT.md](PROJECT-CLOSEOUT.md) §3
 > the same day — see their notes). Answers given in the sitting come back here
 > as entry updates; the agenda feeds this queue, it does not replace it.
 
-- **`OQ-SUPERBOT-LIVE-PICKS` 🟡 OPEN — five small calls on the live bot; none
+- **`OQ-SUPERBOT-LIVE-PICKS` 🟡 OPEN — six small calls on the live bot; none
   blocks anything, each has a default already in effect.** (added 2026-12-21,
-  the swear jar / uwulock v2 session.) Full context:
+  the swear jar / uwulock v2 session; updated the same day after the third
+  live test: (E) is done, (F) and (G) are new.) Full context:
   [`repos/superbot/README.md`](repos/superbot/README.md), the thread *"state
   review, swear jar, uwulock v2"* and the re-test thread below it.
   - **WHAT:** (A) **Which feature next?** Giveaways were picked and are live
@@ -69,19 +70,23 @@ Master handover + priority order: [PROJECT-CLOSEOUT.md](PROJECT-CLOSEOUT.md) §3
     pinned to `deterministic` over to "follow the bot"? (D) Keep or overrule the
     defaults chosen here: the jar's own counting-only word list with a fine of
     0; the server lock exempting anyone with Manage Messages; 5 relays per 5
-    seconds per channel; giveaways granting `#proof` for 60 minutes. (E) Should
-    `+prize`/`-prize` keep staff-role overwrites on `#proof` instead of
-    replacing the channel's overwrites wholesale, as they always have?
+    seconds per channel; giveaways granting `#proof` for 60 minutes. (E) ~~Should
+    `+prize`/`-prize` keep `#proof`'s own permissions?~~ **Done, sb #2501:** they
+    come back exactly as they were. (F) Switching uwulock off: **end** the locks
+    that are running, or pause them until it is switched on again? (G) A ticket
+    transcript channel everyone can read: **allow it after a second click**, or
+    refuse it?
   - **WHERE / HOW:** say it in any superbot session (*"build giveaways"*,
-    *"relabel"*, *"keep the defaults"*).
+    *"relabel"*, *"pause the locks"*, *"keep the defaults"*).
   - **WHY-IT-MATTERS / UNBLOCKS:** (A) is the next build. (B) and (C) close two
     re-test findings.
-  - **VERIFIED-NEEDED:** none of these five needs a check from you. Separately,
+  - **VERIFIED-NEEDED:** none of these needs a check from you. Separately,
     the units are only certified by your own walkthrough: turn on the swear jar
     and uwulock in a server and try `/uwulock server start`; turn on giveaways
     and run a one-minute `/giveaway start 1m Test`.
   - *Default if unanswered:* nothing new is built, (B) and (C) stay as they
-    are, the defaults in (D) stand, and (E) stays as it is.
+    are, the defaults in (D) stand, (F) ends them and (G) allows it after a
+    second click.
 
 - **`OQ-SUPERBOT-SUCCESSOR-SCOPE` 🟡 OPEN — one question decides the successor's
   size; the other five have defaults the work can proceed under.** (added
