@@ -33,3 +33,10 @@ Merged on green CI. Railway deploy `1b15706d`: SUCCESS, 60 cogs loaded, no trace
 clean on a9acae9 and on the final head 491129d. Open: whether production's OpenAI key may call
 moderation. The owner can settle that with the 🔎 button in Discord. This record PR is docs-only,
 so no Codex round ([D-0019]).
+
+## Correction (same session, after merge)
+
+The Outcome's open question is answered: production's key is the same key as the container's
+(sha256 compare, value never printed), and moderation returns `403` for text and image input.
+The thread entry in `docs/repos/superbot/README.md` now says so; the earlier line calling the
+production key "a separate value" was wrong.
