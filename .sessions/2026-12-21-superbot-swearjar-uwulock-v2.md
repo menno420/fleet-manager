@@ -1,6 +1,6 @@
 # 2026-12-21 — superbot state review, swear jar, uwulock v2 (record only)
 
-> **Status:** `in-progress`
+> **Status:** `complete`
 
 - **📊 Model:** opus-5 · high · docs-only
 - **📍 Venue:** cloud-container
