@@ -55,6 +55,67 @@ Three facts a fresh session needs that the repo will not volunteer
 
 ## Threads
 
+### Thread: re-test findings fixed — **4 batches landed and live, sb #2489–#2492** (2026-12-21)
+
+ChatGPT's re-test in "SuperBot Test 2026-12-21" was fixed in four batches, roles first. The
+owner's words: *"it will be very easy and intuitive to create and manage roles … and how easily all
+settings can be found"*. `MEASURED` for each batch: one PR with regression tests, the full
+superbot gate (`check_quality.py --full`, `check_architecture.py --mode strict`) exit 0 before
+each push, Codex clean on the head that flipped, merged on green, and the Railway deploy read
+directly before the next merge. Every deploy was SUCCESS with 60 cogs loaded, "Logged in", and no
+tracebacks or errors.
+
+- **sb #2489 — roles** (deploy `f61fc45c`):
+  - The server owner is exempt from the actor-hierarchy check, never from the bot's. The root
+    cause was that a role-less owner's top role counted as @everyone.
+  - Pickers say how many roles they left out, why, and the fix.
+  - Role Hub gains **🧾 Self-Roles** and **⏳ Temp Roles**, a button-only temporary grant.
+    `!rolemenu` opens the builder.
+  - Re-granting a role supersedes its pending expiry.
+  - An XP+time role's day rule now applies.
+  - Diagnostics counts only real time roles.
+  - Also: `!help assignroles` works; the delete confirmation drops its buttons; the command
+    message is no longer offered as a reaction-role target.
+- **sb #2490 — settings and logging** (deploy `49483cd2`):
+  - A log slot set to a channel @everyone can read is warned about at save time, on the Settings
+    page and in Missing channels & roles.
+  - Raw paths, reprs and internal words are gone from owner settings screens.
+  - Cleanup → **Prohibited words** panel; Community names the Starboard; the cleanup line says
+    "(not set — uses the mod channel)".
+- **sb #2491 — AI** (deploy `197e3b74`):
+  - `!ai status`, readiness and Settings name the one provider replies use and its origin.
+    Production routes chat through `AI_ROUTING_GENERAL_NL_ANSWER` (variable names read only), and
+    that route was being labelled "bot default". Labels only; routing is unchanged.
+  - The BTD6 "I held it back" was not a routing regression. The 09:50:38Z log shows the
+    faithfulness guard blocking the model's answer twice: it named Dart Monkey and Monkey Ace and
+    gave figures outside the data. Such a blocked answer to the degree-100 question now floors to
+    a code-built mechanics answer from `paragon_math`.
+- **sb #2492 — small items** (deploy `f63ed5d3`):
+  - A real command in the counting channel is no longer deleted and logged as a wrong count.
+  - Word Chain states its rule before you submit, and the manager refreshes after a create.
+  - Setup step 7 starts with the moderator role saved in step 3.
+  - `/setup-status` uses plain words.
+  - Codex round 1 found two real P2s, both fixed: an ephemeral panel couldn't refresh through
+    the channel endpoint, and Essential Setup shares the session states, so the labels are now
+    neutral. Round 2 was clean.
+
+Not changed, on purpose:
+- image moderation's `403` is the owner's, on platform.openai.com;
+- `!rpssettings`, `channel` and thread slots stay out of Settings.
+
+The context-menu "Target message id specified is invalid" was judged a Discord client error on an
+unacknowledged message ID (`REASONED`, no code change).
+
+**Open, owner's call:**
+- Report #4: moderation deletes are still copied into the activity log. Relabel them "Removed by
+  automod: <reason>", or leave them out entirely?
+- Should `ai_guild_policy` rows already pinned to `deterministic` be migrated to "follow the bot"?
+  Readiness already flags such a pin as an error with the fix.
+
+Next: a ChatGPT re-check in the same server. Paste-ready prompt:
+[`docs/prompts/2026-12-22-superbot-retest-chatgpt.md`](../../prompts/2026-12-22-superbot-retest-chatgpt.md).
+The per-batch re-check steps are in superbot's `.sessions/2026-12-21-retest-b{1-roles,2-settings,3-ai,4-small}.md`.
+
 ### Thread: tickets fail closed; image moderation actually activates — **landed and live, sb #2488** (2026-12-21)
 
 Owner, live: *"find out if the tickets work easily and also the image automod, it should be

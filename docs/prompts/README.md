@@ -2,12 +2,17 @@
 
 > **Status:** `living-ledger`
 
-> **Live, added 2026-12-21 (second):**
+> **Live, added 2026-12-21 (third):**
+> [`2026-12-22-superbot-retest-chatgpt.md`](2026-12-22-superbot-retest-chatgpt.md) — ChatGPT
+> re-check of SuperBot in the same 2026-12-21 server after sb #2489–#2492 (roles, settings and
+> logging, AI labels and the paragon answer, counting / Word Chain / setup).
+>
+> **Added 2026-12-21 (second), consumed the same day** by the session that landed sb #2489–#2492:
 > [`2026-12-22-superbot-retest-findings-continuation.md`](2026-12-22-superbot-retest-findings-continuation.md) —
 > continuation prompt for the Claude session that fixes ChatGPT's 2026-12-21 re-test findings
 > (roles first, then settings/logging).
 >
-> **Live, added 2026-12-21:**
+> **Added 2026-12-21, consumed the same day** by ChatGPT's re-test:
 > [`2026-12-21-superbot-retest-chatgpt.md`](2026-12-21-superbot-retest-chatgpt.md) — ChatGPT
 > re-test of SuperBot in a fresh Discord server after sb #2482–#2488 (roles, settings
 > findability, the fix re-check).
