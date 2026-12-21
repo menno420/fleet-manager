@@ -2,7 +2,13 @@
 
 > **Status:** `living-ledger`
 
-> **Live, added 2026-12-21 (fourth):**
+> **Live, added 2026-12-21 (fifth):**
+> [`2026-12-21-superbot-live-test-3-fixes-continuation.md`](2026-12-21-superbot-live-test-3-fixes-continuation.md) —
+> continuation prompt for the Claude session that fixes ChatGPT's third live test of SuperBot
+> (after sb #2495–#2500): ticket transcript audience, #proof permission restore, uwulock off
+> switch, then the configuration-consistency findings. The owner pastes ChatGPT's report with it.
+>
+> **Added 2026-12-21 (fourth), consumed the same day** by the session that landed sb #2495–#2500:
 > [`2026-12-21-superbot-review-swearjar-uwulock-styles-continuation.md`](2026-12-21-superbot-review-swearjar-uwulock-styles-continuation.md) —
 > continuation prompt for the Claude session that reviews live SuperBot after sb #2494, adds a
 > swear jar, and extends uwulock to a whole-server lock and other speech styles (pirate, gangster).

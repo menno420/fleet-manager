@@ -161,6 +161,13 @@ status, cogs loaded, the login, errors, warnings grouped, and migrations applied
 - The server lock exempts anyone with Manage Messages.
 - The burst budget is 5 per 5 seconds per channel.
 
+**Next (handed off 2026-12-21):** ChatGPT's third live test (against `a610346`, the live deploy)
+found 4 fails and 5 partials. Continuation prompt:
+[`docs/prompts/2026-12-21-superbot-live-test-3-fixes-continuation.md`](../../prompts/2026-12-21-superbot-live-test-3-fixes-continuation.md).
+Its code pre-triage confirmed two root causes. The uwulock stage never reads the on/off setting,
+so switching uwulock off doesn't stop locks that are already active. The 420 easter egg matches
+inside "menno420".
+
 **Still open, owner's call:**
 - The two questions from the re-test thread below (automod deletes in the activity log; migrating
   `ai_guild_policy` rows pinned to `deterministic`).
