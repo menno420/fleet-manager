@@ -81,9 +81,12 @@ fixed:
 
 It is not switched on for any server, because it sends member images to OpenAI.
 
-`UNVERIFIED`: whether production's OpenAI key may call moderation. This container's key is valid
-(`/v1/models` 200) but gets `403` from moderation, and production's key is a separate value. The
-🔎 button answers it in one click.
+`MEASURED` 2026-12-21, after the merge: production's `OPENAI_API_KEY` (read from Railway, compared
+by sha256, never printed) is the **same key** as this container's. It is valid (`/v1/models` 200)
+but gets `403` from the moderation endpoint for both text and image input. So image moderation
+**cannot scan on the live bot** until moderation access is enabled for that key on
+platform.openai.com (or the key is replaced and Railway's `OPENAI_API_KEY` updated). Switching it
+on before that shows "Active" and blocks nothing; the 🔎 button reports the 403. Owner-only.
 
 ### Thread: `!settings` reaches every setting; reaction roles without a message ID — **landed and live, sb #2486 + #2487** (2026-12-21)
 
