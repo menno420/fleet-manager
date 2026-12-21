@@ -1,6 +1,6 @@
 # 2026-12-21 — superbot: re-test findings fixed in four batches (record)
 
-> **Status:** `in-progress`
+> **Status:** `complete`
 
 - **📊 Model:** opus-5 · high · runtime bugfix
 - **📍 Venue:** cloud-container
@@ -61,5 +61,5 @@ how this line of superbot sessions has carried owner asks.
 
 ## Outcome
 
-Four superbot PRs merged and live. Records-only PR here: no Codex round ([D-0019] as amended
+Four superbot PRs merged and live. This record is fm #1063. Records-only: no Codex round ([D-0019] as amended
 2026-09-02); flips on `python3 bootstrap.py check --strict` exit 0.
