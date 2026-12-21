@@ -55,6 +55,87 @@ Three facts a fresh session needs that the repo will not volunteer
 
 ## Threads
 
+### Thread: state review, swear jar, uwulock v2 — **4 PRs landed and live, sb #2495–#2498** (2026-12-21)
+
+Owner, live: *"review the current state of the bot and also see if we can add some different
+features like the swear jar, and to update the uwu lock so that it can lock a whole server and
+also lock people to different kinds of things, like for example make people talk like pirates or
+gangsters"*. Each merge's Railway deploy was read through GraphQL before the next `disbot/` merge:
+status, cogs loaded, the login, errors, warnings grouped, and migrations applied.
+
+- **The review** (`MEASURED`, deploy `12a5a220` and the deploys before it):
+  - The bot is healthy. The real defect was in warnings, not errors: deploy `cdb9b252` logged
+    **78 ×** `access_projection: routing axis raised … value out of int32 range`.
+  - Guild `1403818012812775506` has `governance.moderator_role` / `trusted_role` stored as
+    *channel* bindings (`config_arbitration: binding kind drift`). That is data in that server, the
+    owner's to fix in `!settings`; no code was changed.
+  - "Unhandled interaction prefix" after restarts is expected residue (clicks on panels opened
+    before the restart).
+  - BTD6 ingestion back-offs come from the upstream NK feed. They showed as `unexpected_fetch_error`
+    in the earlier deploys and as `parse_exception` (races, bosses) in this session's three deploys,
+    and are retried by design.
+  - All 38 of 38 unit files in `docs/planning/feature-completion/units/` on main after these merges
+    (37 before the swear jar added one) read "◐ assessed". None is certified: a live walkthrough and
+    the owner's ✔ are pending for every one.
+- **sb #2495 — routing lookups with real snowflakes.** `COALESCE($3, -1)` made PostgreSQL type the
+  argument int4. Every channel- or category-scope routing lookup raised, and a per-channel cog toggle
+  was never read back. The fix casts `$3::bigint`. A second bug in the same path: the setup
+  preflight called `is_cog_enabled` positionally (a hidden `TypeError`). Codex P2 on round 1 found
+  that the preflight also decoded the wrong draft fields; both are fixed. Merge `55e72c9`; deploy
+  `92543f57` SUCCESS, 60 cogs, 0 errors, **zero** int32 warnings.
+- **sb #2496 — swear jar, a new subsystem, off by default** (`!settings` → Community → Swear jar).
+  - It counts swears per member with the prohibited-word filter's own matcher: leetspeak, stretched
+    and spaced letters.
+  - The word list is **separate and counting-only**: 25 common swears and no slurs, plus up to 50
+    words a server adds. It is not the prohibited list, so the jar never moderates.
+  - An optional coin fine (default 0) is capped at the balance and taken in the same transaction as
+    the tally. A 🫙 reaction is optional too.
+  - Commands: `/swearjar show|reset`, `!swearjar [reset]`.
+  - Counts only, never text, so it can post anywhere.
+  - Codex round 1 found 3 × P2. Overlapping words counted twice: fixed. Fine and tally not atomic:
+    fixed, with a real-Postgres rollback test. The third, a mixed plain-and-spaced spelling counting
+    once, was **disclosed, not fixed**: it only ever counts low.
+  - Merge `bb570bd`; deploy `b7548397` SUCCESS, **61** cogs, 0 errors, `Applied migration 106`.
+- **sb #2497 — uwulock speech styles**: uwu (default), **pirate**, **gangster**.
+  - Gangster is the 1930s movie-mobster register (dough, the coppers, "See?"). It is slang only and
+    never respells a real accent; a test pins that.
+  - `/uwulock add … [style]`, plus a `default_style` setting. All three styles share uwu's
+    protected-span skeleton, and uwu output is byte-identical to v1.
+  - Migration 107 adds `style DEFAULT 'uwu'`, so every v1 lock keeps working.
+  - Codex was **clean on round 1**. Merge `05736a9`; deploy `46d6d925` SUCCESS, 61 cogs, 0 errors,
+    `Applied migration 107`.
+- **sb #2498 — whole-server lock**: `/uwulock server start [minutes] [style]` and `stop`,
+  `!uwulock server [stop]`. They need **Manage Server and Manage Messages**, because Discord
+  shows `/uwulock` only to Manage Messages holders.
+  - Staff (Manage Messages), bots, and anyone whose permissions can't be read are exempt. A member's
+    own lock wins.
+  - A per-channel burst budget (5 relays / 5 s) leaves messages as written in a busy channel.
+  - The recap names no one and pings no one.
+  - It is one row under user id 0, so there is no migration, and it doesn't count toward the member
+    limit.
+  - Codex round 1 found 2 × P2, both fixed with tests: Manage-Server-only staff couldn't see the
+    subgroup (hence both permissions), and declined messages spent budget slots.
+  - Merge `6fc2138`; deploy `5e2af518` SUCCESS, 61 cogs, 0 errors. Auto-sync added
+    `uwulock server`, `uwulock server start` and `uwulock server stop`.
+- **Slash sync**: auto-sync compares command *paths* only, by design. sb #2497's new `style` option
+  on `/uwulock add` was therefore skipped at deploy `46d6d925` ("already in sync"). sb #2498's deploy
+  then ran a full `tree.sync()`, which uploads the whole tree, so the option should be live from
+  16:17Z (`REASONED`: Discord's registered commands were not fetched from here). Before that, only
+  `!uwulock add … [style]` took a style. If `/uwulock add` shows no `style` choice, run `!syncslash`.
+
+**Decided here — the owner may overrule:**
+- The jar uses its own counting-only list, not the prohibited list, and the fine defaults to 0.
+- The server lock exempts anyone with Manage Messages.
+- The burst budget is 5 per 5 seconds per channel.
+
+**Still open, owner's call:**
+- The two questions from the re-test thread below (automod deletes in the activity log; migrating
+  `ai_guild_policy` rows pinned to `deterministic`).
+- Which feature comes next. Ranked, none of which superbot has today: **giveaways** (button entry,
+  timed draw), **AFK** (auto-reply when mentioned), **birthdays**, **autoresponders**. **Snipe**
+  (the last deleted message) needs a channel-audience rule first.
+- The owner's live walkthrough of each new subsystem, the step that certifies a unit.
+
 ### Thread: re-test findings fixed — **4 batches landed and live, sb #2489–#2492** (2026-12-21)
 
 ChatGPT's re-test in "SuperBot Test 2026-12-21" was fixed in four batches, roles first. The
