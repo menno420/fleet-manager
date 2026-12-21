@@ -88,6 +88,10 @@ but gets `403` from the moderation endpoint for both text and image input. So im
 platform.openai.com (or the key is replaced and Railway's `OPENAI_API_KEY` updated). Switching it
 on before that shows "Active" and blocks nothing; the 🔎 button reports the 403. Owner-only.
 
+Next: a ChatGPT re-test in a fresh server — roles, settings findability, and a re-check of every
+fix from sb #2482–#2488. Paste-ready prompt:
+[`docs/prompts/2026-12-21-superbot-retest-chatgpt.md`](../../prompts/2026-12-21-superbot-retest-chatgpt.md).
+
 ### Thread: `!settings` reaches every setting; reaction roles without a message ID — **landed and live, sb #2486 + #2487** (2026-12-21)
 
 Owner, live: settings were reachable only through one path each, and "`settings` itself did not

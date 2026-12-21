@@ -2,6 +2,11 @@
 
 > **Status:** `living-ledger`
 
+> **Live, added 2026-12-21:**
+> [`2026-12-21-superbot-retest-chatgpt.md`](2026-12-21-superbot-retest-chatgpt.md) — ChatGPT
+> re-test of SuperBot in a fresh Discord server after sb #2482–#2488 (roles, settings
+> findability, the fix re-check).
+>
 > **Eight files here are LIVE, not part of the historical ledger below.** A
 > ninth was added 2026-09-04 and **consumed the same hour**:
 > [`2026-09-04-spider-bot-ai-ops-continuation.md`](2026-09-04-spider-bot-ai-ops-continuation.md),
