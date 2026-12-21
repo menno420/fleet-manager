@@ -2,6 +2,11 @@
 
 > **Status:** `living-ledger`
 
+> **Live, added 2026-12-21 (fourth):**
+> [`2026-12-21-superbot-review-swearjar-uwulock-styles-continuation.md`](2026-12-21-superbot-review-swearjar-uwulock-styles-continuation.md) —
+> continuation prompt for the Claude session that reviews live SuperBot after sb #2494, adds a
+> swear jar, and extends uwulock to a whole-server lock and other speech styles (pirate, gangster).
+>
 > **Live, added 2026-12-21 (third):**
 > [`2026-12-22-superbot-retest-chatgpt.md`](2026-12-22-superbot-retest-chatgpt.md) — ChatGPT
 > re-check of SuperBot in the same 2026-12-21 server after sb #2489–#2492 (roles, settings and

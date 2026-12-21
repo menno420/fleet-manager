@@ -80,3 +80,12 @@ The owner asked what the "greed" bot does and how to replicate it, then said *"y
 - No round 3, by the owner's word. The superbot thread is updated.
 - This is an extra fleet-manager PR because the ask came after fm #1064 had landed.
 
+## Addendum 3 (same session, after fm #1065)
+
+The owner asked for a continuation prompt. The next session reviews the live bot, adds a swear jar, and
+extends uwulock to a whole-server lock and other speech styles (pirate, gangster).
+- Written with `continuation-prompt` + `prompt-preflight` at superbot `86b44aa` (open PRs: 13, all
+  dependabot) and fm `a64f0f6`.
+- `docs/prompts/2026-12-21-superbot-review-swearjar-uwulock-styles-continuation.md`.
+- It carries the greed research that lived only in chat; the design notes in it are labelled inference.
+- This is an extra fleet-manager PR because the ask came after fm #1065 had landed.
