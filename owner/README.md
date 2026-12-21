@@ -6,7 +6,7 @@
 > what needs your attention was spread across several surfaces you had to
 > already know about; it is swept from them so it cannot go stale.
 >
-> generated-at 2026-12-21T16:25:35Z
+> generated-at 2026-12-21T17:59:58Z
 
 **What is here:** things only you can decide · questions written for you ·
 documents waiting for your own words · piles that need triage. **What is
@@ -39,7 +39,7 @@ own WHAT / WHERE / WHY-IT-MATTERS / UNBLOCKS.
 
 **Open (40)**
 
-- **`OQ-SUPERBOT-LIVE-PICKS`** — 🟡 OPEN — four small calls on the live bot; none
+- **`OQ-SUPERBOT-LIVE-PICKS`** — 🟡 OPEN — five small calls on the live bot; none
 - **`OQ-SUPERBOT-SUCCESSOR-SCOPE`** — 🟡 OPEN — one question decides the successor's
 - **`OQ-SUPERBOT-NEXT-GATEWAY-LEG`** — 🟡 OPEN — the one leg of verdict gap 1 a session could not run: connect the test app once and read what Discord
 - **`OQ-INTENT-WRITE-UP`** — write your intent, against the questions prepared for

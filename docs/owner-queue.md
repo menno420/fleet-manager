@@ -56,28 +56,32 @@ Master handover + priority order: [PROJECT-CLOSEOUT.md](PROJECT-CLOSEOUT.md) §3
 > the same day — see their notes). Answers given in the sitting come back here
 > as entry updates; the agenda feeds this queue, it does not replace it.
 
-- **`OQ-SUPERBOT-LIVE-PICKS` 🟡 OPEN — four small calls on the live bot; none
+- **`OQ-SUPERBOT-LIVE-PICKS` 🟡 OPEN — five small calls on the live bot; none
   blocks anything, each has a default already in effect.** (added 2026-12-21,
   the swear jar / uwulock v2 session.) Full context:
   [`repos/superbot/README.md`](repos/superbot/README.md), the thread *"state
   review, swear jar, uwulock v2"* and the re-test thread below it.
-  - **WHAT:** (A) **Which feature next?** Ranked: giveaways, AFK,
-    birthdays, autoresponders. Snipe needs a channel-audience rule first.
+  - **WHAT:** (A) **Which feature next?** Giveaways were picked and are live
+    (sb #2499). Still ranked: AFK, birthdays, autoresponders. Snipe needs a
+    channel-audience rule first.
     (B) Automod deletes in the activity log: relabel them *"Removed by automod:
     <reason>"*, or leave them out? (C) Migrate `ai_guild_policy` rows already
     pinned to `deterministic` over to "follow the bot"? (D) Keep or overrule the
     defaults chosen here: the jar's own counting-only word list with a fine of
     0; the server lock exempting anyone with Manage Messages; 5 relays per 5
-    seconds per channel.
+    seconds per channel; giveaways granting `#proof` for 60 minutes. (E) Should
+    `+prize`/`-prize` keep staff-role overwrites on `#proof` instead of
+    replacing the channel's overwrites wholesale, as they always have?
   - **WHERE / HOW:** say it in any superbot session (*"build giveaways"*,
     *"relabel"*, *"keep the defaults"*).
   - **WHY-IT-MATTERS / UNBLOCKS:** (A) is the next build. (B) and (C) close two
     re-test findings.
-  - **VERIFIED-NEEDED:** none of these four needs a check from you. Separately,
+  - **VERIFIED-NEEDED:** none of these five needs a check from you. Separately,
     the units are only certified by your own walkthrough: turn on the swear jar
-    and uwulock in a server and try `/uwulock server start`.
+    and uwulock in a server and try `/uwulock server start`; turn on giveaways
+    and run a one-minute `/giveaway start 1m Test`.
   - *Default if unanswered:* nothing new is built, (B) and (C) stay as they
-    are, and the defaults in (D) stand.
+    are, the defaults in (D) stand, and (E) stays as it is.
 
 - **`OQ-SUPERBOT-SUCCESSOR-SCOPE` 🟡 OPEN — one question decides the successor's
   size; the other five have defaults the work can proceed under.** (added
