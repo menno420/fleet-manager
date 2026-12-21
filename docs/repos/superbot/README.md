@@ -124,6 +124,9 @@ tracebacks or errors.
     answer 403 to the fetcher.
   - Still the owner's to do: turn it on in a server and try it. A live walkthrough is pending in the
     completion cert.
+  - Next, at the owner's ask (*"…lock a whole server and also lock people to different kinds of
+    things, like … pirates or gangsters"*, plus a swear jar): paste-ready prompt
+    [`docs/prompts/2026-12-21-superbot-review-swearjar-uwulock-styles-continuation.md`](../../prompts/2026-12-21-superbot-review-swearjar-uwulock-styles-continuation.md).
 
 Not changed, on purpose:
 - image moderation's `403` is the owner's, on platform.openai.com;
