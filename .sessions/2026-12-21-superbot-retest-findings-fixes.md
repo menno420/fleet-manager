@@ -70,3 +70,13 @@ Owner, live, with a screenshot: every level-up posted twice. Fixed in sb #2493: 
 the level-up channel if one is set, otherwise the economy log. Merge `4cbf066`. Railway deploy
 `cdb9b252`: SUCCESS, 60 cogs, no errors. Codex was clean on round 1. The superbot thread is
 updated. This was an extra PR because the owner's ask came after fm #1063 had already landed.
+
+## Addendum 2 (same session, after fm #1064)
+
+The owner asked what the "greed" bot does and how to replicate it, then said *"yes, build uwulock"*.
+- Built as sb #2494, merge `86b44aa`. Railway deploy `12a5a220`: SUCCESS, 61 cogs, 0 errors, migration 105 applied,
+  slash commands synced.
+- Codex: round 1 found 4 × P2; round 2 found P1 + P2. All were fixed with regression tests.
+- No round 3, by the owner's word. The superbot thread is updated.
+- This is an extra fleet-manager PR because the ask came after fm #1064 had landed.
+

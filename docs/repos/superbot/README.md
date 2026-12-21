@@ -105,6 +105,26 @@ tracebacks or errors.
   there is one message: the level-up channel if set, else the economy log, else chat (only when
   neither is set). Codex was clean on round 1.
 
+- **sb #2494 — uwulock, a new subsystem** (owner, live, after a screenshot of another bot called
+  "greed": *"yes, build uwulock"*). Merge `86b44aa`; deploy `12a5a220` SUCCESS, 61 cogs, 0 errors.
+  The boot log shows `Applied migration 105: uwulock locks`, and auto-sync added `/uwulock add|list|remove` plus the
+  **Uwulock** member menu.
+  - Staff lock a member for N minutes (default 10). The locked member's messages are reposted in uwu speak under their
+    name through a channel webhook: the send happens first, the delete second, and there are no pings.
+  - The member can't lift their own lock.
+  - A recap (time, message count, most unhinged line) posts in the lock's channel when the lock ends.
+  - It is **off by default**: `!settings` → Uwulock turns it on and sets the default length and the lock limit.
+  - Codex round 1 found 4 × P2, all fixed: truncation lost text, the recap could ping @everyone, the
+    limit could be raced, and boot recovery wasn't retried. Round 2 found a **P1**: a line written in a
+    private channel could be quoted in the public recap. It also found a P2 (unlock forgot the lock
+    before the database delete). Both are fixed, each with a regression test.
+  - No round 3, by the owner's word (*"If it's not super important don't request another round"*). A
+    free-key Gemini check of the round-2 fixes returned 503 three times and did not run.
+  - What greed is was researched from listings and search excerpts only: greed.best and top.gg
+    answer 403 to the fetcher.
+  - Still the owner's to do: turn it on in a server and try it. A live walkthrough is pending in the
+    completion cert.
+
 Not changed, on purpose:
 - image moderation's `403` is the owner's, on platform.openai.com;
 - `!rpssettings`, `channel` and thread slots stay out of Settings.
