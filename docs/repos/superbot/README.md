@@ -55,6 +55,36 @@ Three facts a fresh session needs that the repo will not volunteer
 
 ## Threads
 
+### Thread: tickets fail closed; image moderation actually activates — **landed and live, sb #2488** (2026-12-21)
+
+Owner, live: *"find out if the tickets work easily and also the image automod, it should be
+activated properly"*. `MEASURED`: merged on green CI. Railway deploy `1b15706d` read directly:
+SUCCESS, 60 cogs loaded, no tracebacks. Codex was clean on round 1 and on the final head.
+
+**Tickets.** The setup flow is easy (`!ticketsetup` panel, `/setup` step). One real privacy bug was
+fixed:
+- Opening a ticket used to create the channel and make it private in a second step. If that step
+  failed, the code logged and carried on, so the ticket stayed visible to the category's audience.
+  It now deletes the channel and names the missing permissions.
+- `!ticket add` on someone who already has access says so.
+- `!ticket remove` refuses the opener.
+- `!ticketpanel` refuses before setup.
+
+**Image moderation.** The plumbing was live: the cog loads, the SDK is installed, and
+`OPENAI_API_KEY` is set on the worker (names only). Three things kept it from working:
+- All categories defaulted off, so turning it on did nothing. Sexual, violence and hate now
+  default on beneath the master switch, which is still off.
+- It relied on OpenAI downloading the image URL. A live probe got `400 image_url_unavailable` on a
+  public image, so it now sends the bytes, with the URL as fallback.
+- Failures were silent, so `!imagemod` now states the real status and has a managers-only
+  **🔎 Test image scanning** button.
+
+It is not switched on for any server, because it sends member images to OpenAI.
+
+`UNVERIFIED`: whether production's OpenAI key may call moderation. This container's key is valid
+(`/v1/models` 200) but gets `403` from moderation, and production's key is a separate value. The
+🔎 button answers it in one click.
+
 ### Thread: `!settings` reaches every setting; reaction roles without a message ID — **landed and live, sb #2486 + #2487** (2026-12-21)
 
 Owner, live: settings were reachable only through one path each, and "`settings` itself did not
