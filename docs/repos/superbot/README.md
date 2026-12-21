@@ -55,7 +55,7 @@ Three facts a fresh session needs that the repo will not volunteer
 
 ## Threads
 
-### Thread: state review, swear jar, uwulock v2 — **4 PRs landed and live, sb #2495–#2498** (2026-12-21)
+### Thread: state review, swear jar, uwulock v2, giveaways — **6 PRs landed and live, sb #2495–#2500** (2026-12-21)
 
 Owner, live: *"review the current state of the bot and also see if we can add some different
 features like the swear jar, and to update the uwu lock so that it can lock a whole server and
@@ -123,17 +123,51 @@ status, cogs loaded, the login, errors, warnings grouped, and migrations applied
   16:17Z (`REASONED`: Discord's registered commands were not fetched from here). Before that, only
   `!uwulock add … [style]` took a style. If `/uwulock add` shows no `style` choice, run `!syncslash`.
 
+- **sb #2499 — giveaways, inside the proof_channel subsystem, off by default** (owner, live:
+  *"there is already a sort of givaway feature in the bot with the prize channel thing, but it
+  would be nice if it would be improved"*). The old "giveaway" was staff naming a winner by hand.
+  - `/giveaway start <duration> [winners] <prize>` posts an embed with a persistent 🎉 Enter
+    button (it survives restarts); a second click offers Leave. `end`, `reroll`, `cancel`, `list`;
+    prefix `!giveaway`. Needs Manage Channels. Settings: `giveaways_enabled`,
+    `giveaway_grant_proof` (on), `giveaway_proof_minutes` (60).
+  - At the end time the bot draws 1–20 winners at random (`secrets`), skipping members who left or
+    lost a required role, announces them pinging only the winners, and grants them `#proof` for the
+    set minutes. The boot sweep reschedules running giveaways; an overdue one is drawn at once.
+  - Three bugs fixed in the old prize lock: `+prize` after `timedprize` left the old timer running
+    (ending the new winner's session early); a cancelled timer's cleanup removed its replacement;
+    `timedprize` took 0 or negative minutes.
+  - **Left as it was, disclosed**: lock/unlock still replace `#proof`'s permission overwrites
+    wholesale, so a staff-role overwrite on that channel is wiped by `+prize`/`-prize`.
+  - Codex round 1 found 4 × P2, all fixed with tests (two on real Postgres): the end and winner
+    write weren't one transaction; an unavailable server skipped the retry; two rerolls at once
+    could pick the same member; entries were accepted after the deadline or while the draw ran.
+    No round 2, on the owner's word to ask only when it is super important.
+  - Merge `25df9a0`; deploy `bf112451` SUCCESS, 61 cogs, 0 errors, `Applied migration 108: giveaways`.
+- **sb #2500 — the swear jar counts censored spellings** (owner, live, with a screenshot where
+  `f*ucks`, `f*uck` and `f*ck` got no 🫙: *"why it blind"*).
+  - A run of `*`/`#` hides zero or more letters, so `f*ck`, `f**k`, `f*ucks`, `sh*t`, `b*tch`,
+    `a*****e` count, as do symbol swaps (`sh!t`, `$h*t`, `cr@p`). At least half the word must stay
+    visible and the token needs a real mask or swap, so `f*k`, `2*3=6`, `*important*`, `cl*ss`,
+    `455` stay at zero. Jar only: the prohibited-word filter, which deletes, stays blind to masks.
+  - The "now has N swears" lines in that screenshot come from a different swear-jar app, not
+    SuperBot; nothing like them was built.
+  - No Codex round (a counting-only change). Merge `a610346`; deploy `6d57d986` SUCCESS, 61 cogs,
+    0 errors.
+
 **Decided here — the owner may overrule:**
 - The jar uses its own counting-only list, not the prohibited list, and the fine defaults to 0.
+- Giveaways grant `#proof` to winners for 60 minutes by default; at most 25 running per server.
+- The jar counts a masked word only when at least half of it is visible.
 - The server lock exempts anyone with Manage Messages.
 - The burst budget is 5 per 5 seconds per channel.
 
 **Still open, owner's call:**
 - The two questions from the re-test thread below (automod deletes in the activity log; migrating
   `ai_guild_policy` rows pinned to `deterministic`).
-- Which feature comes next. Ranked, none of which superbot has today: **giveaways** (button entry,
-  timed draw), **AFK** (auto-reply when mentioned), **birthdays**, **autoresponders**. **Snipe**
+- Which feature comes next. Giveaways are built; still ranked: **AFK** (auto-reply when
+  mentioned), **birthdays**, **autoresponders**. **Snipe**
   (the last deleted message) needs a channel-audience rule first.
+- Whether `+prize`/`-prize` should keep staff-role overwrites on `#proof` instead of replacing them.
 - The owner's live walkthrough of each new subsystem, the step that certifies a unit.
 
 ### Thread: re-test findings fixed — **4 batches landed and live, sb #2489–#2492** (2026-12-21)
