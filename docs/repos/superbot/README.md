@@ -92,6 +92,11 @@ Next: a ChatGPT re-test in a fresh server — roles, settings findability, and a
 fix from sb #2482–#2488. Paste-ready prompt:
 [`docs/prompts/2026-12-21-superbot-retest-chatgpt.md`](../../prompts/2026-12-21-superbot-retest-chatgpt.md).
 
+That re-test ran on 2026-12-21 in a new server: 14 of 15 re-checks passed, logging Partly. Roles
+are the main obstacle (the server owner can't edit or delete new roles until they hold a higher
+role). The report is held by the owner, not committed. Next session's prompt:
+[`docs/prompts/2026-12-22-superbot-retest-findings-continuation.md`](../../prompts/2026-12-22-superbot-retest-findings-continuation.md).
+
 ### Thread: `!settings` reaches every setting; reaction roles without a message ID — **landed and live, sb #2486 + #2487** (2026-12-21)
 
 Owner, live: settings were reachable only through one path each, and "`settings` itself did not
