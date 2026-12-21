@@ -55,6 +55,67 @@ Three facts a fresh session needs that the repo will not volunteer
 
 ## Threads
 
+### Thread: ChatGPT's third live test, fixed — **3 batches landed and live, sb #2501, #2502 and #2503** (2026-12-21)
+
+The report (15 pass, 4 fail, 5 partial, 2 blocked, against `a610346`) named three next fixes; each
+became one PR. `MEASURED` for each batch: regression tests, the full superbot suite and
+`check_architecture.py --mode strict` exit 0, merged on green CI, and the Railway deploy read through
+GraphQL before the next merge. The new screens were not clicked through in Discord, so a re-test is
+still owed.
+
+**Restart recovery works** (`MEASURED` in real Discord, 2026-12-21, sb `01651ec`, with the sandbox test
+bot in its own two-member server; the channel and all test rows were removed afterwards):
+- A one-minute prize session and a one-minute uwulock, bot restarted halfway: both ended on time, the
+  recap was posted, and the private channel's permissions came back identical.
+- A prize session that ran out and a uwulock switched off while the bot was down: both were settled
+  within seconds of the next boot, permissions identical again.
+
+- **sb #2501 — privacy and permissions (both P1).**
+  - A **ticket transcript** channel that @everyone can read now shows a warning, and saving it takes
+    a second click. The report named the ticket panel; `!ticketsetup` and the setup wizard set the
+    same value and now do the same.
+  - **`#proof` gets back exactly the permissions it had**, including whether it was synced to its
+    category (`services/proof_session.py`, migration 109, `proof_channel_snapshots`). Every way a
+    session ends does it: `-prize`, the panel, the timer, a giveaway, a restart. If the permissions
+    can't be saved, no access is granted. A failed timed restore tries again after 1, 5 and 15 minutes.
+  - Codex round 1: 4 × P1, all real, all fixed with a test each. Three could have left a private
+    `#proof` readable by everyone. Round 2: clean.
+  - Merge `7b46594`; deploy `eb8ffb6a` SUCCESS, 61 cogs, 0 errors, `Applied migration 109`.
+- **sb #2502 — switches that stop what they say they stop.**
+  - **Uwulock off** (P1): the setting was only read when a lock was added. The message stage now reads
+    it for every message, and switching off ends the running locks, member and server-wide, whichever
+    way the setting is written.
+  - The **420 egg** no longer answers names (`menno420`), longer numbers or bot commands.
+  - Turning **giveaways** off says how many still run and how to cancel them.
+  - Codex round 1: 3 × P2, narrow races around flipping the switch twice, all fixed with a test each.
+    No round 2, on the owner's word to ask only when it is super important.
+  - Merge `68ed398`; deploy `710535aa` SUCCESS, 61 cogs, 0 errors.
+- **sb #2503 — screens that show what is stored** (P2).
+  - **Time Roles** and Diagnostics now ask one function what a time role is, so an XP reward no longer
+    shows at "0 day(s)". A role with both rules reads "30 days **or** level 10, whichever comes first".
+    Found on the way: a *paused* XP reward counted as a time role from day 0, so the next role check
+    would have given it to every member.
+  - The **Word Chain** manager refreshes after deleting a chain or changing a limit.
+  - The **setup wizard** starts from the log channels, activity switches, staff role and transcript
+    channel already in use. Before, saving made a second `#mod-log` / `#server-log` pair.
+  - The reaction-role message picker names embed messages by their title instead of "[embed]".
+  - Codex round 1: clean.
+  - Merge `dbf2ad8`; deploy `2086593a` SUCCESS, 61 cogs, 0 errors.
+
+**Decided here — the owner may overrule:** switching uwulock off *ends* running locks rather than
+pausing them; a public transcript channel is allowed after a second click.
+
+**Known, not fixed:**
+- During a prize session only the winners, the bot and Administrators see `#proof`; other staff get it
+  back when it ends.
+- A prize session started before sb #2501 has no saved permissions and ends read-only for everyone.
+- The prize panel's **Timed Access** button opens a second form from a form, which Discord doesn't
+  allow, so it probably never works (`REASONED` from the code, not tried).
+- Once set, a ticket transcript channel can be changed but not cleared, anywhere in the bot.
+
+**Still untested:** what ordinary members can see and do. It needs a second, non-staff account in a
+test server. The live test was blocked on it too.
+
 ### Thread: state review, swear jar, uwulock v2, giveaways — **6 PRs landed and live, sb #2495–#2500** (2026-12-21)
 
 Owner, live: *"review the current state of the bot and also see if we can add some different
@@ -136,7 +197,7 @@ status, cogs loaded, the login, errors, warnings grouped, and migrations applied
   - Three bugs fixed in the old prize lock: `+prize` after `timedprize` left the old timer running
     (ending the new winner's session early); a cancelled timer's cleanup removed its replacement;
     `timedprize` took 0 or negative minutes.
-  - **Left as it was, disclosed**: lock/unlock still replace `#proof`'s permission overwrites
+  - **Left as it was, disclosed** (fixed since, sb #2501): lock/unlock still replace `#proof`'s permission overwrites
     wholesale, so a staff-role overwrite on that channel is wiped by `+prize`/`-prize`.
   - Codex round 1 found 4 × P2, all fixed with tests (two on real Postgres): the end and winner
     write weren't one transaction; an unavailable server skipped the retry; two rerolls at once
@@ -161,12 +222,7 @@ status, cogs loaded, the login, errors, warnings grouped, and migrations applied
 - The server lock exempts anyone with Manage Messages.
 - The burst budget is 5 per 5 seconds per channel.
 
-**Next (handed off 2026-12-21):** ChatGPT's third live test (against `a610346`, the live deploy)
-found 4 fails and 5 partials. Continuation prompt:
-[`docs/prompts/2026-12-21-superbot-live-test-3-fixes-continuation.md`](../../prompts/2026-12-21-superbot-live-test-3-fixes-continuation.md).
-Its code pre-triage confirmed two root causes. The uwulock stage never reads the on/off setting,
-so switching uwulock off doesn't stop locks that are already active. The 420 easter egg matches
-inside "menno420".
+**Next (handed off 2026-12-21):** ChatGPT's third live test. Done: see the thread above.
 
 **Still open, owner's call:**
 - The two questions from the re-test thread below (automod deletes in the activity log; migrating
@@ -174,7 +230,7 @@ inside "menno420".
 - Which feature comes next. Giveaways are built; still ranked: **AFK** (auto-reply when
   mentioned), **birthdays**, **autoresponders**. **Snipe**
   (the last deleted message) needs a channel-audience rule first.
-- Whether `+prize`/`-prize` should keep staff-role overwrites on `#proof` instead of replacing them.
+- ~~Whether `+prize`/`-prize` should keep `#proof`'s own permissions.~~ Done in sb #2501.
 - The owner's live walkthrough of each new subsystem, the step that certifies a unit.
 
 ### Thread: re-test findings fixed — **4 batches landed and live, sb #2489–#2492** (2026-12-21)
