@@ -55,6 +55,42 @@ Three facts a fresh session needs that the repo will not volunteer
 
 ## Threads
 
+### Thread: `!settings` reaches every setting; reaction roles without a message ID — **landed and live, sb #2486 + #2487** (2026-12-21)
+
+Owner, live: settings were reachable only through one path each, and "`settings` itself did not
+cover all the settings". Also, fix the report's role items. `MEASURED`: both PRs merged on green
+CI, and each Railway deploy was read directly before the next merge: SUCCESS, 60 cogs loaded, no
+tracebacks.
+
+- **sb #2486 — Settings reach-all** (deploy `06c110d1`):
+  - Every channel and role slot is editable on its feature's Settings page. Changes go through
+    `BindingMutationPipeline`, with the same permission check and audit entry as the commands.
+  - Feature panels open from named buttons: help desk, counting, word chains, starboard, XP, role
+    hub, help editor and cleanup.
+  - Ticket, counting, chain and community joined the dropdown.
+  - Five summaries that said "Configure in !settings" now have a ⚙️ Change settings button, and
+    the Open Panel loop is gone.
+  - Owner-facing pages no longer show tier, key or `legacy_kv` text.
+  - Codex round 1 found two real bugs, both fixed: a stale XP announce-channel cache after a
+    binding edit, and the new button bypassing the Settings Manager kill switch. Round 2 was clean.
+- **sb #2487 — reaction roles** (deploy `ef7751ac`):
+  - `!reactionroles` alias.
+  - `!reactroles` alone opens the panel with its message pickers.
+  - New message action **Apps → Add reaction role**, the bot's first non-slash app command.
+    Startup auto-sync logged `added=['Add reaction role']`.
+  - Ticket transcripts show `@Staff` instead of `<@&id>`.
+  - Codex was clean on round 1.
+
+Left out on purpose:
+- `!rpssettings` is held in memory only, so a Settings page would promise persistence it doesn't
+  have.
+- `channel` has admin actions but no settings.
+- Thread slots stay command-only.
+
+Not yet done: none of this has been clicked through in a live server. The re-check steps are in
+superbot `.sessions/2026-12-21-settings-reach-all.md` and
+`.sessions/2026-12-21-reaction-roles-entry.md`.
+
 ### Thread: fresh-server test fixes (ChatGPT, 2026-12-20) — **4 batches landed and live, sb #2482–#2485** (2026-12-21)
 
 Owner-directed, unattended overnight. ChatGPT tested the bot end to end in the fresh server
