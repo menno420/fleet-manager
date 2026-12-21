@@ -99,6 +99,12 @@ tracebacks or errors.
     the channel endpoint, and Essential Setup shares the session states, so the labels are now
     neutral. Round 2 was clean.
 
+- **sb #2493 — level-ups posted twice** (owner, live, with a screenshot of #economy-log;
+  deploy `cdb9b252`, SUCCESS, 60 cogs, no errors). The announcement went to the level-up channel
+  (or chat when unset), *and* `post_log_embed` always sent a second copy to the economy log. Now
+  there is one message: the level-up channel if set, else the economy log, else chat (only when
+  neither is set). Codex was clean on round 1.
+
 Not changed, on purpose:
 - image moderation's `403` is the owner's, on platform.openai.com;
 - `!rpssettings`, `channel` and thread slots stay out of Settings.
