@@ -1,6 +1,6 @@
 # 2026-12-21 — superbot giveaways and swear-jar masks (record only)
 
-> **Status:** `in-progress`
+> **Status:** `complete`
 
 - **📊 Model:** opus-5 · high · docs-only
 - **📍 Venue:** cloud-container
@@ -29,6 +29,7 @@ Details are in that repo's `.sessions/2026-12-21-{giveaways,swearjar-masks}.md`.
 - Layer-2 handoff: docs/repos/superbot/README.md — thread "state review, swear jar, uwulock v2, giveaways" updated
 - Owner asks: `OQ-SUPERBOT-LIVE-PICKS` updated. (A) giveaways were picked; (D) gains the
   giveaway default; new (E): whether `+prize`/`-prize` should keep staff-role overwrites on `#proof`.
+- PR: fm #1068.
 - Capability delta: none new.
 - ⟲ Previous-session review: fm #1067's card proposed committing the deploy reader. It is
   still only in the scratchpad: this session used it twice more. That makes it six times now,
