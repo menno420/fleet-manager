@@ -1,6 +1,6 @@
 # Idea routing — 2026-07-18 (verified)
 
-> **Status:** `living-ledger`
+> **Status:** `historical` · archived 2026-12-22, was `living-ledger`
 
 *The verified routing record for the Ideas-Lab (sim-lab ↔ idea-engine) verdict mine, produced by
 the fm overnight-oversight seat 2026-07-18. Every routed candidate is a real sim verdict whose

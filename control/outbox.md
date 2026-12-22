@@ -629,7 +629,7 @@ is `18c3f21`.)
 ## 2026-07-13 · EAP NIGHT-ORDER FAN-OUT COMPLETE — ORDER 045 dispatch, all 11 lane PRs (fm-side close, 2026-07-13T22:37:18Z)
 
 The ORDER 045 Phase 3 fan-out (per-seat EAP final-night worklists,
-`docs/eap-final-night-worklists-2026-07-13.md` @ `ca1ce28`, incl. the
+`docs/archive/eap-final-night-worklists-2026-07-13.md` @ `ca1ce28`, incl. the
 amendment-1 pokemon-mod-lab reactivation) is DISPATCHED to every active
 seat. All 11 lane PRs, with LIVE states — the three not-yet-confirmed ones
 re-verified via the GitHub API this session at ~22:34–22:35Z; the eight
@@ -665,7 +665,7 @@ reassign (OQ-GAMES-DARK-REWAKE-OR-REASSIGN) · gba-homebrew re-wake
 (OQ-GBA-DARK-REWAKE) · product-forge no-action confirm, still E#44-gated
 (OQ-FORGE-DARK-NO-ACTION-CONFIRM) · kit sub-rows wound-down confirm
 (OQ-KIT-SUBROWS-WINDDOWN-CONFIRM). Source:
-`docs/eap-final-night-worklists-2026-07-13.md` @ `ca1ce28` § DARK
+`docs/archive/eap-final-night-worklists-2026-07-13.md` @ `ca1ce28` § DARK
 dispositions. ORDER 045's fan-out step (worklists doc self item 5) is
 CLOSED with this entry.
 
@@ -780,7 +780,7 @@ merge-commit committer times; MCP reads for the open PRs):
 | pokemon-mod-lab | #85 | ORDER 009 | PARKED GREEN @ bbb2361 (substrate-gate + ROM builds success; no merge automation — owner-sweep wave) |
 | gba-homebrew | #132 | ORDER 006 | MERGED 09:38:53Z (pre-fix; gate self-skip, see recon findings) |
 
-Records landed in this PR: `docs/eap-final-recon-2026-07-14.md` (Part-1
+Records landed in this PR: `docs/archive/eap-final-recon-2026-07-14.md` (Part-1
 recon rows + DARK-seat dispositions + findings, incl. the
 `inbox-order-grammar` dash-prefix defect and its one-commit-per-lane fleet
 fix ~09:41–09:42Z) · `docs/eap-audit-collection.md` sweep 2 (7/13 audits

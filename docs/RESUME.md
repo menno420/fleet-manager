@@ -102,15 +102,15 @@ re-arm it:**
 ## 6 · Older reference (archived program docs)
 
 Still where they were: worklists
-[docs/eap-final-night-worklists-2026-07-13.md](eap-final-night-worklists-2026-07-13.md),
+[docs/archive/eap-final-night-worklists-2026-07-13.md](archive/eap-final-night-worklists-2026-07-13.md),
 audits [docs/eap-audit-collection.md](eap-audit-collection.md),
 retrospective [docs/eap-retrospective.md](eap-retrospective.md) + story
 [docs/eap-story.md](eap-story.md) + recon
-[docs/eap-final-recon-2026-07-14.md](eap-final-recon-2026-07-14.md),
+[docs/archive/eap-final-recon-2026-07-14.md](archive/eap-final-recon-2026-07-14.md),
 owner checklist (~47 rows open)
-[docs/eap-owner-checklist-2026-07-14.md](eap-owner-checklist-2026-07-14.md),
+[docs/archive/eap-owner-checklist-2026-07-14.md](archive/eap-owner-checklist-2026-07-14.md),
 email draft
-[docs/eap-final-email-draft-2026-07-14.md](eap-final-email-draft-2026-07-14.md).
-Reboot-night context: [docs/pre-reboot-review-2026-07-15.md](pre-reboot-review-2026-07-15.md).
+[docs/archive/eap-final-email-draft-2026-07-14.md](archive/eap-final-email-draft-2026-07-14.md).
+Reboot-night context: [docs/archive/pre-reboot-review-2026-07-15.md](archive/pre-reboot-review-2026-07-15.md).
 central-docs-plan Phases 2–5 remain open
 ([docs/planning/2026-07-14-central-docs-plan.md](planning/2026-07-14-central-docs-plan.md)).

@@ -9,6 +9,9 @@
 > below when it merges; reports on unmerged branches are not listed (no
 > dangling links).
 
+- **Belongs here:** a report built from outside sources, or a study commissioned as one.
+- **Not here:** something measured on our own repositories ([`findings/`](../findings/README.md)).
+
 | Date | Report | Scope |
 |---|---|---|
 | 2026-08-03 | [Gemini paid tiers for video review](2026-08-03-gemini-paid-tiers.md) | Whether a paid tier changes capability rather than quota, for gameplay-recording review: context window is the one real ceiling (32k / 128k / 1M), the token arithmetic that makes it bite on video, and a buy/don't-buy recommendation per tier |

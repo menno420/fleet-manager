@@ -1,6 +1,6 @@
 # Fleet-wide PR-Landing Audit — 2026-07-16
 
-> **Status:** `audit`
+> **Status:** `historical` · archived 2026-12-22, was `audit`
 >
 > Point-in-time audit of PR auto-landing across all 19 fleet repos, taken
 > 2026-07-16 ~15:21 UTC. Source files and live GitHub win over this snapshot.

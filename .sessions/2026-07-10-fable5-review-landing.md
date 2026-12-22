@@ -19,7 +19,7 @@ NOT touched; the next blueprint edit is owned by the CI-tier sim session):
    packages, ALL marked PROPOSED (not deployed).
 3. `docs/ideas/` — 3 verified new ideas (review-queue drainer, lane-seeder
    automation, fleet economics ledger), state `captured` + README cohort.
-4. `docs/dispatch-log.md` line + `docs/handoff-2026-07-09.md` in-flight note
+4. `docs/dispatch-log.md` line + `docs/archive/handoff-2026-07-09.md` in-flight note
    and websites-line drift fix (F15/D3).
 
 Landing: born-red card holds the gate red; flips `complete` as the last

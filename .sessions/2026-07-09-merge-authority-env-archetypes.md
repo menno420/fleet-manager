@@ -20,7 +20,7 @@ Three owner directives (2026-07-09), one PR:
    each; `environments/archetypes.md` mapping table + scripts; two-source
    layout test (the trading-strategy provision killer) demonstrated.
 3. **Merge queue** — re-verify the open-PR sweep at live HEAD; commit
-   `docs/merge-queue-2026-07-09.md` for the owner's merge session.
+   `docs/archive/merge-queue-2026-07-09.md` for the owner's merge session.
 
 Then: owner-queue consolidation (one click-level environments item + merge-
 queue pointer), handoff in-flight update, card flip, auto-merge verification.
@@ -38,7 +38,7 @@ queue pointer), handoff in-flight update, card flip, auto-merge verification.
    clean in-container across 6 layouts — incl. the bare two-source checkout
    that killed 2 trading sessions (exit 0, per-repo installs) and a
    broken-child non-fatality demo. Transcripts in PR #10's body.
-3. **Merge queue shipped:** `docs/merge-queue-2026-07-09.md`, every row
+3. **Merge queue shipped:** `docs/archive/merge-queue-2026-07-09.md`, every row
    re-verified at live HEAD 22:41Z. Material delta vs the draft:
    superbot-next #95 is now `mergeable_state: dirty` (main moved) — MERGE
    after a lane-side conflict fix; kit #49/#26 resolved to `behind`

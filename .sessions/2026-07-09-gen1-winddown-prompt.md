@@ -15,7 +15,7 @@ Owner-directed 2026-07-09 evening: the fleet-wide gen-1 → gen-2 refresh
 2. Owner-queue item: paste the prompt into each gen-1 Project (raw link,
    WHAT/WHERE/HOW/WHY/UNBLOCKS per R16/R17).
 3. `docs/prompts/README.md` index row.
-4. `docs/handoff-2026-07-09.md` in-flight note.
+4. `docs/archive/handoff-2026-07-09.md` in-flight note.
 5. Playbook **R20** — a mid-flight scope addition to a running session is not
    delivered until acknowledged (provenance: PR #8 merged 19:31Z with the
    19:23Z Task-4 comment unread).

@@ -377,15 +377,15 @@ These continue directly below the eight most recent entries, which stay in
 - **Anthropic email pack — capability self-knowledge section** (fm #295, `2ca6b3d`): new [anthropic-email-pack.md](anthropic-email-pack.md) — paste-ready follow-up email folding in the four routines-platform bugs (runs not inspectable · Runs/Routines panel disagreement · arming seat-inconsistency · model attribution), for the existing Gmail EAP thread.
 - **S5 — docs link-drift checker** (fm #293, `ddf9136`): `scripts/check_docs_links.py` — resolves every intra-repo markdown link in `docs/` + `control/README.md` and reports dead targets.
 - **Wake-chain record correction** (fm #294, `17684c4`): recorded that agent-side scheduling works and the failsafe is armed — the earlier "self-scheduling wall" was a Bash-path + nondeterministic-classifier artifact, not a hard wall.
-- **Overnight oversight — liveness sweep + idea routing** (fm #298, `043c33a`): a verified fleet-triage liveness sweep + new [idea-routing-2026-07-18.md](idea-routing-2026-07-18.md) (Ideas-Lab candidates A–H → target lanes/first-slices, owner-only residue tracked as `OQ-IDEA-ROUTING-OWNER-ONLY`), every per-repo claim re-verified live against GitHub.
-- [Owner steps — fleet-wide (2026-07-18)](owner-steps-2026-07-18.md) — the current consolidated, payoff-ordered, one-sitting-batched list of every open owner-only step across the fleet (supersedes the 07-17 list; resolved items moved to its Appendix).
-- [Owner actions — fleet-wide (2026-07-17)](owner-actions-2026-07-17.md) — verified, paste-ready list of every owner action across the fleet (merges, ready-flips, decisions, veto menus), checked live against GitHub.
+- **Overnight oversight — liveness sweep + idea routing** (fm #298, `043c33a`): a verified fleet-triage liveness sweep + new [idea-routing-2026-07-18.md](archive/idea-routing-2026-07-18.md) (Ideas-Lab candidates A–H → target lanes/first-slices, owner-only residue tracked as `OQ-IDEA-ROUTING-OWNER-ONLY`), every per-repo claim re-verified live against GitHub.
+- [Owner steps — fleet-wide (2026-07-18)](archive/owner-steps-2026-07-18.md) — the current consolidated, payoff-ordered, one-sitting-batched list of every open owner-only step across the fleet (supersedes the 07-17 list; resolved items moved to its Appendix).
+- [Owner actions — fleet-wide (2026-07-17)](archive/owner-actions-2026-07-17.md) — verified, paste-ready list of every owner action across the fleet (merges, ready-flips, decisions, veto menus), checked live against GitHub.
 - [Overnight planning menu (2026-07-17)](planning/overnight-menu-2026-07-17.md) — 25 veto-ready fleet-manager seat proposals (overnight run 2026-07-16).
 - **Project recreation runbook** (fm #271, `claude/recreation-runbook-0716`,
   2026-07-16): [project-recreation-runbook.md](project-recreation-runbook.md) —
   per-project closeout, per-seat recreation, A/B-test, and orphan-sweep procedure.
 - **Fleet-wide PR-landing audit** (fm #265, `claude/pr-audit-0716`,
-  2026-07-16): [Fleet-wide PR-landing audit (2026-07-16)](pr-landing-audit-2026-07-16.md)
+  2026-07-16): [Fleet-wide PR-landing audit (2026-07-16)](archive/pr-landing-audit-2026-07-16.md)
   — point-in-time read-only snapshot of PR auto-landing across all 19 fleet
   repos (companion to fm ORDER 048): 19/19 repos have a working landing
   workflow at HEAD; ~250 of ~259 48h merges landed automatically (merge order
@@ -415,7 +415,7 @@ These continue directly below the eight most recent entries, which stay in
   [retrospective](eap-retrospective.md).
 - **ORDER 045 final-night fleet sweep** (fm #178, merged
   2026-07-13T22:07:14Z):
-  [final-night worklists (2026-07-13)](eap-final-night-worklists-2026-07-13.md)
+  [final-night worklists (2026-07-13)](archive/eap-final-night-worklists-2026-07-13.md)
   — per-seat night worklists + ORDER 045 landed in `control/inbox.md`.
 - **Prompt-architecture research slice** (fm #95, merged
   2026-07-12T01:56:29Z): `docs/research/2026-07-12-prompt-architecture.md`
@@ -517,7 +517,7 @@ slice; if it persists, hand it to the hub chat, never to the owner-queue.
   agent work, not owner-gated (fm #308/#309). The 2026-07-17 fleet-wide backlog clear
   (owner close-out ~09:17–10:19Z — websites #380 merged/#359 closed · pokemon-mod-lab
   #87 closed · gba-homebrew #153 + superbot-idle #145 merged · superbot-games #149
-  closed) still stands; detail: [owner-actions-2026-07-17.md](owner-actions-2026-07-17.md).
+  closed) still stands; detail: [owner-actions-2026-07-17.md](archive/owner-actions-2026-07-17.md).
 - **First build set landed tonight (2026-07-18): the S3/S5/S9 advisory-checker
   trio is COMPLETE** (NEXT-TASKS.md §"First build set"). All three are stdlib-only
   `scripts/`-side checkers with a provenance + kill-switch header, `--selftest`, and
@@ -547,7 +547,7 @@ slice; if it persists, hand it to the hub chat, never to the owner-queue.
   **not deleted**.
 - **Owner-facing sources:** [owner-queue.md](owner-queue.md) (durable active owner
   asks) → [NEXT-TASKS.md](NEXT-TASKS.md) (the manager's task set) →
-  [owner-actions-2026-07-17.md](owner-actions-2026-07-17.md) (the paste-ready
+  [owner-actions-2026-07-17.md](archive/owner-actions-2026-07-17.md) (the paste-ready
   fleet-wide action list).
 
 ## 2026-07-11 archive-day session docs
@@ -611,7 +611,7 @@ picking up any owner-facing work.
 **Read next:** [owner-queue.md](owner-queue.md) (what waits on the owner) →
 [NEXT-TASKS.md](NEXT-TASKS.md) (the manager's task set) →
 [fleet-triage.md](fleet-triage.md) (keep/replace/archive register) →
-[idea-routing-2026-07-18.md](idea-routing-2026-07-18.md) (Ideas-Lab routing) →
+[idea-routing-2026-07-18.md](archive/idea-routing-2026-07-18.md) (Ideas-Lab routing) →
 [playbook.md](playbook.md) (operating rules R1…). The `docs/roster.md` /
 `control/` bus files are under the sizing review above — read them as historical
 until that decision lands.

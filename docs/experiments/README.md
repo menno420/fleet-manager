@@ -8,6 +8,9 @@
 > after launch the protocol is append-only (judge notes). Judge tooling lives
 > in `tools/`.
 
+- **Belongs here:** a test whose protocol was fixed before it ran, with its verdict.
+- **Not here:** a result without a protocol ([`findings/`](../findings/README.md)).
+
 | Experiment | Protocol | Prompt packages | Status |
 |---|---|---|---|
 | Harness × model (ultracode web session vs plain Project; 3 pairs, 6 repos) | [`harness-x-model-2026-07-09.md`](harness-x-model-2026-07-09.md) | [`pair-fable.md`](prompts/pair-fable.md) · [`pair-opus.md`](prompts/pair-opus.md) · [`pair-sonnet.md`](prompts/pair-sonnet.md) | pre-registered 2026-07-09; launch tonight; judging 2026-07-10 |

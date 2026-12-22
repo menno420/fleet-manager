@@ -11,7 +11,7 @@ lane's inbox, (C) land this fm record PR.
 ## 📤 Run report — what shipped (PR #193)
 
 - **(A) Recon** — 13 active lanes + 4 DARK seats, read-only, 09:20–09:27Z;
-  results recorded per-lane in `docs/eap-final-recon-2026-07-14.md`
+  results recorded per-lane in `docs/archive/eap-final-recon-2026-07-14.md`
   (heartbeat age · completable-today · parked/blocked · final state), incl.
   the gba-homebrew ALIVE verdict (live trigger + 08:52Z merge).
 - **(B) Fan-out 13/13 terminal** — 12 MERGED + pokemon-mod-lab #85 PARKED
@@ -26,7 +26,7 @@ lane's inbox, (C) land this fm record PR.
   gba-homebrew #132 (006, 09:38:53Z). Nothing armed or merged by this seat.
 - **(C) fm records** — `docs/eap-audit-collection.md` sweep 2 (7/13 audits
   at HEAD, **majority CROSSED**, synthesis + final-email step flagged due) ·
-  `docs/eap-final-recon-2026-07-14.md` (new, README-linked) ·
+  `docs/archive/eap-final-recon-2026-07-14.md` (new, README-linked) ·
   `docs/dispatch-log.md` 13 rows · `control/outbox.md` completion block ·
   `docs/current-state.md` In-flight truing.
 - **Incident handled mid-fan-out:** the shared ORDER template's `- field:`

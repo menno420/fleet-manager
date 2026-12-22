@@ -65,7 +65,7 @@ prompt, and the external review pack are logged above; review pack ref: sb#1903
   into `docs/findings/` (previously uncommitted, chat-only).
 - Succession package (this PR) — `docs/prompts/` verbatim ledger (8 deployed
   texts + venture-lab draft), `docs/findings/` ×5, `docs/gen2-blueprint.md`
-  draft, `docs/handoff-2026-07-09.md`, playbook R19, capabilities yt-dlp
+  draft, `docs/archive/handoff-2026-07-09.md`, playbook R19, capabilities yt-dlp
   recipe, heartbeat refresh. Chat archives after merge; successor session
   takes over.
 
@@ -99,7 +99,7 @@ prompt, and the external review pack are logged above; review pack ref: sb#1903
   lanes' `control/status.md` markers, then queue gen-2 relaunch clicks.
 - PR #10 package shipped — merge-authority policy (gen-2 blueprint §1/§2
   rewrite), 4 tested environment archetypes (`environments/archetype-*.sh`),
-  verified merge queue (`docs/merge-queue-2026-07-09.md`); landed via REST
+  verified merge queue (`docs/archive/merge-queue-2026-07-09.md`); landed via REST
   merge-on-green after 3 failed auto-merge arm attempts (→ playbook R21).
 - venture-lab **SEEDED** (`d065c68`) + **owner green light** in tonight's
   session — the gen-2 born-right pilot is live-pending the owner-queue
@@ -304,7 +304,7 @@ prompt, and the external review pack are logged above; review pack ref: sb#1903
 
 - Owner archiving the manager chat — everything chat-only from that session
   committed as the successor package (PR #24, `manager/archive-prep-2026-07-10`):
-  `docs/handoff-2026-07-10.md` (gen-2 → gen-3 succession: read order, live
+  `docs/archive/handoff-2026-07-10.md` (gen-2 → gen-3 succession: read order, live
   state, in-flight/promises incl. the ⚑B/⚑D freeze + gen-3 gate + ORDER
   001–004 pointers + the Anthropic follow-up material, and the
   delivery-channel SOP with the comment-at-open + ack-token rule),
@@ -647,7 +647,7 @@ Owner directive (EAP final day) → one closeout ORDER per active lane:
 (a) FINISH the recon-cited completable-today list (park honestly with
 citation otherwise) + (b) land `docs/eap-closeout-walkthrough-2026-07-14.md`
 with an OWNER ACTIONS checklist. Recon + findings record:
-`docs/eap-final-recon-2026-07-14.md`; premises re-verified live before each
+`docs/archive/eap-final-recon-2026-07-14.md`; premises re-verified live before each
 write; every terminal state below re-verified at live GitHub ground truth
 09:51–09:53Z (`git fetch` merge-commit committer times / MCP reads for the
 open PR). Mid-fan-out incident: the shared ORDER template's `- field:`

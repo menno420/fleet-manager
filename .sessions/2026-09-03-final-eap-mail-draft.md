@@ -79,7 +79,7 @@ as a proposal he rewrites in his own voice. Working file:
   READ DIRECTLY today: *"ci: substrate-gate runs the pure-domain test suite"*,
   body counting "mining 62 + encounters 11 + exploration" as 73; the gate
   collected 73 of 121; the close-out heartbeats' "complete green" at
-  `docs/launch-readiness-2026-07-10.md:504–518`), **FD-02** (Q16: README
+  `docs/archive/launch-readiness-2026-07-10.md:504–518`), **FD-02** (Q16: README
   "no exceptions" PRIVATE, 8 PR bodies — pokemon PRs #2, #4–#10 — all 13
   account repos public; the mail does not name the repository or the vendored
   source, by the confidentiality decision's spirit and because the point does

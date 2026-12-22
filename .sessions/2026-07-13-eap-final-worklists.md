@@ -8,7 +8,7 @@ Fleet-wide EAP-final sweep; synthesize per-seat night worklists per owner direct
 
 ## Shipped
 
-- docs/eap-final-night-worklists-2026-07-13.md (12 per-seat night worklists +
+- docs/archive/eap-final-night-worklists-2026-07-13.md (12 per-seat night worklists +
   fleet summary table + DARK dispositions + cross-cutting findings, SHA-cited)
   · ORDER 045 landed verbatim in control/inbox.md · amendment 1
   (pokemon-mod-lab override-ACTIVE) folded into the worklists · heartbeat

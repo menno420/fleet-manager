@@ -1,9 +1,9 @@
 # EAP final-night worklists — 2026-07-13
 
-> **Status:** `plan`
+> **Status:** `historical` · archived 2026-12-22, was `plan`
 
 **Provenance:** ORDER 045 — owner directive, live in the FM coordinator chat
-2026-07-13 ~21:34Z, recorded verbatim in [`../control/inbox.md`](../control/inbox.md)
+2026-07-13 ~21:34Z, recorded verbatim in [`../control/inbox.md`](../../control/inbox.md)
 (the goal: every project has a full list to work on tonight — the last day of the
 EAP). Phase 1+2 (sweep + synthesis) execute in this session's PR #178; Phase 3
 (lane fan-out) is the follow-up dispatch.

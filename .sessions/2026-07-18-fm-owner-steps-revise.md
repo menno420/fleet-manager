@@ -2,7 +2,7 @@
 
 > **Status:** `complete`
 
-About to happen: revise `docs/owner-steps-2026-07-18.md` to the corrected doctrine
+About to happen: revise `docs/archive/owner-steps-2026-07-18.md` to the corrected doctrine
 (owner #308/#309/#311) — split it into three clear sections: ✅ done by agents,
 → handled in the hub chat (agent-doable, not owner clicks), and 👤 genuine owner-only
 (external accounts + money, secret values, product/intent decisions). Reflect this
@@ -11,7 +11,7 @@ session's sweep results.
 - **📊 Model:** Opus 4.8 · medium · docs-only
 
 ## What shipped (Did)
-- **docs/owner-steps-2026-07-18.md — restructured into three top sections** (badge
+- **docs/archive/owner-steps-2026-07-18.md — restructured into three top sections** (badge
   kept `audit`; filename unchanged so `current-state.md` line 117 still reaches it):
   1. **✅ Done by agents (no owner action):** gba #177/#178 flipped Ready (auto-land
      on green), gba #165 merged (Underroot v1.0, by owner), fleet-manager #313

@@ -46,7 +46,7 @@ into `substrate-gate.yml` closes the gap between the promise and the enforcement
 next false wall reds its PR instead of relying on a manual scan like this one.
 
 ## ⟲ Previous-session review
-PR #306 (`docs/owner-steps-2026-07-18.md`) consolidated every fleet-wide owner-only
+PR #306 (`docs/archive/owner-steps-2026-07-18.md`) consolidated every fleet-wide owner-only
 step into one payoff-ordered list — genuinely useful hub work. What it missed, visible
 only in hindsight of #308/#309 the same morning: a large share of "owner must
 merge / ready-flip PR N" steps it routed to the owner are now **agent-ownable**, so the

@@ -1,6 +1,6 @@
 # EAP final-day recon + closeout fan-out record (2026-07-14)
 
-> **Status:** `audit`
+> **Status:** `historical` · archived 2026-12-22, was `audit`
 >
 > The fleet-manager record of the EAP final-day closeout (owner directive
 > 2026-07-14, coordinator-relayed; fm PR #193). Part 1 — the read-only lane
@@ -10,8 +10,8 @@
 > ORDER fan-out and its terminal states, **re-verified at live GitHub
 > ground truth 2026-07-14T09:51–09:53Z** (`git fetch` + merge-commit
 > committer times; MCP `pull_request_read` for the two open PRs). Findings
-> at the end. Companion tracker: [EAP audit collection](eap-audit-collection.md);
-> dispatch rows also in [`docs/dispatch-log.md`](dispatch-log.md).
+> at the end. Companion tracker: [EAP audit collection](../eap-audit-collection.md);
+> dispatch rows also in [`docs/dispatch-log.md`](../dispatch-log.md).
 
 ## Part 1+2 — one row per lane
 

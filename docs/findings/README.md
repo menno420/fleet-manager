@@ -7,6 +7,9 @@
 > audit's per-file gists after the old index was measured listing 25 of 42.
 > Where you are in the estate: [the map](../MAP.md).
 
+- **Belongs here:** something a session measured or established here, dated, with its evidence.
+- **Not here:** a plan ([`planning/`](../planning/README.md)), a sweep of many files with a worklist ([`audits/`](../audits/README.md)), or a report built from outside sources ([`research/`](../research/README.md)).
+
 | finding | what it holds |
 |---|---|
 | [`venture-shortlist-2026-07-09.md`](venture-shortlist-2026-07-09.md) | Status `reference` — transcript analysis of a creator-monetization YouTube interview: timestamped revenue claims, validation tactics, the four buil…. |

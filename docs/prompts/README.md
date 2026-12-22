@@ -2,6 +2,9 @@
 
 > **Status:** `living-ledger`
 
+- **Belongs here:** text to paste into a session, exactly as it is sent.
+- **Not here:** the reasoning behind it ([`planning/`](../planning/README.md) or [`findings/`](../findings/README.md)).
+
 > **Live, added 2026-12-22:**
 > [`2026-12-22-superbot-and-repo-order-continuation.md`](2026-12-22-superbot-and-repo-order-continuation.md) —
 > continuation prompt for the Claude session that improves SuperBot further (two known bugs, then

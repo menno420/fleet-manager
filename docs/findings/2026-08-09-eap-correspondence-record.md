@@ -17,7 +17,7 @@
 > is covered by a confidentiality agreement, and the owner personally answered a
 > reminder of it with *"the confidentiality is safe with me."* This repo is
 > **public**. So this file follows the most careful precedent already in the
-> tree ([`../pre-reboot-review-2026-07-15.md`](../pre-reboot-review-2026-07-15.md)
+> tree ([`../archive/pre-reboot-review-2026-07-15.md`](../archive/pre-reboot-review-2026-07-15.md)
 > § EAP extension): **reference metadata only for the vendor's messages — dates,
 > subjects, message ids, and their substance in our own words — with bodies
 > unreproduced.** The owner's *own* words are quoted verbatim, with the one

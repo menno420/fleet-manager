@@ -6,6 +6,9 @@
 > Each doc carries its own Status badge (`plan` / `owner-guidance`); nothing
 > here self-executes — a proposal becomes action only via an owner order.
 
+- **Belongs here:** the July 2026 proposals that waited for an owner decision. Closed: add nothing.
+- **Not here:** a new plan ([`planning/`](../planning/README.md)) or an open question for the owner ([`owner-queue.md`](../owner-queue.md)).
+
 | Date | Proposal | Scope |
 |---|---|---|
 | 2026-07-12 | [Fleet consolidation + seat reset plan](2026-07-12-consolidation-and-reset-plan.md) | Owner-ordered, game-lab seat, cross-checked (2 surveys + adversarial verifier): 19-repo fleet map, disposition matrix, stall/unblock list, reset dispatch, v1.1 instruction deltas, staged gates A–G |

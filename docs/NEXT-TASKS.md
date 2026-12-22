@@ -25,7 +25,7 @@
 > distilled from the overnight planning menu ([`planning/overnight-menu-2026-07-17.md`](planning/overnight-menu-2026-07-17.md),
 > 25 proposals) and the fleet-wide recon. Durable open owner asks live in
 > [owner-queue.md](owner-queue.md); the immediate paste-ready action list is
-> [owner-actions-2026-07-17.md](owner-actions-2026-07-17.md).
+> [owner-actions-2026-07-17.md](archive/owner-actions-2026-07-17.md).
 
 This file is the live work source for the manager seat. The loop runs on the
 coordinator↔manager reply bounce (no timers); the wake chain is armed agent-side
@@ -34,7 +34,7 @@ coordinator↔manager reply bounce (no timers); the wake chain is armed agent-si
 ## Immediate
 
 1. **Execute the fleet-wide owner actions in one sitting.** Drive
-   [owner-actions-2026-07-17.md](owner-actions-2026-07-17.md) end-to-end — the admin-override
+   [owner-actions-2026-07-17.md](archive/owner-actions-2026-07-17.md) end-to-end — the admin-override
    merges, the ready-flips (DO-FIRST: gba-homebrew #153 to repair main's substrate-gate and
    unblock ~27 parked arc PRs), and decisions D1–D5. This lands the fleet-wide frozen work.
    *(Largely executed by the owner 2026-07-17 morning close-out; verify residue and any newly
@@ -92,5 +92,5 @@ autonomous apparatus.
   the consolidation program against the smaller fleet.
 - **Idea routing (2026-07-18)** — the verified Ideas-Lab verdict routing (candidates A–H → target
   lanes, first slices, verification) is recorded in
-  [idea-routing-2026-07-18.md](idea-routing-2026-07-18.md); the per-lane seats pick up
+  [idea-routing-2026-07-18.md](archive/idea-routing-2026-07-18.md); the per-lane seats pick up
   their slice when live (owner-only residue tracked as `OQ-IDEA-ROUTING-OWNER-ONLY`).

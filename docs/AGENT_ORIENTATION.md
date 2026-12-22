@@ -51,7 +51,7 @@
   boot path, how to re-arm the seat, standing batons).
 - **[`docs/playbook.md`](playbook.md)** — the manager's operating rules
   (R1–R19: orientation, dispatch, protocol, platform walls, owner interface).
-- **[`docs/handoff-2026-07-09.md`](handoff-2026-07-09.md)** — succession
+- **[`docs/archive/handoff-2026-07-09.md`](archive/handoff-2026-07-09.md)** — succession
   handoff: the successor session's first-read (fleet state + in-flight items).
 - **[`docs/owner-queue.md`](owner-queue.md)** — the one deduplicated queue of
   things waiting on the owner.

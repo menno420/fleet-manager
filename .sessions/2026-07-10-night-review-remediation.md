@@ -25,7 +25,7 @@ follow-ups (`docs/findings/night-review-2026-07-10.md`). About to land:
    (venture-lab P0 D1/D2/D3 fix; superbot-games P0 CI collection-scope fix;
    trading-strategy promotion-significance bar; pokemon-mod-lab post-flip
    visibility verification).
-5. `docs/handoff-2026-07-09.md` — open-thread lines for the freeze, the
+5. `docs/archive/handoff-2026-07-09.md` — open-thread lines for the freeze, the
    URGENT visibility item, and the four ORDERs.
 
 Landing: born-red card holds substrate-gate red; flips `complete` as the
@@ -36,7 +36,7 @@ attempt). Composed at main HEAD `6397f09`; re-read before flip (R19).
 
 All deliverables landed on PR #23, with one declared-vs-shipped deviation,
 flagged: **item 5's handoff lines went to `control/status.md`, not
-`docs/handoff-2026-07-09.md`** — the handoff doc carries a "CLOSED OUT
+`docs/archive/handoff-2026-07-09.md`** — the handoff doc carries a "CLOSED OUT
 2026-07-10, now historical context; current truth lives in control/status.md"
 banner, so appending live threads there would have been exactly the drift
 class the repo warns about. The live handoff surface got the lines instead:

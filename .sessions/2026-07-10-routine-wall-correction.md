@@ -24,7 +24,7 @@ owner-verified capability, recipe pending. About to land:
    (ORDERs queued to all active lanes); owner fallback only if a lane's
    attempt fails with a recorded error.
 4. `docs/dispatch-log.md` + `control/status.md` (the live handoff surface —
-   `docs/handoff-2026-07-09.md` is CLOSED OUT/historical) — correction +
+   `docs/archive/handoff-2026-07-09.md` is CLOSED OUT/historical) — correction +
    wake-arm ORDER rollout lines (6 lanes: venture-lab, substrate-kit,
    pokemon-mod-lab, gba-homebrew hourly; websites, trading-strategy
    4-hourly, per blueprint §2a classes).
