@@ -975,6 +975,20 @@
       "authored_only": true
     },
     {
+      "id": "moving-a-file",
+      "tools": [
+        "Bash"
+      ],
+      "when": [
+        "\\bgit\\s+(?:-C\\s+\\S+\\s+)?mv\\b[^\\n]*\\.md\\b",
+        "(?:^|[;&|]\\s*)mv\\s+[^\\n]*\\bdocs/[^\\n]*\\.md\\b"
+      ],
+      "docs": [
+        "tools/README.md"
+      ],
+      "says": "Moving a document by hand breaks the links that point at it. Use python3 tools/archive_move.py FILE --to FOLDER (add --repo PATH for another repository, --also PATH to fix a second checkout's links). It rewrites every mention, then moves the file, and refuses if a working link would break. It is a dry run until you add --apply. Leave no stub behind ([D-0043])."
+    },
+    {
       "id": "exit-code-after-a-pipe",
       "repeat": true,
       "tools": [
