@@ -42,6 +42,11 @@ WHAT `refresh` REPORTS THAT A CARD DOES NOT
   work — it is how `creator-kit` (created 2026-08-25, one commit, no card)
   shows up at all.
 
+PRIVATE REPOSITORIES ARE LEFT OUT, before anything in them is read. The log
+is published in a public repository, and a session card's file name says what
+the work was about. A test run on 2026-12-22 would have published ten such
+names. The log states only how many private repositories it left out.
+
 AUTH — either path, whichever the machine has:
   * `$GITHUB_PAT` over DIRECT egress (`trust_env=False`, the container CA).
     The proxied REST path 403s here; that is a path quirk, not a wall.
@@ -49,7 +54,11 @@ AUTH — either path, whichever the machine has:
     setup installs it.
 
 Usage
-  python3 tools/estate_activity.py refresh [--days 14] [--stdout]
+  python3 tools/estate_activity.py refresh [--days 14] [--stdout] [--account F]
+      F is the JSON that the claude-code-remote `list_repos` tool returns, for a
+      cloud session whose GitHub access covers only its attached repositories.
+      A repository pushed inside the window that can't be read is reported as
+      missing from the log, never skipped silently.
   python3 tools/estate_activity.py log --venue local-desktop \
       --title "FreeCAD library rebuild" [--agent ...] [--touched ...] \
       [--why ...] [--state ...] [--next ...]
@@ -112,6 +121,10 @@ STATUS_RE = re.compile(r"\*\*Status:\*\*\s*`([a-z-]+)`", re.I)
 
 
 # ---------------------------------------------------------------- transport
+
+class NotReadable(RuntimeError):
+    """This session's GitHub access does not cover the repository."""
+
 
 class GitHub:
     """Whichever of the two paths this machine actually has."""
@@ -180,6 +193,8 @@ class GitHub:
             if ("404" in err or "Not Found" in err
                     or "409" in err or "empty" in err.lower()):
                 return None
+            if "not enabled for this session" in err:
+                raise NotReadable(path)
             raise RuntimeError(f"gh api {path} failed: {p.stderr.strip()[:300]}")
         return json.loads(p.stdout)
 
@@ -309,19 +324,47 @@ def _in_flight(gh: GitHub, repo: str) -> list[dict]:
     return out
 
 
-def collect(gh: GitHub, days: int):
+def load_account(path: str) -> list[dict]:
+    """A saved `list_repos` answer, in the shape GitHub's own listing has."""
+    data = json.loads(Path(path).read_text(encoding="utf-8"))
+    if data.get("has_more"):
+        raise RuntimeError(f"{path} is one page of several (has_more is true)")
+    repos = []
+    for r in data.get("repos") or []:
+        if r.get("visibility") not in ("public", "private", "internal"):
+            raise RuntimeError(f"{path}: no visibility for {r.get('full_name')}")
+        repos.append({
+            "name": r["full_name"].rsplit("/", 1)[-1],
+            "archived": bool(r.get("archived")),
+            "private": r["visibility"] != "public",
+            "pushed_at": r.get("pushed_at"),
+        })
+    if not repos:
+        raise RuntimeError(f"{path} lists no repositories")
+    return repos
+
+
+def split_private(repos: list[dict]) -> tuple[list[dict], int]:
+    """`(public, number left out)`. Anything not plainly public is left out."""
+    public = [r for r in repos if r.get("private") is False]
+    return public, len(repos) - len(public)
+
+
+def collect(gh: GitHub, days: int, account: list[dict] | None = None):
     # `days - 1`: a bare `now - timedelta(days=7)` date compared with `>=`
     # spans parts of eight UTC calendar dates. This is a calendar-day window
     # and it matches what the header advertises (@codex, fm #947).
     cutoff = (datetime.now(timezone.utc) - timedelta(days=days - 1)).date()
-    repos = gh.get_all("/user/repos?per_page=100&sort=pushed&affiliation=owner")
+    repos = account if account is not None else gh.get_all(
+        "/user/repos?per_page=100&sort=pushed&affiliation=owner")
     archived = sum(1 for r in repos if r["archived"])
-    repos = [r for r in repos if not r["archived"]]
+    repos, private = split_private([r for r in repos if not r["archived"]])
 
     entries: list[dict] = []
     silent: list[dict] = []
     no_protocol: list[str] = []
     incomplete: list[str] = []
+    unread: list[str] = []
     seen: set[tuple[str, str]] = set()
     flight_seen: set[tuple[str, str, int]] = set()
 
@@ -335,7 +378,16 @@ def collect(gh: GitHub, days: int):
                   if raw_push else None)
         moved = pushed is not None and pushed >= cutoff
 
-        blobs, truncated = _sessions_tree(gh, name, r.get("default_branch") or "main")
+        try:
+            blobs, truncated = _sessions_tree(
+                gh, name, r.get("default_branch") or "main")
+        except NotReadable:
+            # Nothing pushed inside the window means no card can be dated
+            # inside it either, so only a repository that moved is missing.
+            unread.append(name)
+            if moved:
+                incomplete.append(name)
+            continue
         if truncated:
             incomplete.append(name)
 
@@ -450,11 +502,11 @@ def collect(gh: GitHub, days: int):
     entries.sort(key=lambda e: (e["date"], e["repo"]), reverse=True)
     silent.sort(key=lambda s_: s_["pushed"], reverse=True)
     return (entries, silent, sorted(no_protocol), len(repos), archived,
-            sorted(incomplete))
+            sorted(incomplete), private, sorted(unread))
 
 
 def render(entries, silent, no_protocol, live_count, archived_count,
-           incomplete, days) -> str:
+           incomplete, private_count, unread, days) -> str:
     now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%MZ")
     stated = sum(1 for e in entries if e["venue_stated"])
     inflight = [e for e in entries if e["in_flight"]]
@@ -476,9 +528,10 @@ def render(entries, silent, no_protocol, live_count, archived_count,
     add("> pointer index, never a copy.")
     add(">")
     add(f"> **Window:** the last **{days} calendar days** (UTC). **Generated:** {now}.")
-    add(f"> **Scope: the {live_count} NON-ARCHIVED repositories** — "
-        f"{archived_count} archived ones are excluded, so every count here is")
-    add("> non-archived-only and is not a total for the estate's whole history.")
+    add(f"> **Scope: the {live_count} PUBLIC, NON-ARCHIVED repositories** — "
+        f"{archived_count} archived and {private_count} private ones are left")
+    add("> out, so no count here is a total for the estate. This file is public;")
+    add("> private repositories are never named in it.")
     add(f"> **Cards:** {len(entries)} across {len(by_repo)} repositories, "
         f"of which **{len(inflight)} "
         f"{'is' if len(inflight) == 1 else 'are'} in flight** on an open PR.")
@@ -486,8 +539,8 @@ def render(entries, silent, no_protocol, live_count, archived_count,
     if incomplete:
         add(">")
         add("> \N{WARNING SIGN} **INCOMPLETE — these counts are a floor, not a total.** "
-            "GitHub returned a truncated")
-        add("> `.sessions/` listing for: "
+            "These were pushed inside")
+        add("> the window, but their `.sessions/` could not be read in full: "
             + ", ".join(f"`{n}`" for n in incomplete)
             + ". Cards from them are missing here.")
     add("")
@@ -567,10 +620,14 @@ def render(entries, silent, no_protocol, live_count, archived_count,
     add("")
     add("No `.sessions/` directory, so no session there can ever appear above.")
     add("Adopting substrate-kit is what closes this, per repository.")
-    add("Non-archived only, like everything else here.")
+    add("Public and non-archived only, like everything else here.")
     add("")
     add(", ".join(f"`{n}`" for n in no_protocol) if no_protocol else "None.")
     add("")
+    if unread:
+        add("Not checked, because the session that generated this file had no "
+            "access to them: " + ", ".join(f"`{n}`" for n in unread) + ".")
+        add("")
     return "\n".join(out)
 
 
@@ -655,6 +712,8 @@ def main() -> int:
     r.add_argument("--days", type=int, default=7)
     r.add_argument("--stdout", action="store_true",
                    help="print instead of writing the file")
+    r.add_argument("--account", metavar="FILE",
+                   help="a saved `list_repos` answer, instead of asking GitHub")
 
     lg = sub.add_parser("log", help="append one entry to the hand-written lane")
     lg.add_argument("--venue", required=True, help=f"one of: {', '.join(VENUES)}")
@@ -681,11 +740,13 @@ def main() -> int:
         print(f"ERROR  --days must be a positive integer, got {args.days}")
         return 1
     try:
-        entries, silent, no_protocol, live, archived, incomplete = collect(gh, args.days)
-    except RuntimeError as exc:
+        account = load_account(args.account) if args.account else None
+        found = collect(gh, args.days, account)
+    except (OSError, ValueError, RuntimeError) as exc:
         print(f"ERROR  {exc}")
         return 1
-    body = render(entries, silent, no_protocol, live, archived, incomplete, args.days)
+    entries, silent = found[:2]
+    body = render(*found, args.days)
     if args.stdout:
         print(body)
     else:

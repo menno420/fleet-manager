@@ -7,11 +7,12 @@
 > canonical in each repository's own `.sessions/` card — this file is a
 > pointer index, never a copy.
 >
-> **Window:** the last **7 calendar days** (UTC). **Generated:** 2026-09-04 17:50Z.
-> **Scope: the 19 NON-ARCHIVED repositories** — 9 archived ones are excluded, so every count here is
-> non-archived-only and is not a total for the estate's whole history.
-> **Cards:** 61 across 6 repositories, of which **4 are in flight** on an open PR.
-> **Venue stated:** 53 of 61.
+> **Window:** the last **7 calendar days** (UTC). **Generated:** 2026-12-22 07:25Z.
+> **Scope: the 16 PUBLIC, NON-ARCHIVED repositories** — 9 archived and 4 private ones are left
+> out, so no count here is a total for the estate. This file is public;
+> private repositories are never named in it.
+> **Cards:** 48 across 2 repositories, of which **1 is in flight** on an open PR.
+> **Venue stated:** 48 of 48.
 
 ## In flight right now — cards on open PR branches
 
@@ -20,20 +21,13 @@ session collides with, so read it before starting work in these repos.
 
 | repo | PR | venue | card |
 |---|---|---|---|
-| `couch-legend` | [#20](https://github.com/menno420/couch-legend/pull/20) | `cloud-container` | 2026-09-04-the-glass-and-the-garden.md |
-| `fleet-manager` | [#1032](https://github.com/menno420/fleet-manager/pull/1032) | `cloud-container` | 2026-09-04-couch-legend-glass-and-garden.md |
-| `fleet-manager` | [#1020](https://github.com/menno420/fleet-manager/pull/1020) | `cloud-container` | 2026-09-04-estate-truth-baseline.md |
-| `spider-bot` | [#3](https://github.com/menno420/spider-bot/pull/3) | `cloud-container` | 2026-09-04-ai-operations-tranche-1.md |
+| `superbot` | [#2504](https://github.com/menno420/superbot/pull/2504) | `cloud-container` | 2026-12-22-timed-access-transcript-none.md |
 
 ## What ran where
 
 | venue | cards |
 |---|--:|
-| `cloud-container` | 47 |
-| `unstated` | 8 |
-| `local-desktop` | 3 |
-| `chatgpt-work` | 2 |
-| `other` | 1 |
+| `cloud-container` | 48 |
 
 `unstated` is an honest null, never a guess: a card with no
 📍 Venue: line means nobody said, not `cloud-container`.
@@ -45,78 +39,61 @@ and nothing else. This is the split that made the log necessary.
 
 | repo | cards | reachable from a fleet-manager session without this log |
 |---|--:|---|
-| `fleet-manager` | 53 | yes |
-| `substrate-kit` | 2 | **no** |
-| `couch-legend` | 2 | **no** |
-| `websites` | 2 | **no** |
-| `spider-swing` | 1 | **no** |
-| `spider-bot` | 1 | **no** |
+| `superbot` | 35 | **no** |
+| `fleet-manager` | 13 | yes |
 
 ## Sessions, newest first
 
 | date | repo | venue | model | status | card |
 |---|---|---|---|---|---|
-| 2026-09-04 | `substrate-kit` | `cloud-container` | opus-5 | `complete` | [2026-09-04-adoption-profiles-k1-k5.md](https://github.com/menno420/substrate-kit/blob/HEAD/.sessions/2026-09-04-adoption-profiles-k1-k5.md) |
-| 2026-09-04 | `spider-swing` | `cloud-container` | opus-5 | `complete` | [2026-09-04-spider-bot-support-feed.md](https://github.com/menno420/spider-swing/blob/HEAD/.sessions/2026-09-04-spider-bot-support-feed.md) |
-| 2026-09-04 ⏳ | `spider-bot` | `cloud-container` | opus-5 | `complete` | [2026-09-04-ai-operations-tranche-1.md](https://github.com/menno420/spider-bot/pull/3/files) |
-| 2026-09-04 | `fleet-manager` | `cloud-container` | Opus 5 | `complete` | [2026-09-04-continuation-prompt-state-fix.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-09-04-continuation-prompt-state-fix.md) |
-| 2026-09-04 | `fleet-manager` | `cloud-container` | Opus 5 | `complete` | [2026-09-04-couch-legend-handoff-records.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-09-04-couch-legend-handoff-records.md) |
-| 2026-09-04 | `fleet-manager` | `cloud-container` | Opus 5 | `complete` | [2026-09-04-couch-legend-long-form-route.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-09-04-couch-legend-long-form-route.md) |
-| 2026-09-04 | `fleet-manager` | `cloud-container` | opus-5 | `complete` | [2026-09-04-spider-bot-ai-ops.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-09-04-spider-bot-ai-ops.md) |
-| 2026-09-04 | `fleet-manager` | `cloud-container` | Opus 5 | `complete` | [2026-09-04-spider-bot-handoff.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-09-04-spider-bot-handoff.md) |
-| 2026-09-04 | `fleet-manager` | `cloud-container` | opus-5 | `complete` | [2026-09-04-substrate-kit-k1-k5-landed.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-09-04-substrate-kit-k1-k5-landed.md) |
-| 2026-09-04 | `fleet-manager` | `cloud-container` | opus-5 | `complete` | [2026-09-04-superbot-rebuild-comparative-review.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-09-04-superbot-rebuild-comparative-review.md) |
-| 2026-09-04 ⏳ | `fleet-manager` | `cloud-container` | fable-5 | `in-progress` | [2026-09-04-couch-legend-glass-and-garden.md](https://github.com/menno420/fleet-manager/pull/1032/files) |
-| 2026-09-04 ⏳ | `fleet-manager` | `cloud-container` | withheld | `complete` | [2026-09-04-estate-truth-baseline.md](https://github.com/menno420/fleet-manager/pull/1020/files) |
-| 2026-09-04 | `couch-legend` | `cloud-container` | Opus 5 | `complete` | [2026-09-04-the-couch-keepsakes.md](https://github.com/menno420/couch-legend/blob/HEAD/.sessions/2026-09-04-the-couch-keepsakes.md) |
-| 2026-09-04 ⏳ | `couch-legend` | `cloud-container` | fable-5 | `in-progress` | [2026-09-04-the-glass-and-the-garden.md](https://github.com/menno420/couch-legend/pull/20/files) |
-| 2026-09-03 | `websites` | `chatgpt-work` | GPT | `complete` | [2026-09-03-live-walkthrough-chatgpt-work.md](https://github.com/menno420/websites/blob/HEAD/.sessions/2026-09-03-live-walkthrough-chatgpt-work.md) |
-| 2026-09-03 | `websites` | `cloud-container` | Claude Fable 5 | `complete` | [2026-09-03-review-site-navigation-examples.md](https://github.com/menno420/websites/blob/HEAD/.sessions/2026-09-03-review-site-navigation-examples.md) |
-| 2026-09-03 | `fleet-manager` | `cloud-container` | Fable 5.1 | `complete` | [2026-09-03-final-eap-mail-draft.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-09-03-final-eap-mail-draft.md) |
-| 2026-09-03 | `fleet-manager` | `cloud-container` | withheld | `complete` | [2026-09-03-final-eap-mail-rewrite-after-reviews.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-09-03-final-eap-mail-rewrite-after-reviews.md) |
-| 2026-09-03 | `fleet-manager` | `cloud-container` | fable-5 | `complete` | [2026-09-03-review-site-pass.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-09-03-review-site-pass.md) |
-| 2026-09-03 | `fleet-manager` | `cloud-container` | fable-5 | `complete` | [2026-09-03-review-site-prompt-crossref-fix.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-09-03-review-site-prompt-crossref-fix.md) |
-| 2026-09-03 | `fleet-manager` | `cloud-container` | fable-5 | `complete` | [2026-09-03-review-site-walkthrough-prompt.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-09-03-review-site-walkthrough-prompt.md) |
-| 2026-09-02 | `fleet-manager` | `cloud-container` | fable-5 | `complete` | [2026-09-02-eap-pr-review-and-codex-round-cap.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-09-02-eap-pr-review-and-codex-round-cap.md) |
-| 2026-09-02 | `fleet-manager` | `cloud-container` | sonnet-5 | `complete` | [2026-09-02-night-fleet-eap-audit.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-09-02-night-fleet-eap-audit.md) |
-| 2026-09-02 | `fleet-manager` | `cloud-container` | fable-5 | `complete` | [2026-09-02-review-site-continuation-prompt.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-09-02-review-site-continuation-prompt.md) |
-| 2026-09-02 | `fleet-manager` | `cloud-container` | fable-5 | `complete` | [2026-09-02-review-sitting-codex-gemini-and-the-stop-hook.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-09-02-review-sitting-codex-gemini-and-the-stop-hook.md) |
-| 2026-09-01 | `substrate-kit` | `unstated` | sonnet-5 | `complete` | [2026-09-01-git-freshness-orientation-section.md](https://github.com/menno420/substrate-kit/blob/HEAD/.sessions/2026-09-01-git-freshness-orientation-section.md) |
-| 2026-09-01 | `fleet-manager` | `cloud-container` | withheld | `complete` | [2026-09-01-docs-readme-count-correction.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-09-01-docs-readme-count-correction.md) |
-| 2026-09-01 | `fleet-manager` | `cloud-container` | withheld | `complete` | [2026-09-01-door-test-and-room-indexes.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-09-01-door-test-and-room-indexes.md) |
-| 2026-09-01 | `fleet-manager` | `cloud-container` | withheld | `complete` | [2026-09-01-door-test-level4-correction.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-09-01-door-test-level4-correction.md) |
-| 2026-09-01 | `fleet-manager` | `cloud-container` | withheld | `complete` | [2026-09-01-findings-index-bundle-foldings.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-09-01-findings-index-bundle-foldings.md) |
-| 2026-09-01 | `fleet-manager` | `cloud-container` | withheld | `complete` | [2026-09-01-label-trap-documented.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-09-01-label-trap-documented.md) |
-| 2026-09-01 | `fleet-manager` | `unstated` | sonnet-5 | `complete` | [2026-09-01-merge-intent-workbook-generations.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-09-01-merge-intent-workbook-generations.md) |
-| 2026-09-01 | `fleet-manager` | `cloud-container` | withheld | `complete` | [2026-09-01-misread-claim-correction.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-09-01-misread-claim-correction.md) |
-| 2026-09-01 | `fleet-manager` | `cloud-container` | withheld | `complete` | [2026-09-01-owner-naming-rule.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-09-01-owner-naming-rule.md) |
-| 2026-09-01 | `fleet-manager` | `cloud-container` | withheld | `complete` | [2026-09-01-owner-nested-folder-shape.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-09-01-owner-nested-folder-shape.md) |
-| 2026-09-01 | `fleet-manager` | `cloud-container` | withheld | `complete` | [2026-09-01-owner-workbook-expansion.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-09-01-owner-workbook-expansion.md) |
-| 2026-09-01 | `fleet-manager` | `local-desktop` | fable-5 | `complete` | [2026-09-01-restate-block-and-owner-direction.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-09-01-restate-block-and-owner-direction.md) |
-| 2026-09-01 | `fleet-manager` | `cloud-container` | withheld | `complete` | [2026-09-01-why-agents-misread.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-09-01-why-agents-misread.md) |
-| 2026-09-01 | `fleet-manager` | `cloud-container` | withheld | `complete` | [2026-09-01-workbook-review-corrections.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-09-01-workbook-review-corrections.md) |
-| 2026-08-31 | `fleet-manager` | `local-desktop` | GPT-5 family | `complete` | [2026-08-31-first-owner-intent-answer.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-08-31-first-owner-intent-answer.md) |
-| 2026-08-31 | `fleet-manager` | `other` | GPT-5 family | `complete` | [2026-08-31-owner-intent-workbooks.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-08-31-owner-intent-workbooks.md) |
-| 2026-08-31 | `fleet-manager` | `local-desktop` | GPT-5 family | `complete` | [2026-08-31-remove-superbot-combination-inference.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-08-31-remove-superbot-combination-inference.md) |
-| 2026-08-31 | `fleet-manager` | `cloud-container` | withheld | `complete` | [2026-08-31-sessionstart-orientation-hook.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-08-31-sessionstart-orientation-hook.md) |
-| 2026-08-30 | `fleet-manager` | `unstated` | withheld | `complete` | [2026-08-30-fresh-start-redirect-capture.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-08-30-fresh-start-redirect-capture.md) |
-| 2026-08-30 | `fleet-manager` | `cloud-container` | withheld | `complete` | [2026-08-30-fresh-start-structure-sitting.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-08-30-fresh-start-structure-sitting.md) |
-| 2026-08-30 | `fleet-manager` | `chatgpt-work` | gpt-5.6 | `complete` | [2026-08-30-independent-fresh-start-review.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-08-30-independent-fresh-start-review.md) |
-| 2026-08-30 | `fleet-manager` | `unstated` | withheld | `complete` | [2026-08-30-structure-sketch-consults.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-08-30-structure-sketch-consults.md) |
-| 2026-08-29 | `fleet-manager` | `cloud-container` | withheld | `complete` | [2026-08-29-audit-banner-counts.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-08-29-audit-banner-counts.md) |
-| 2026-08-29 | `fleet-manager` | `cloud-container` | withheld | `complete` | [2026-08-29-audit-catalogue-export.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-08-29-audit-catalogue-export.md) |
-| 2026-08-29 | `fleet-manager` | `cloud-container` | withheld | `complete` | [2026-08-29-audit-od26-reconcile.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-08-29-audit-od26-reconcile.md) |
-| 2026-08-29 | `fleet-manager` | `cloud-container` | withheld | `complete` | [2026-08-29-audits-review-fleet-preflight-dissection.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-08-29-audits-review-fleet-preflight-dissection.md) |
-| 2026-08-29 | `fleet-manager` | `cloud-container` | withheld | `complete` | [2026-08-29-codex-trigger-and-model-slot.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-08-29-codex-trigger-and-model-slot.md) |
-| 2026-08-29 | `fleet-manager` | `cloud-container` | withheld | `complete` | [2026-08-29-disposition-tally-fix.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-08-29-disposition-tally-fix.md) |
-| 2026-08-29 | `fleet-manager` | `cloud-container` | withheld | `complete` | [2026-08-29-fleet-orchestration-retro.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-08-29-fleet-orchestration-retro.md) |
-| 2026-08-29 | `fleet-manager` | `unstated` | withheld | `complete` | [2026-08-29-fm981-round2-consumption.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-08-29-fm981-round2-consumption.md) |
-| 2026-08-29 | `fleet-manager` | `unstated` | withheld | `complete` | [2026-08-29-initiative-loop-capture.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-08-29-initiative-loop-capture.md) |
-| 2026-08-29 | `fleet-manager` | `cloud-container` | withheld | `complete` | [2026-08-29-lane-denominator-fix.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-08-29-lane-denominator-fix.md) |
-| 2026-08-29 | `fleet-manager` | `cloud-container` | withheld | `complete` | [2026-08-29-model-slot-grammar.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-08-29-model-slot-grammar.md) |
-| 2026-08-29 | `fleet-manager` | `unstated` | withheld | `complete` | [2026-08-29-owner-directive-capture-gemini-codex.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-08-29-owner-directive-capture-gemini-codex.md) |
-| 2026-08-29 | `fleet-manager` | `cloud-container` | withheld | `complete` | [2026-08-29-session-card-pr-test.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-08-29-session-card-pr-test.md) |
-| 2026-08-29 | `fleet-manager` | `unstated` | withheld | `complete` | [2026-08-29-session-identity-slot.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-08-29-session-identity-slot.md) |
+| 2026-12-22 ⏳ | `superbot` | `cloud-container` | claude | `in-progress` | [2026-12-22-timed-access-transcript-none.md](https://github.com/menno420/superbot/pull/2504/files) |
+| 2026-12-22 | `fleet-manager` | `cloud-container` | claude | `complete` | [2026-12-22-superbot-and-repo-order-prompt.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-12-22-superbot-and-repo-order-prompt.md) |
+| 2026-12-21 | `superbot` | `cloud-container` | opus-5 | `complete` | [2026-12-21-giveaways.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-21-giveaways.md) |
+| 2026-12-21 | `superbot` | `cloud-container` | claude | `complete` | [2026-12-21-live-test-3-configuration.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-21-live-test-3-configuration.md) |
+| 2026-12-21 | `superbot` | `cloud-container` | claude | `complete` | [2026-12-21-live-test-3-off-switches.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-21-live-test-3-off-switches.md) |
+| 2026-12-21 | `superbot` | `cloud-container` | claude | `complete` | [2026-12-21-live-test-3-privacy.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-21-live-test-3-privacy.md) |
+| 2026-12-21 | `superbot` | `cloud-container` | opus-5 | `complete` | [2026-12-21-reaction-roles-entry.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-21-reaction-roles-entry.md) |
+| 2026-12-21 | `superbot` | `cloud-container` | opus-5 | `complete` | [2026-12-21-retest-b1-roles.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-21-retest-b1-roles.md) |
+| 2026-12-21 | `superbot` | `cloud-container` | opus-5 | `complete` | [2026-12-21-retest-b2-settings.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-21-retest-b2-settings.md) |
+| 2026-12-21 | `superbot` | `cloud-container` | opus-5 | `complete` | [2026-12-21-retest-b3-ai.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-21-retest-b3-ai.md) |
+| 2026-12-21 | `superbot` | `cloud-container` | opus-5 | `complete` | [2026-12-21-retest-b4-small.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-21-retest-b4-small.md) |
+| 2026-12-21 | `superbot` | `cloud-container` | opus-5 | `complete` | [2026-12-21-routing-snowflake-fix.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-21-routing-snowflake-fix.md) |
+| 2026-12-21 | `superbot` | `cloud-container` | opus-5 | `complete` | [2026-12-21-settings-reach-all.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-21-settings-reach-all.md) |
+| 2026-12-21 | `superbot` | `cloud-container` | opus-5 | `complete` | [2026-12-21-swearjar-masks.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-21-swearjar-masks.md) |
+| 2026-12-21 | `superbot` | `cloud-container` | opus-5 | `complete` | [2026-12-21-swearjar.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-21-swearjar.md) |
+| 2026-12-21 | `superbot` | `cloud-container` | opus-5 | `complete` | [2026-12-21-tickets-imagemod-activation.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-21-tickets-imagemod-activation.md) |
+| 2026-12-21 | `superbot` | `cloud-container` | opus-5 | `complete` | [2026-12-21-uwulock-server.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-21-uwulock-server.md) |
+| 2026-12-21 | `superbot` | `cloud-container` | opus-5 | `complete` | [2026-12-21-uwulock-styles.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-21-uwulock-styles.md) |
+| 2026-12-21 | `superbot` | `cloud-container` | opus-5 | `complete` | [2026-12-21-uwulock.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-21-uwulock.md) |
+| 2026-12-21 | `superbot` | `cloud-container` | opus-5 | `complete` | [2026-12-21-xp-levelup-once.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-21-xp-levelup-once.md) |
+| 2026-12-21 | `fleet-manager` | `cloud-container` | opus-5 | `complete` | [2026-12-21-superbot-fresh-server-test-fixes.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-12-21-superbot-fresh-server-test-fixes.md) |
+| 2026-12-21 | `fleet-manager` | `cloud-container` | opus-5 | `complete` | [2026-12-21-superbot-giveaways-swearjar-masks.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-12-21-superbot-giveaways-swearjar-masks.md) |
+| 2026-12-21 | `fleet-manager` | `cloud-container` | claude | `complete` | [2026-12-21-superbot-live-test-3-fixes.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-12-21-superbot-live-test-3-fixes.md) |
+| 2026-12-21 | `fleet-manager` | `cloud-container` | opus-5 | `complete` | [2026-12-21-superbot-live-test-3-prompt.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-12-21-superbot-live-test-3-prompt.md) |
+| 2026-12-21 | `fleet-manager` | `cloud-container` | opus-5 | `complete` | [2026-12-21-superbot-retest-continuation.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-12-21-superbot-retest-continuation.md) |
+| 2026-12-21 | `fleet-manager` | `cloud-container` | opus-5 | `complete` | [2026-12-21-superbot-retest-findings-fixes.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-12-21-superbot-retest-findings-fixes.md) |
+| 2026-12-21 | `fleet-manager` | `cloud-container` | opus-5 | `complete` | [2026-12-21-superbot-retest-prompt.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-12-21-superbot-retest-prompt.md) |
+| 2026-12-21 | `fleet-manager` | `cloud-container` | opus-5 | `complete` | [2026-12-21-superbot-settings-reach-all.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-12-21-superbot-settings-reach-all.md) |
+| 2026-12-21 | `fleet-manager` | `cloud-container` | opus-5 | `complete` | [2026-12-21-superbot-swearjar-uwulock-v2.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-12-21-superbot-swearjar-uwulock-v2.md) |
+| 2026-12-21 | `fleet-manager` | `cloud-container` | opus-5 | `complete` | [2026-12-21-superbot-tickets-imagemod.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-12-21-superbot-tickets-imagemod.md) |
+| 2026-12-20 | `superbot` | `cloud-container` | opus-5 | `complete` | [2026-12-20-count-refresh.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-20-count-refresh.md) |
+| 2026-12-20 | `superbot` | `cloud-container` | opus-5 | `complete` | [2026-12-20-counting-modes-and-names.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-20-counting-modes-and-names.md) |
+| 2026-12-20 | `superbot` | `cloud-container` | opus-5 | `complete` | [2026-12-20-counting-number-emoji.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-20-counting-number-emoji.md) |
+| 2026-12-20 | `superbot` | `cloud-container` | opus-5 | `complete` | [2026-12-20-counting-spaced-emoji.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-20-counting-spaced-emoji.md) |
+| 2026-12-20 | `superbot` | `cloud-container` | opus-5 | `complete` | [2026-12-20-test-report-b1-log-privacy.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-20-test-report-b1-log-privacy.md) |
+| 2026-12-20 | `superbot` | `cloud-container` | opus-5 | `complete` | [2026-12-20-test-report-b2-ai-behaviour.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-20-test-report-b2-ai-behaviour.md) |
+| 2026-12-20 | `superbot` | `cloud-container` | opus-5 | `complete` | [2026-12-20-test-report-b3-broken-commands.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-20-test-report-b3-broken-commands.md) |
+| 2026-12-20 | `superbot` | `cloud-container` | opus-5 | `complete` | [2026-12-20-test-report-b4-setup-consistency.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-20-test-report-b4-setup-consistency.md) |
+| 2026-12-19 | `superbot` | `cloud-container` | opus-5 | `complete` | [2026-12-19-friendlier-ai-persona.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-19-friendlier-ai-persona.md) |
+| 2026-12-19 | `fleet-manager` | `cloud-container` | opus-5 | `complete` | [2026-12-19-superbot-ai-persona.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-12-19-superbot-ai-persona.md) |
+| 2026-12-17 | `superbot` | `cloud-container` | opus-5 | `complete` | [2026-12-17-paragon-degree-v58.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-17-paragon-degree-v58.md) |
+| 2026-12-17 | `superbot` | `cloud-container` | opus-5 | `complete` | [2026-12-17-prohibited-words-v2.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-17-prohibited-words-v2.md) |
+| 2026-12-16 | `superbot` | `cloud-container` | opus-5 | `complete` | [2026-12-16-ai-followup-meta-route.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-16-ai-followup-meta-route.md) |
+| 2026-12-16 | `superbot` | `cloud-container` | opus-5 | `complete` | [2026-12-16-btd6-data-v58-1.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-16-btd6-data-v58-1.md) |
+| 2026-12-16 | `superbot` | `cloud-container` | opus-5 | `complete` | [2026-12-16-btd6-prices-routing.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-16-btd6-prices-routing.md) |
+| 2026-12-16 | `superbot` | `cloud-container` | opus-5 | `complete` | [2026-12-16-btd6-version-facts.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-16-btd6-version-facts.md) |
+| 2026-12-16 | `superbot` | `cloud-container` | opus-5 | `complete` | [2026-12-16-followup-meta-narrow.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-16-followup-meta-narrow.md) |
+| 2026-12-16 | `fleet-manager` | `cloud-container` | opus-5 | `complete` | [2026-12-16-superbot-btd6-v58.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-12-16-superbot-btd6-v58.md) |
 
 ## Invisible work — repositories that moved without a card to explain it
 
@@ -126,14 +103,14 @@ inside the window and has no session card accounting for that push, so
 is a prompt to go and look, not an accusation: a hand-merged owner
 commit is a perfectly good reason to appear here.
 
-| repo | last push | why it is here |
-|---|---|---|
-| `superbot` | 2026-08-31 | newest card is 2026-08-13 — pushed 18 days later with no card for it |
+None — every repository pushed inside the window left a card for it.
 
 ## Repositories with no card protocol at all
 
 No `.sessions/` directory, so no session there can ever appear above.
 Adopting substrate-kit is what closes this, per repository.
-Non-archived only, like everything else here.
+Public and non-archived only, like everything else here.
 
-`curious-research`, `estate-backups`, `superbot-plugin-hello`
+None.
+
+Not checked, because the session that generated this file had no access to them: `couch-legend`, `creator-kit`, `curious-research`, `gba-homebrew`, `idea-engine`, `product-forge`, `sim-lab`, `spider-bot`, `spider-swing`, `substrate-kit`, `superbot-next`, `superbot-plugin-hello`, `venture-lab`, `websites`.

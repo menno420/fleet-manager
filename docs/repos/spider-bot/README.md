@@ -52,7 +52,7 @@ presets, a locked visual system — the **closed-test clock** read out of the
 guild audit log, **membership memory** (roles restored on rejoin, the tester
 role deliberately never), and Railway IaC with build watch patterns.
 
-`superbot` (live, frozen) is its behavior/UX oracle and `superbot-next`
+`superbot` (live, still being improved) is its behavior/UX oracle and `superbot-next`
 (parked) its architecture donor — every reuse gets a row in the repo's
 `docs/extraction-ledger.md` (12 rows at 2026-09-04). Neither source repo is
 ever modified.

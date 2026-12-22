@@ -177,6 +177,15 @@ def main() -> int:
         # catch a regression, and this one had just been offered as the reason a
         # future finding would "land against a suite that fails".
         ("doc-route patterns", [sys.executable, "tools/test_doc_route_patterns.py"]),
+        # The activity log is committed to this public repository. Its suite is
+        # what holds the rule that a private repository's name and card titles
+        # never reach it, and that an unread repository is reported as unread.
+        ("activity log tests", [sys.executable, "tools/test_estate_activity.py"]),
+        # Offline: proves the estate index check can notice a repository on the
+        # account that has no row. The comparison with the live account needs
+        # credentials, so it stays a command a session runs (`--live`).
+        ("estate index selftest",
+         [sys.executable, "scripts/check_estate_index.py", "--selftest"]),
     ):
         rc = run(label, argv)
         if rc != 0:
