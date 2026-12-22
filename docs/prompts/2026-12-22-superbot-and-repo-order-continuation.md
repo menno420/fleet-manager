@@ -56,8 +56,11 @@ THE WORK, IN THIS ORDER (one focused PR per step; use CI waits for the next step
    - Replace FROZEN in those places with what is true: live and actively improved; a
      successor is planned and waits on OQ-SUPERBOT-SUCCESSOR-SCOPE. Keep the history, mark it dated.
    - superbot has no root README. Add a short one: what it is, where to start, how to check a change.
-   - Bring docs/ESTATE.md up to date against the live account and `python3 tools/estate_activity.py
-     refresh`, and make check_estate_index.py able to notice a repository that isn't listed.
+   - Bring docs/ESTATE.md up to date against the live account, and make check_estate_index.py able to
+     notice a repository that isn't listed.
+   - `python3 tools/estate_activity.py refresh` also copies the session-card names of PRIVATE
+     repositories into docs/activity/estate-log.md, which is public. Make it leave private
+     repositories out before you run it, and check the diff before you commit it.
    - In superbot's .sessions/2026-12-21-live-test-3-configuration.md, "No second round" is wrong:
      Codex also ran on 01651ec, clean.
 3. Turn the bug classes the live tests keep finding into tests; fix what they uncover. Start with
