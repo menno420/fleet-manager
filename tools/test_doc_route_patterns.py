@@ -100,6 +100,16 @@ SHALLOW_MUST_FIRE = [
     ("piped count", "git log --pretty=format:%an | wc -l"),
 ]
 
+MOVE = "moving-a-file"
+MOVE_CASES = [
+    ("a document moved by hand", "git mv docs/old.md docs/archive/old.md", True),
+    ("in another checkout", "git -C ../superbot mv docs/planning/a.md docs/archive/", True),
+    ("plain mv", "cd x && mv docs/a.md docs/b/a.md", True),
+    ("the tool itself", "python3 tools/archive_move.py docs/a.md --to docs/archive --apply", False),
+    ("a code file", "git mv tools/a.py tools/b.py", False),
+    ("a scratch file", "mv /tmp/a.txt /tmp/b.txt", False),
+]
+
 
 # ---------------------------------------------------------------- plumbing --
 # The cases above test PATTERNS. These test the ROUTING that carries them, a
@@ -326,10 +336,15 @@ def main() -> int:
         if not fires(shallow, text):
             failures.append(f"{SHALLOW}: SHOULD FIRE but is silent — {label}: {text!r}")
 
+    move = patterns(MOVE)
+    for label, text, expect in MOVE_CASES:
+        if fires(move, text) != expect:
+            failures.append(f"{MOVE}: should {'fire' if expect else 'be silent'} — {label}: {text!r}")
+
     plumbing_cases = len(CLAIM_ROUTES) * 3 + 2 + len(BASH_AUTHORING) + len(CARD_PATH_CASES) + len(E2E_CASES)
     total = (len(MUST_FIRE) + len(MUST_BE_SILENT) + len(SHALLOW_MUST_FIRE)
              + len(LABEL_MUST_FIRE) + len(LABEL_MUST_BE_SILENT)
-             + plumbing_cases)
+             + len(MOVE_CASES) + plumbing_cases)
     if failures:
         for f in failures:
             print(f"FAIL  {f}")

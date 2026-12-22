@@ -181,6 +181,9 @@ def main() -> int:
         # what holds the rule that a private repository's name and card titles
         # never reach it, and that an unread repository is reported as unread.
         ("activity log tests", [sys.executable, "tools/test_estate_activity.py"]),
+        # The tool rewrites links across a whole repository in one go, so a
+        # regression in it is a hundred wrong links rather than one.
+        ("archive move tests", [sys.executable, "tools/test_archive_move.py"]),
         # Offline: proves the estate index check can notice a repository on the
         # account that has no row. The comparison with the live account needs
         # credentials, so it stays a command a session runs (`--live`).
