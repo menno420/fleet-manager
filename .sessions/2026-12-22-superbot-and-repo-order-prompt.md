@@ -31,13 +31,19 @@ run showed that it writes the card names of private repositories into the public
 `docs/activity/estate-log.md` (`mornight-library`: 0 lines there now, 10 after the run). The output was
 discarded, not committed. The prompt now says to fix the tool first.
 
+## What "order" means (same session, after merge)
+
+Owner, live: *"I mean, make things easier to find and in a more logical place etc, wherever
+applicable."* Recorded in `docs/decisions.md` (the last entry). The prompt gained a step for it, with
+counts from both main branches: 100 finished plans at the top level of superbot's `docs/planning/`, 93
+of them not mentioned in `disbot/`; 65 files directly in this repo's `docs/`, 18 of them dated.
+
 ## Close-out
 
 - Layer-2 handoff: docs/repos/superbot/README.md, the third live test thread gains the "Next" pointer
   and the rule for what holds a PR.
 - Capability delta: none new.
-- ⚑ Inference in the prompt: "order the repos" is read as OD-20's clear documentation, not as building
-  the new `estate` hub, and superbot is described as no longer frozen. Both are marked there as his to
+- ⚑ Inference in the prompt: superbot is described as no longer frozen. It is marked there as his to
   correct.
 - ⟲ Previous-session review: fm #1071 recorded a cause ("auto-merge already armed") without reading the
   event log. The stop hook's question made the check happen; the log showed the opposite order.
