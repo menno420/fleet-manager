@@ -34,7 +34,7 @@ is its architecture donor rather than the deployment target
 pre-repository plan is
 [`docs/planning/2026-08-21-game-community-bot/`](../../planning/2026-08-21-game-community-bot/README.md).
 
-Three facts a fresh session needs that the repo will not volunteer
+Facts a fresh session needs that the repo will not volunteer
 (`MEASURED` 2026-08-21, fm #878 review):
 
 - **There is no root README.** The repo's real entry is
@@ -43,6 +43,10 @@ Three facts a fresh session needs that the repo will not volunteer
 - **8 open PRs are all dependabot, parked by doctrine** — D‑0017 explicitly
   exempts third-party automation (`../../decisions.md` § D‑0017); do not start
   dispositioning them as abandoned session work.
+- **What holds a PR** (`MEASURED` 2026-12-21 from the event log of sb #2501 and #2502): the unfinished
+  session card. The `do-not-automerge` label only stops auto-merge if it is on the PR when it opens,
+  because `auto-merge-enabler.yml` runs on open, reopen and ready and reads the labels of that event.
+  It does stop the automatic Codex review, if it is on before the finished card is pushed.
 - **Working contract:** required check on `main` is `Code Quality`; the kit
   gate (`python3 bootstrap.py check --strict`) runs **honestly red at 2**
   (orientation-budget, enforcement-unwired) — expected, never "fixed" by
@@ -109,9 +113,14 @@ pausing them; a public transcript channel is allowed after a second click.
 - During a prize session only the winners, the bot and Administrators see `#proof`; other staff get it
   back when it ends.
 - A prize session started before sb #2501 has no saved permissions and ends read-only for everyone.
-- The prize panel's **Timed Access** button opens a second form from a form, which Discord doesn't
-  allow, so it probably never works (`REASONED` from the code, not tried).
+- The prize panel's **Timed Access** button can't finish: `disbot/views/proof_channel.py:52` answers a
+  submitted form with a second form, and Discord's docs list that response as "Not available for
+  `MODAL_SUBMIT`". It is the only one of the 82 submit handlers that does so directly (`MEASURED`
+  over the source at `dbf2ad8`; not pressed in Discord). `!timedprize` uses no form.
 - Once set, a ticket transcript channel can be changed but not cleared, anywhere in the bot.
+
+**Next:** [`the 2026-12-22 continuation prompt`](../../prompts/2026-12-22-superbot-and-repo-order-continuation.md)
+fixes those two and corrects this page's "FROZEN".
 
 **Still untested:** what ordinary members can see and do. It needs a second, non-staff account in a
 test server. The live test was blocked on it too.

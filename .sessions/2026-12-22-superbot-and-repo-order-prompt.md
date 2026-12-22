@@ -1,0 +1,38 @@
+# 2026-12-22 — superbot + repo order: continuation prompt, and two corrections (record only)
+
+> **Status:** `in-progress`
+
+- **📊 Model:** claude · high · docs-only
+- **📍 Venue:** cloud-container
+- **🔗 Session:** [session_01QRypXYbLXWiVb3EqmWMeDH](https://claude.ai/code/session_01QRypXYbLXWiVb3EqmWMeDH) · "SuperBot P1 fixes from live test"
+
+**Second records PR this session, stated reason:** the owner asked for this prompt after fm #1071 had
+merged.
+
+## Mission
+
+Owner, live: *"You can make a continuation prompt for the next claude session to improve the bot
+further and to order the repos a bit moree etc."*
+
+## What happened
+
+- `docs/prompts/2026-12-22-superbot-and-repo-order-continuation.md`: the prompt. Preflight at superbot
+  `dbf2ad8` and fm `dd8fba8`.
+- Measured for it: 29 repositories in `list_repos` against 28 rows in `docs/ESTATE.md`
+  (`mornight-library` is the missing one); 34 superbot PRs merged since 1 December while the front
+  doors say FROZEN; 1 of 82 form submit handlers opens a second form; 17 open PRs; 148 and 51 branches.
+- Two mistakes of mine corrected: the number of Codex rounds, and why the `do-not-automerge` label did
+  not hold sb #2501 and #2502 (`.sessions/2026-12-21-superbot-live-test-3-fixes.md`).
+
+## Close-out
+
+- Layer-2 handoff: docs/repos/superbot/README.md, the third live test thread gains the "Next" pointer
+  and the rule for what holds a PR.
+- Capability delta: none new.
+- ⚑ Inference in the prompt: "order the repos" is read as OD-20's clear documentation, not as building
+  the new `estate` hub, and superbot is described as no longer frozen. Both are marked there as his to
+  correct.
+- ⟲ Previous-session review: fm #1071 recorded a cause ("auto-merge already armed") without reading the
+  event log. The stop hook's question made the check happen; the log showed the opposite order.
+- 💡 Session idea: let `scripts/check_estate_index.py` compare its rows with the account's live
+  repository list, so a new repository can't stay invisible for weeks.

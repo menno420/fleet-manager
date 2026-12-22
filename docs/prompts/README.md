@@ -2,6 +2,12 @@
 
 > **Status:** `living-ledger`
 
+> **Live, added 2026-12-22:**
+> [`2026-12-22-superbot-and-repo-order-continuation.md`](2026-12-22-superbot-and-repo-order-continuation.md) —
+> continuation prompt for the Claude session that improves SuperBot further (two known bugs, then
+> guard tests) and puts the repositories in order (front doors that call superbot frozen, the estate
+> index, a list of loose ends).
+>
 > **Added 2026-12-21 (fifth), consumed the same day** by the session that landed sb #2501, #2502 and
 > #2503:
 > [`2026-12-21-superbot-live-test-3-fixes-continuation.md`](2026-12-21-superbot-live-test-3-fixes-continuation.md) —
