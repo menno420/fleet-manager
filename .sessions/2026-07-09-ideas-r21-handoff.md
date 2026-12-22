@@ -11,7 +11,7 @@
 2. Playbook **R21** (friction → rule): REST merge-on-green is the PRIMARY
    landing path on born-red and no-CI repos; align
    `docs/gen2-blueprint.md`'s merge-mechanism wording with it.
-3. Update `docs/handoff-2026-07-09.md` + `docs/dispatch-log.md` with
+3. Update `docs/archive/handoff-2026-07-09.md` + `docs/dispatch-log.md` with
    tonight's arc (wind-down 7/9, PR #10 package, venture-lab seeded +
    green light, EAP window extended to 2026-07-14, Anthropic follow-up
    in-flight).

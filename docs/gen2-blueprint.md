@@ -21,7 +21,7 @@
 > being revised: [`prompts/README.md`](prompts/README.md).
 >
 > **Changelog:** 2026-07-09 (late evening) — finalized by the successor
-> session per [`handoff-2026-07-09.md`](handoff-2026-07-09.md): measured
+> session per [`handoff-2026-07-09.md`](archive/handoff-2026-07-09.md): measured
 > ping read-latencies folded into §2a wake cadence, §5 open items resolved
 > (retro deliverables reconciled at HEAD, venture-lab founding text
 > finalized), status `plan` → `binding`.

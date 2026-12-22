@@ -8,9 +8,9 @@
 
 The owner is archiving the current manager chat. This PR commits everything from that
 session not yet durable, as the successor package (mirrors the gen-1 succession model,
-`docs/handoff-2026-07-09.md`). About to land:
+`docs/archive/handoff-2026-07-09.md`). About to land:
 
-1. **`docs/handoff-2026-07-10.md`** (badge: `owner-guidance`) — the manager-successor
+1. **`docs/archive/handoff-2026-07-10.md`** (badge: `owner-guidance`) — the manager-successor
    package: read order for the next manager chat, live fleet state, in-flight/promises
    (⚑B/⚑D freeze, gen-3 gate, ORDERs 001–004, economics-ledger deadline, Anthropic
    follow-up), and the hard-won delivery-channel SOP (PR-comment + ack token).
@@ -31,7 +31,7 @@ toggle unavailable; no arm attempt).
 
 All declared deliverables landed (work commit 7625ee9 + this flip) on PR #24:
 
-- **`docs/handoff-2026-07-10.md`** — succession package mirroring the gen-1
+- **`docs/archive/handoff-2026-07-10.md`** — succession package mirroring the gen-1
   handoff shape: read order (playbook → handoff → round3-launch-pack §1 →
   night-review → owner-queue → own inbox ORDERs → gen2-launch-record); live
   state (gen-2 running, per-seat routines with trading+kit ACTIVE proven /

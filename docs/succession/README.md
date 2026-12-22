@@ -5,6 +5,9 @@
 > **Tier: RECORD** — historical record — dated evidence, provenance not certified accuracy; never the answer to what is happening now.
 > Where you are in the estate: [the map](../MAP.md).
 
+- **Belongs here:** the July 2026 handovers. Closed: add nothing.
+- **Not here:** a handover to a new session ([`prompts/`](../prompts/README.md)), or where a repository stands ([`repos/`](../repos/README.md)).
+
 The baton passes between coordinator seats that no longer exist. True of their dates.
 
 | file | what it is |

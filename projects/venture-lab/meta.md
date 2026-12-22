@@ -6,7 +6,7 @@
 - **Lane state: LIVE-BUT-DARK — the riskiest lane state in the fleet.** The
   repo is active (PRs #2–#9 merged; #9 squash `95b755b` 05:11:50Z put the
   sellable buyer zips on main) but the lane has NO CLOCK (`list_triggers`
-  shows no venture-lab trigger — fm `docs/launch-readiness-2026-07-10.md`
+  shows no venture-lab trigger — fm `docs/archive/launch-readiness-2026-07-10.md`
   §"Gap found live") and its heartbeat is STALE at 2026-07-10T04:57:30Z
   (`control/status.md` @ `a22b403` still says "PR #9 awaiting owner merge" —
   false since 05:11Z). Three ORDERs sit unexecuted at `control/inbox.md` @
@@ -62,7 +62,7 @@
 <details><summary>Prior per-part deployment detail (pre-restamp, historical)</summary>
 
 - `instructions.md` — **NOTHING EVER DEPLOYED AS SUCH.** The held gen-2 package was never pasted; its predecessor `venture-lab-draft.md` also ❌ NOT deployed. The lane ran on system-prompt identity + in-repo docs only — no Custom-Instructions paste record exists. (fm `docs/proposals/instructions/venture-lab.md` @ `f28dd12`; `docs/prompts/README.md` row; inventory-hub §A row 3 + §B; inventory-lanes §4.)
-- `coordinator-prompt.md` — **NOT deployed**: no seat prompt has ever existed for this lane (no succession/boot brief on main, launch-readiness sweep; ORDER 004 orders one written). (fm `docs/launch-readiness-2026-07-10.md` §9; `control/inbox.md` ORDER 004 @ `f999ddf`.)
+- `coordinator-prompt.md` — **NOT deployed**: no seat prompt has ever existed for this lane (no succession/boot brief on main, launch-readiness sweep; ORDER 004 orders one written). (fm `docs/archive/launch-readiness-2026-07-10.md` §9; `control/inbox.md` ORDER 004 @ `f999ddf`.)
 - `setup-script.sh` — **NOT deployed**: no setup script exists anywhere in the venture-lab repo; what the console env field holds is unverifiable from in-repo (no paste record). (inventory-lanes §4 + matrix; fm `environments/archetypes.md` venture row.)
 - `failsafe-prompt.md` — **NOT ARMED**: lane was clockless; ORDER 002 unexecuted; arming rides the fresh boot. (fm launch-readiness §"Gap found live" + §9; `control/inbox.md` ORDER 002 @ `f999ddf`; `control/status.md` @ `a22b403`.)
 
@@ -81,7 +81,7 @@
 - fleet-manager @ `0eaa668` (origin/main, newer than the inventory's
   `702ba89` — files re-fetched at this HEAD): `docs/proposals/instructions/
   venture-lab.md` @ `f28dd12` (the held gen-2 package — re-base source) ·
-  `docs/launch-readiness-2026-07-10.md` §9 (venture verdict BLOCKED-ON-5,
+  `docs/archive/launch-readiness-2026-07-10.md` §9 (venture verdict BLOCKED-ON-5,
   frozen clicks, self-landable-path recommendation (b)) ·
   `environments/archetypes.md` (python-lab row) ·
   `environments/templates/env-vars.md` (names-only rule).

@@ -4,7 +4,7 @@
 
 📊 Model: Claude Fable (Claude 5 family) · unstated · docs-only
 
-About to: measure the owner-swept fleet live and true docs/eap-audit-collection.md, docs/dispatch-log.md, docs/owner-queue.md, docs/eap-owner-checklist-2026-07-14.md, docs/fleet-triage.md to the measurement. Final pre-archive record.
+About to: measure the owner-swept fleet live and true docs/eap-audit-collection.md, docs/dispatch-log.md, docs/owner-queue.md, docs/archive/eap-owner-checklist-2026-07-14.md, docs/fleet-triage.md to the measurement. Final pre-archive record.
 
 Close-out: records trued in commit 0471252; final pre-archive heartbeat committed (84fabd5, updated 2026-07-14T16:15:12Z); origin/main (#204 roster regen) merged in cleanly.
 

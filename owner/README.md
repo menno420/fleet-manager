@@ -6,7 +6,7 @@
 > what needs your attention was spread across several surfaces you had to
 > already know about; it is swept from them so it cannot go stale.
 >
-> generated-at 2026-12-22T00:20:06Z
+> generated-at 2026-12-22T07:47:23Z
 
 **What is here:** things only you can decide · questions written for you ·
 documents waiting for your own words · piles that need triage. **What is
@@ -133,11 +133,11 @@ for your words to replace the inferences:
 
 <details><summary>12 more, filed historical — seat-era apparatus (<code>docs/prompts/</code>, <code>docs/proposals/</code>) or dated before the program closed 2026-07-21. Listed so the demotion is visible and arguable, not hidden.</summary>
 
-- [`docs/eap-final-email-draft-2026-07-14.md`](../docs/eap-final-email-draft-2026-07-14.md)
-- [`docs/eap-owner-checklist-2026-07-14.md`](../docs/eap-owner-checklist-2026-07-14.md)
-- [`docs/handoff-2026-07-09.md`](../docs/handoff-2026-07-09.md)
-- [`docs/handoff-2026-07-10.md`](../docs/handoff-2026-07-10.md)
-- [`docs/merge-queue-2026-07-09.md`](../docs/merge-queue-2026-07-09.md)
+- [`docs/archive/eap-final-email-draft-2026-07-14.md`](../docs/archive/eap-final-email-draft-2026-07-14.md)
+- [`docs/archive/eap-owner-checklist-2026-07-14.md`](../docs/archive/eap-owner-checklist-2026-07-14.md)
+- [`docs/archive/handoff-2026-07-09.md`](../docs/archive/handoff-2026-07-09.md)
+- [`docs/archive/handoff-2026-07-10.md`](../docs/archive/handoff-2026-07-10.md)
+- [`docs/archive/merge-queue-2026-07-09.md`](../docs/archive/merge-queue-2026-07-09.md)
 - [`docs/prompts/external-review-opus-2026-07-09.md`](../docs/prompts/external-review-opus-2026-07-09.md)
 - [`docs/prompts/external-review-sonnet-2026-07-09.md`](../docs/prompts/external-review-sonnet-2026-07-09.md)
 - [`docs/prompts/game-lab-founding.md`](../docs/prompts/game-lab-founding.md)

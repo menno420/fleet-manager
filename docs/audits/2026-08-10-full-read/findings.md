@@ -1093,7 +1093,7 @@ Spider" is 14 — comfortable.
 
 **Closed 2026-08-11 (fm #849):** the same era note carries the double supersession of R21 (superseded 2026-07-11 by UNIVERSAL v4 §2.4; that clause reversed 2026-07-18/19, fm #308/#309/R30) so all eight citations are disarmed at the front door — and names the max-one-status-PR rule as one of `[D‑0016]`'s two live narrow caps. Prove: `grep -c 'R21 was SUPERSEDED 2026-07-11' docs/gen2-blueprint.md` → **1**.
 
-### D67. `docs/handoff-2026-07-10.md:13` — contradiction
+### D67. `docs/archive/handoff-2026-07-10.md:13` — contradiction
 
 > 1. `playbook.md` — **R1–R23, all binding** (R22 visibility guard
 
@@ -1101,11 +1101,11 @@ Spider" is 14 — comfortable.
 
 **Actually:** docs/playbook.md now carries a 'Mixed-era banner, 2026-08-10' saying the dispatch, control-bus, roster, wake-chain and seat-liveness rules 'describe the closed autonomous program and are historical', and that only R1/R2, R16/R17, R22/R24, R29/R30 remain useful. The playbook also now runs to R30, not R23. Every peer seat-era doc got an era banner (MISSION.md 'Era note, 2026-08-08'; docs/NEXT-TASKS.md 'SUPERSEDED'; docs/fleet-triage.md 'Historical snapshot'; docs/roster.md 'RETIRED 2026-08-07'; playbook.md itself) — this handoff did not, and still presents a live read order, a live ORDER/inbox delivery SOP, and a false wall at line 98 ('No cross-session send tools exist in this org').
 
-**Check it:** `grep -n 'R1–R23' docs/handoff-2026-07-10.md; sed -n '1,12p' docs/playbook.md; grep -oE 'R[0-9]+' docs/playbook.md | sed 's/R//' | sort -n | uniq | tail -3; grep -niE 'historical|superseded|retired|era.note' docs/handoff-2026-07-10.md || echo 'NO BANNER'`
+**Check it:** `grep -n 'R1–R23' docs/archive/handoff-2026-07-10.md; sed -n '1,12p' docs/playbook.md; grep -oE 'R[0-9]+' docs/playbook.md | sed 's/R//' | sort -n | uniq | tail -3; grep -niE 'historical|superseded|retired|era.note' docs/archive/handoff-2026-07-10.md || echo 'NO BANNER'`
 
-**Refuter's correction:** Scope is understated in one direction and overstated in another. Understated: docs/handoff-2026-07-09.md has the identical problem — same `owner-guidance` status, same 'The successor session's first-read' framing, no era banner — so the fix is a two-file class, not one. Overstated: reachability is thin. Nothing in .claude/CLAUDE.md, README.md, docs/current-state.md or the consolidation program links to handoff-2026-07-10.md; the only inbound references are docs/launch-readiness-2026-07-10.md:124 and docs/dispatch-log.md:307, both themselves seat-era. A session reaches it by grep or file-tree browsing, not by walking the read path.
+**Refuter's correction:** Scope is understated in one direction and overstated in another. Understated: docs/archive/handoff-2026-07-09.md has the identical problem — same `owner-guidance` status, same 'The successor session's first-read' framing, no era banner — so the fix is a two-file class, not one. Overstated: reachability is thin. Nothing in .claude/CLAUDE.md, README.md, docs/current-state.md or the consolidation program links to handoff-2026-07-10.md; the only inbound references are docs/archive/launch-readiness-2026-07-10.md:124 and docs/dispatch-log.md:307, both themselves seat-era. A session reaches it by grep or file-tree browsing, not by walking the read path.
 
-**Closed 2026-08-11 (fm #849):** era banners on **both** files (the refuter's two-file class — `handoff-2026-07-09.md` had the identical shape): no successor seat exists, the read orders and ORDER SOPs are record, and 07-10's "no cross-session send tools" dead wall is named as such. Prove: `grep -c 'Era banner, 2026-08-11 (audit D67)' docs/handoff-2026-07-10.md` → **1** · `grep -c 'Era banner, 2026-08-11 (audit D67)' docs/handoff-2026-07-09.md` → **1**.
+**Closed 2026-08-11 (fm #849):** era banners on **both** files (the refuter's two-file class — `handoff-2026-07-09.md` had the identical shape): no successor seat exists, the read orders and ORDER SOPs are record, and 07-10's "no cross-session send tools" dead wall is named as such. Prove: `grep -c 'Era banner, 2026-08-11 (audit D67)' docs/archive/handoff-2026-07-10.md` → **1** · `grep -c 'Era banner, 2026-08-11 (audit D67)' docs/archive/handoff-2026-07-09.md` → **1**.
 
 ### D68. `docs/ideas/archive-ready-retro-gap-advisory-2026-07-11.md:38` — stale-fact
 
@@ -1121,7 +1121,7 @@ Spider" is 14 — comfortable.
 
 **Closed 2026-08-11 (fm #849):** the idea is flipped `historical` / outcome `rejected` with a route-death note at its Route section (the roster it would write into is retired; the coordinator seat is gone; a manual dispatch would emit into a file whose banner disclaims it), and the `docs/ideas/README.md` backlog row says the same so no groom pulls it forward. Prove: `grep -c 'Route died 2026-08-07' docs/ideas/archive-ready-retro-gap-advisory-2026-07-11.md` → **1** · `grep -c 'state: historical' docs/ideas/archive-ready-retro-gap-advisory-2026-07-11.md` → **1**.
 
-### D69. `docs/launch-readiness-2026-07-10.md:86` — stale-fact
+### D69. `docs/archive/launch-readiness-2026-07-10.md:86` — stale-fact
 
 > **owner-eyes-only** — agents can neither read nor write those surfaces
 
@@ -1129,13 +1129,13 @@ Spider" is 14 — comfortable.
 
 **Actually:** .claude/CLAUDE.md:271 records the opposite as MEASURED 2026-08-06: 'The rulesets API is readable AND writable agent-side — GET/PUT /repos/{o}/{r}/rulesets/{id} over direct egress, both 200, re-verified from the effective-rules endpoint after the write.' This is exactly the 'never write down a limitation' class the estate guards, but tools/check_no_false_walls.py scans only 5 files (CONSTITUTION.md, docs/current-state.md, docs/owner-queue.md, .claude/CLAUDE.md, docs/CAPABILITIES.md), so this doc is invisible to the required gate — and unlike its seat-era peers it carries no era banner, so nothing tells a reader the wall is dead.
 
-**Check it:** `grep -n 'walled from agent seats\|unreadable first-hand\|neither read nor write' docs/launch-readiness-2026-07-10.md; grep -n 'rulesets API is readable' .claude/CLAUDE.md; python3 tools/check_no_false_walls.py --list`
+**Check it:** `grep -n 'walled from agent seats\|unreadable first-hand\|neither read nor write' docs/archive/launch-readiness-2026-07-10.md; grep -n 'rulesets API is readable' .claude/CLAUDE.md; python3 tools/check_no_false_walls.py --list`
 
 **Refuter's correction:** One mitigation the finding omits: the only live inbound link is docs/owner-queue.md:23, and it introduces the doc as 'Historical lineage of the gen-2 launch that seeded the earliest queue items', so a reader arriving by the read path is already told it is history. The other references are projects/venture-lab/meta.md (a projects/ file the boot file classifies as historical). That lowers the odds of the wall being believed but does not remove it — the doc's own words are 'a standing finding', present tense, with no date qualifier.
 
-**Closed 2026-08-11 (fm #849):** era banner naming the settings-API wall REFUTED (rulesets API readable AND writable agent-side, MEASURED 2026-08-06) plus an inline REFUTED marker at § "The settings-API wall" for the grep-arriving reader; body preserved verbatim. Prove: `grep -c 'Era note, 2026-08-11 (audit D69)' docs/launch-readiness-2026-07-10.md` → **1** · `grep -c 'REFUTED — see the 2026-08-11 era note' docs/launch-readiness-2026-07-10.md` → **1**.
+**Closed 2026-08-11 (fm #849):** era banner naming the settings-API wall REFUTED (rulesets API readable AND writable agent-side, MEASURED 2026-08-06) plus an inline REFUTED marker at § "The settings-API wall" for the grep-arriving reader; body preserved verbatim. Prove: `grep -c 'Era note, 2026-08-11 (audit D69)' docs/archive/launch-readiness-2026-07-10.md` → **1** · `grep -c 'REFUTED — see the 2026-08-11 era note' docs/archive/launch-readiness-2026-07-10.md` → **1**.
 
-### D70. `docs/owner-actions-2026-07-17.md:9` — snapshot-as-instruction
+### D70. `docs/archive/owner-actions-2026-07-17.md:9` — snapshot-as-instruction
 
 > > `claude/owner-actions-0717` (PR #279). Hand this to an owner-live hub session
 
@@ -1143,11 +1143,11 @@ Spider" is 14 — comfortable.
 
 **Actually:** docs/owner-queue.md:14 states plainly: '`owner-actions-2026-07-17.md` and `NEXT-TASKS.md` are seat-era records and must not be used as live action lists.' The file itself carries no such banner — nothing in it signals that its ~266 open proposals and 9 console items are dead, and its closing line invites re-verification rather than retirement. Worse, docs/owner-queue.md contradicts itself at line 528-529: 'Any remaining fleet-wide merges/ready-flips live in owner-actions-2026-07-17.md, not here.' Two claims in one live file, one pointing at the doc as authoritative and one forbidding its use.
 
-**Check it:** `sed -n '10,16p' docs/owner-queue.md; sed -n '526,530p' docs/owner-queue.md; grep -niE 'seat-era|historical|superseded record|retired' docs/owner-actions-2026-07-17.md || echo 'NO BANNER'`
+**Check it:** `sed -n '10,16p' docs/owner-queue.md; sed -n '526,530p' docs/owner-queue.md; grep -niE 'seat-era|historical|superseded record|retired' docs/archive/owner-actions-2026-07-17.md || echo 'NO BANNER'`
 
-**Refuter's correction:** The 'owner-queue.md contradicts itself' half does not hold up and should be dropped. Line 528-529 is not a second live assertion: a heading scan shows it sits under '## Inherited cross-repo owner asks — status as recorded' (line 65), whose own banner reads 'These entries preserve their last recorded status and instructions. They are not a 2026-08-10 verification of another repository or external account. Re-check the owning surface before acting.' The sentence is further wrapped in a dated '*Standing note (R30, 2026-07-19):*' — a preserved record quoting the then-routing, not the queue claiming the doc is authoritative today. The surviving defect is the simple one: docs/owner-actions-2026-07-17.md is an unbannered file that presents ~266 open proposals and 9 console items as a live paste-ready owner list, and only owner-queue.md:14 — a different file — says otherwise.
+**Refuter's correction:** The 'owner-queue.md contradicts itself' half does not hold up and should be dropped. Line 528-529 is not a second live assertion: a heading scan shows it sits under '## Inherited cross-repo owner asks — status as recorded' (line 65), whose own banner reads 'These entries preserve their last recorded status and instructions. They are not a 2026-08-10 verification of another repository or external account. Re-check the owning surface before acting.' The sentence is further wrapped in a dated '*Standing note (R30, 2026-07-19):*' — a preserved record quoting the then-routing, not the queue claiming the doc is authoritative today. The surviving defect is the simple one: docs/archive/owner-actions-2026-07-17.md is an unbannered file that presents ~266 open proposals and 9 console items as a live paste-ready owner list, and only owner-queue.md:14 — a different file — says otherwise.
 
-**Closed 2026-08-11 (fm #849):** the file itself now carries the banner owner-queue.md has pointed at since the close — seat-era record, never a live action list — so the demotion no longer lives only in a different file. The refuter's narrowing (the queue's line 528 sits under the inherited-asks banner and is not a live contradiction) is adopted; owner-queue.md is untouched. Prove: `grep -c 'Era banner, 2026-08-11 (audit D70)' docs/owner-actions-2026-07-17.md` → **1**.
+**Closed 2026-08-11 (fm #849):** the file itself now carries the banner owner-queue.md has pointed at since the close — seat-era record, never a live action list — so the demotion no longer lives only in a different file. The refuter's narrowing (the queue's line 528 sits under the inherited-asks banner and is not a live contradiction) is adopted; owner-queue.md is untouched. Prove: `grep -c 'Era banner, 2026-08-11 (audit D70)' docs/archive/owner-actions-2026-07-17.md` → **1**.
 
 ### D71. `docs/owner-queue-candidates.md:7` — stale-fact
 
@@ -1177,7 +1177,7 @@ Spider" is 14 — comfortable.
 
 **Closed 2026-08-11 (fm #849):** the banner flips the badge. Prove: `grep -c 'Status:\*\* `historical`' docs/owner-queue-candidates.md` → **1**.
 
-### D73. `docs/owner-steps-2026-07-18.md:3` — contradiction
+### D73. `docs/archive/owner-steps-2026-07-18.md:3` — contradiction
 
 > > **Status:** `audit`
 
@@ -1185,13 +1185,13 @@ Spider" is 14 — comfortable.
 
 **Actually:** docs/owner-queue.md:3 declares itself "the ONE deduplicated list of things waiting on the owner", and its §Context explicitly demotes the sibling seat-era lists (owner-actions-2026-07-17.md, NEXT-TASKS.md) — but never mentions owner-steps-2026-07-18.md, which current-state.md (read-path entry 1) still advertises as current. Two live surfaces therefore each name a different document as the owner's action list. Comparable seat-era docs (docs/roster.md, control/README.md, docs/playbook.md) all received explicit RETIRED/mixed-era banners; this one was missed, so nothing tells a session its contents are three weeks stale.
 
-**Check it:** `grep -rn "owner-steps-2026-07-18" --include=*.md . | grep -v '/.sessions/'; head -20 docs/owner-steps-2026-07-18.md; head -10 control/README.md`
+**Check it:** `grep -rn "owner-steps-2026-07-18" --include=*.md . | grep -v '/.sessions/'; head -20 docs/archive/owner-steps-2026-07-18.md; head -10 control/README.md`
 
 **Refuter's correction:** 'Two live surfaces each name a different document as the owner's action list' is overstated. current-state.md:438 sits inside `## Recently shipped (newest first)` (heading at line 166) — a dated changelog whose neighbours are 2026-07-16..07-18 entries, not a live index; the present-tense 'the current…' is that entry's wording as of its ship date. The real defect is narrower and still real: the doc itself carries no era banner while every comparable seat-era doc got one in the 2026-08-10 pass, and owner-queue.md's §Context demotes its siblings owner-actions-2026-07-17.md and NEXT-TASKS.md by name but never this file. Fix = add the banner to the file (and/or name it in owner-queue.md:14-15), not rewrite current-state.md's changelog.
 
-**Closed 2026-08-11 (fm #849):** era banner naming the live queue and the settled asks. Prove: `grep -c 'Era banner, 2026-08-11 (audit D73/D74)' docs/owner-steps-2026-07-18.md` → **1**.
+**Closed 2026-08-11 (fm #849):** era banner naming the live queue and the settled asks. Prove: `grep -c 'Era banner, 2026-08-11 (audit D73/D74)' docs/archive/owner-steps-2026-07-18.md` → **1**.
 
-### D74. `docs/owner-steps-2026-07-18.md:167` — stale-fact
+### D74. `docs/archive/owner-steps-2026-07-18.md:167` — stale-fact
 
 > - **Approve the apparatus-sizing recommendation** (OQ-FM-APPARATUS-SIZING). Keep
   merge-on-green / substrate-gate / roster-freshness + the S3/S5/S9 checkers; slow
@@ -1201,11 +1201,11 @@ Spider" is 14 — comfortable.
 
 **Actually:** All three are answered and the first was answered differently from what this list asks for. docs/owner-queue.md:588 records OQ-FM-APPARATUS-SIZING RESOLVED 2026-08-07 — the owner said "Yes retire the roster, I don't need it", both roster-regen cron lines were removed (not slowed to daily) and roster-freshness.yml's pull_request trigger was removed. docs/owner-queue.md:674 records OQ-CR-SLICER-ANSWER RESOLVED 2026-08-07 (Bambu Studio). Delete-vs-archive was ruled 2026-07-26 as OD-3. Because the file carries no era banner and current-state.md calls it current, a session preparing owner steps would re-put three settled questions to the owner, and the apparatus one in a form the owner already overruled.
 
-**Check it:** `sed -n '162,170p' docs/owner-steps-2026-07-18.md; grep -n "OQ-FM-APPARATUS-SIZING\` .RESOLVED\|OQ-CR-SLICER-ANSWER" docs/owner-queue.md; grep -n "on:" -A 3 .github/workflows/roster-regen.yml`
+**Check it:** `sed -n '162,170p' docs/archive/owner-steps-2026-07-18.md; grep -n "OQ-FM-APPARATUS-SIZING\` .RESOLVED\|OQ-CR-SLICER-ANSWER" docs/owner-queue.md; grep -n "on:" -A 3 .github/workflows/roster-regen.yml`
 
 **Refuter's correction:** Line numbers slightly off for two of the three: the slicer ask spans 186-187 and delete-vs-archive is at 164-166 (the finding cites 186 and 164 as the anchors, which is fine). A fourth stale item sits in the same unbannered file at 157-160 — the `ROSTER_READ_TOKEN` conditional PAT, the same ask finding 135 shows was mooted on 2026-08-07 — so the count of settled questions this file would re-put to the owner is four, not three.
 
-**Closed 2026-08-11 (fm #849):** the banner enumerates all **four** settled asks with their real resolutions — the refuter's fourth (`ROSTER_READ_TOKEN`, mooted) included, and the apparatus-sizing one flagged as answered *differently* (retire outright, not slow to daily), which is the dangerous half of re-putting it. Prove: `grep -c 'four asks below' docs/owner-steps-2026-07-18.md` → **1**.
+**Closed 2026-08-11 (fm #849):** the banner enumerates all **four** settled asks with their real resolutions — the refuter's fourth (`ROSTER_READ_TOKEN`, mooted) included, and the apparatus-sizing one flagged as answered *differently* (retire outright, not slow to daily), which is the dangerous half of re-putting it. Prove: `grep -c 'four asks below' docs/archive/owner-steps-2026-07-18.md` → **1**.
 
 ### D75. `docs/ownership.md:15` — stale-fact
 
@@ -1661,10 +1661,10 @@ defects. Nothing here needs fixing; several are historical records that are
 | `docs/conventions/outbox-rollover.md:52` | snapshot-as-instruction | A `binding` convention (no era banner) assigns first-execution rollover targets to sim-lab and idea-engine and specifies the delivery mechanism as 'OR |
 | `docs/dispatch-log.md:3` | stale-fact | The dispatch log is a living ledger of current dispatch activity, appended one line per dispatch. |
 | `docs/eap-audit-collection.md:99` | snapshot-as-instruction | A standing update protocol: later sweeps must re-probe docs/audits/eap-project-audit-2026-07-14.md at every one of 13 target repos' HEADs, refill rows |
-| `docs/eap-final-email-draft-2026-07-14.md:5` | contradiction | An unsent, still-updatable owner draft with a COPY FROM HERE block awaiting the owner's paste. |
-| `docs/eap-owner-checklist-2026-07-14.md:7` | stale-count | docs/owner-queue.md currently holds 63 active items. |
-| `docs/eap-owner-checklist-2026-07-14.md:13` | broken-ref | Rows 1/3/6/15 (and the B#5 / B#43 / B#51 / B#59 citations in rows 4, 13, 14) point at live entries E#28, E#58, E#65, E#66, E#67 and those B# ids insid |
-| `docs/eap-owner-checklist-2026-07-14.md:5` | snapshot-as-instruction | This is a live, still-updatable owner action list: 47 open rows including '⏰ EXPIRES TODAY' (row 1) and 'window closes TODAY (2026-07-14)' (row 52), p |
+| `docs/archive/eap-final-email-draft-2026-07-14.md:5` | contradiction | An unsent, still-updatable owner draft with a COPY FROM HERE block awaiting the owner's paste. |
+| `docs/archive/eap-owner-checklist-2026-07-14.md:7` | stale-count | docs/owner-queue.md currently holds 63 active items. |
+| `docs/archive/eap-owner-checklist-2026-07-14.md:13` | broken-ref | Rows 1/3/6/15 (and the B#5 / B#43 / B#51 / B#59 citations in rows 4, 13, 14) point at live entries E#28, E#58, E#65, E#66, E#67 and those B# ids insid |
+| `docs/archive/eap-owner-checklist-2026-07-14.md:5` | snapshot-as-instruction | This is a live, still-updatable owner action list: 47 open rows including '⏰ EXPIRES TODAY' (row 1) and 'window closes TODAY (2026-07-14)' (row 52), p |
 | `docs/eap-retrospective.md:27` | stale-count | The fleet-manager playbook runs R1–R27. |
 | `docs/execution-surfaces.md:54` | stale-count | The § "What actually changes a prompt" announces four rows and then enumerates them. |
 | `docs/execution-surfaces.md:6` | stale-fact | The header dates the whole document's facts to 2026-08-03. |
@@ -1699,10 +1699,10 @@ defects. Nothing here needs fixing; several are historical records that are
 | `docs/fleet-inconsistencies-2026-07-13.md:143` | stale-count | INC-49 (unretired, LOW-MED) asserts fleet-manager's decisions register contains a single entry, D‑0001. |
 | `docs/fleet-triage.md:910` | contradiction | Sessions should keep re-verdicting register rows against live source, edit rows in place with dated evidence, cross-check the owner-queue for OQ- slug |
 | `docs/gen2-blueprint.md:73` | snapshot-as-instruction | The standing operating posture is to spend capacity excessively, because everything produced feeds the owner's post-window consolidation pass. |
-| `docs/handoff-2026-07-09.md:18` | stale-fact | All of playbook rules R1 through R21 bind the reading session. |
+| `docs/archive/handoff-2026-07-09.md:18` | stale-fact | All of playbook rules R1 through R21 bind the reading session. |
 | `docs/helper-policy.md:26` | other | Status `binding`, 'read this **before** adding a utility function anywhere' — and the section that would tell you where helpers go in fleet-manager is |
-| `docs/idea-routing-2026-07-18.md:8` | unreachable-authority | Status `living-ledger`; the routing table's custody model is that 'the recreated per-lane seats (or the owner via a fan-out) pick up the slice for the |
-| `docs/merge-queue-2026-07-09.md:7` | snapshot-as-instruction | Status `owner-guidance`; 'Paste this into your merge session and work top to bottom' over a 7-row table of open PRs verified at 2026-07-09T22:41Z, wit |
+| `docs/archive/idea-routing-2026-07-18.md:8` | unreachable-authority | Status `living-ledger`; the routing table's custody model is that 'the recreated per-lane seats (or the owner via a fan-out) pick up the slice for the |
+| `docs/archive/merge-queue-2026-07-09.md:7` | snapshot-as-instruction | Status `owner-guidance`; 'Paste this into your merge session and work top to bottom' over a 7-row table of open PRs verified at 2026-07-09T22:41Z, wit |
 | `docs/planning/2026-07-19-next-slices.md:226` | snapshot-as-instruction | The doc is badged `plan` and ends with a 'Standing queue' whose item 2 is marked '**NEXT SLICE**' — 'Wake-without-work detector in `check_lane_livenes |
 | `docs/planning/2026-07-26-ci-consolidation.md:55` | contradiction | The doc dates the end of the autonomous program to 2026-07-22, twice (line 55 and the pull-quote at line 72: 'roughly 175 serve a program that ended o |
 | `docs/planning/2026-08-08-fleet-manager-as-index.md:193` | stale-fact | SKILLS-local.md covers only 13 of the 27 installed skills, omitting session-close, release, review, intake, quality-gate, deep-research, rationalize,  |

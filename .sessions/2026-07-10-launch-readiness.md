@@ -12,7 +12,7 @@ scout · fm+kit · superbot+superbot-next · product lanes · game+codetool lane
 swept ~15:10–15:40Z at each repo's HEAD) are the source material. About to land
 TWO files:
 
-1. **`docs/launch-readiness-2026-07-10.md`** — the ONE committed checklist of
+1. **`docs/archive/launch-readiness-2026-07-10.md`** — the ONE committed checklist of
    everything to answer/click/fix/dispatch before each Project relaunches under
    the Q-0261 finalize-first order: fleet-wide items stated once
    (routine-vs-archive decision, kit-version table, settings-API wall), one
@@ -37,7 +37,7 @@ workflow runs, not commit statuses).
 Declared scope landed exactly on PR #30 (born-red `1c09231` → deliverable
 `bf8e435` → this flip):
 
-- **`docs/launch-readiness-2026-07-10.md`** (badge `reference`): header with
+- **`docs/archive/launch-readiness-2026-07-10.md`** (badge `reference`): header with
   purpose/method + the two standing caveats (Q-0261 material branch-only on
   superbot `claude/loving-brown-4ichgw` @ `9b35fc46` / PR #1948 — merging it is
   the round's first agent action; settings-API wall, verbatim); fleet-wide

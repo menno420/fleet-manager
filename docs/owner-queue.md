@@ -20,7 +20,7 @@ services; that would exceed this repo-only pass. Verify any inherited item in
 its owning repository or live service immediately before acting. Full prior
 detail lives in git history and in each item's original body. Historical
 lineage of the gen-2 launch that seeded the earliest queue items:
-[`launch-readiness-2026-07-10.md`](launch-readiness-2026-07-10.md).
+[`launch-readiness-2026-07-10.md`](archive/launch-readiness-2026-07-10.md).
 
 ---
 
@@ -1477,7 +1477,7 @@ workflow-touching PRs agent-merged after the policy's 3-point head-SHA check (Co
 at head · all checks green · whole-file secret+egress scan); only a policy **STOP**
 (e.g. a patch-less/oversized diff) routes a workflow PR to this queue. Any remaining
 fleet-wide merges/ready-flips live in
-[owner-actions-2026-07-17.md](owner-actions-2026-07-17.md), not here. fm
+[owner-actions-2026-07-17.md](archive/owner-actions-2026-07-17.md), not here. fm
 [#344](https://github.com/menno420/fleet-manager/pull/344) **MERGED 2026-07-19T09:22:03Z**
 (owner resolved its conflict; `OQ-FM-ROSTER-CRON-RELIABILITY` → Resolved below).
 
@@ -1878,7 +1878,7 @@ inherit; no owner click is blocking now.
   settings-prune + D-0083 anchor (reversible pre-cutover, Q-0241 lane).
 - **`OQ-IDEA-ROUTING-OWNER-ONLY` — Ideas-Lab items that are owner-only (not auto-routable).**
   The verified 2026-07-18 idea-routing pass
-  ([idea-routing-2026-07-18.md](idea-routing-2026-07-18.md)) routed the buildable candidates
+  ([idea-routing-2026-07-18.md](archive/idea-routing-2026-07-18.md)) routed the buildable candidates
   (A–H) to their target lanes; these remaining Ideas-Lab items need an owner decision/action
   and cannot be auto-routed: **V011** review-service deploy · **venture-lab money-gated** items
   (×11, real accounts/keys) · **makerbench** · **trading** (owner-by-design) · **Ideas-Lab

@@ -44,4 +44,4 @@ ONE markdown report containing —
 Owner pastes reports back → commit to menno420/superbot
 `docs/eap/external-reviews/` and cross-check every finding against the repos
 (playbook R2: reports are claims; git is evidence). See
-[`../handoff-2026-07-09.md`](../handoff-2026-07-09.md) — in-flight at handoff.
+[`../archive/handoff-2026-07-09.md`](../archive/handoff-2026-07-09.md) — in-flight at handoff.

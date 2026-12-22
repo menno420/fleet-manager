@@ -13,7 +13,7 @@ Superbot PR #2105 merged 2026-07-14T18:52:49Z (superbot main
 `docs/eap-closeout-walkthrough-2026-07-14.md` — at superbot main, closing the
 fleet's sole remaining EAP-doc gap. This session trues up the four fm ledgers
 that still record superbot as the 12/13 gap: `docs/eap-audit-collection.md`
-(superbot row → both LANDED, 13/13 FINAL line), `docs/eap-owner-checklist-2026-07-14.md`
+(superbot row → both LANDED, 13/13 FINAL line), `docs/archive/eap-owner-checklist-2026-07-14.md`
 (merge walkthrough §C items, deduped, + recount), `docs/dispatch-log.md`
 (ORDER 006 consumed note + verified deviations), `docs/fleet-triage.md`
 (loose end (1) closed line). Docs-only; no control/ heartbeat edits.

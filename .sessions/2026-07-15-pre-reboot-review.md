@@ -4,13 +4,13 @@
 
 📊 Model: Claude Fable (Claude 5 family) · high · docs-only (coordination)
 
-about to do: land the pre-reboot review as the coordinator's landing hand — write `docs/pre-reboot-review-2026-07-15.md` (48h fleet activity audit + consolidation proposal + extension-note fan-out record), link it from the README doc index, append the EAP-extension ORDER to `control/inbox.md`, and update `control/status.md` wholesale to the LIVE-again heartbeat.
+about to do: land the pre-reboot review as the coordinator's landing hand — write `docs/archive/pre-reboot-review-2026-07-15.md` (48h fleet activity audit + consolidation proposal + extension-note fan-out record), link it from the README doc index, append the EAP-extension ORDER to `control/inbox.md`, and update `control/status.md` wholesale to the LIVE-again heartbeat.
 
 Provenance: coordinator dispatch 2026-07-15, executing the owner's live directives of 2026-07-14 ~23:30Z (per-repo instruction update + activity review + repo-use reconsideration) and the revival go; EAP extension per Anthropic mail 2026-07-14T23:07:44Z.
 
 ## Work record (PR #215)
 
-- `docs/pre-reboot-review-2026-07-15.md` landed — 48h activity audit (all 20 repos), consolidation proposal (decide-and-flag), extension-note fan-out record. Linked from the root README doc index AND `docs/current-state.md` (the reachability root). One deviation from the coordinator's draft, decide-and-flag: the Status badge `complete` is not in fm's docs badge vocabulary (`substrate.config.json` badge_tokens) and reddened the substrate gate — substituted the closest allowed doc-type token `audit`; body byte-identical to the draft.
+- `docs/archive/pre-reboot-review-2026-07-15.md` landed — 48h activity audit (all 20 repos), consolidation proposal (decide-and-flag), extension-note fan-out record. Linked from the root README doc index AND `docs/current-state.md` (the reachability root). One deviation from the coordinator's draft, decide-and-flag: the Status badge `complete` is not in fm's docs badge vocabulary (`substrate.config.json` badge_tokens) and reddened the substrate gate — substituted the closest allowed doc-type token `audit`; body byte-identical to the draft.
 - `control/inbox.md` — **ORDER 046** appended (pure byte-append, bare four-field lines, next free number after 045): record + act on the EAP extension through 2026-07-21; the 2026-07-14 dormancy orders superseded pending the owner's per-project reboot review.
 - `control/status.md` — wholesale heartbeat: coordinator LIVE again, failsafe re-armed (trig_012QyaM9wybnThRv8psNibve), revival state, owner flag.
 - Mid-flight coordinator correction handled: PR red on `freshness` (roster >4h stale, last cron regen 23:28Z) — regenerated in-PR per the rule (`python3 scripts/gen_roster.py --triggers telemetry/triggers-snapshot.json`), landing **generation #55** + companion feeds (owner-queue-candidates, evidence-index, registry/lanes.json); `check_roster_freshness.py` OK. Gate run 29387270035 at head `746b142` verified: sole red = the designed born-red hold.

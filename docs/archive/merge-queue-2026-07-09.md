@@ -1,6 +1,6 @@
 # Merge queue — 2026-07-09 (verified at live HEAD, 22:41Z)
 
-> **Status:** `owner-guidance`
+> **Status:** `historical` · archived 2026-12-22, was `owner-guidance`
 >
 > One row per open PR across the fleet's 10 repos, **re-verified against live
 > GitHub at 2026-07-09T22:41:00Z** (state, CI on head, mergeable state — not
@@ -39,8 +39,8 @@
 ## Note for gen-2 (context, no action)
 
 Under the merge-authority policy shipped this same PR
-([`gen2-blueprint.md`](gen2-blueprint.md) §1/§2, owner directive 2026-07-09),
+([`gen2-blueprint.md`](../gen2-blueprint.md) §1/§2, owner directive 2026-07-09),
 gen-2 lanes never park PRs for review — they land on green and flag
-second-eyes items in [`review-queue.md`](review-queue.md). The four
+second-eyes items in [`review-queue.md`](../review-queue.md). The four
 owner-gated rows above are all **gen-1 carve-outs** (kit pin-path/program-law
 integrity, mining's explicit owner-gate) and stay valid.

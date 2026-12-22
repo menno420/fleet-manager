@@ -6,6 +6,9 @@
 > chat. Nothing here is approved until it graduates. A **conveyor, not a graveyard**:
 > every idea ends implemented, on a roadmap, in discussion, or explicitly rejected.
 
+- **Belongs here:** an idea nobody has approved yet.
+- **Not here:** anything approved ([`planning/`](../planning/README.md)), or an idea for one repository (that repository's own backlog).
+
 ## Lifecycle
 
 ```

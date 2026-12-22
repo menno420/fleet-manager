@@ -1,6 +1,6 @@
 # Owner actions — fleet-wide, 2026-07-17
 
-> **Status:** `audit`
+> **Status:** `historical` · archived 2026-12-22, was `audit`
 >
 > **Era banner, 2026-08-11 (audit D70):** seat-era record — do NOT hand this
 > to any session as a live action list. `docs/owner-queue.md` § Context has

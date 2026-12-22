@@ -1,6 +1,6 @@
 # Launch readiness — Q-0261 finalize-first relaunch (2026-07-10)
 
-> **Status:** `reference` · compiled 2026-07-10 ~15:5xZ from the 5-worker sweep
+> **Status:** `historical` · compiled 2026-07-10 ~15:5xZ from the 5-worker sweep · archived 2026-12-22, was `reference`
 >
 > **Era note, 2026-08-11 (audit D69):** historical launch checklist for the
 > program that closed 2026-07-21 — body preserved verbatim. Its
@@ -132,7 +132,7 @@ claimed below, the evidence class is stated (behavioral / in-repo self-report).
   packages — recommendation (already the decision sheet's §4.8): don't paste
   today; re-base on the gen-3 blueprint delta, deploy in one sitting.
 - **Also rides any manager session:** kit upgrade 1.4.0 → 1.7.0; handoff-doc
-  drift (`docs/handoff-2026-07-10.md` shows ORDER 004 open — DONE as #27;
+  drift (`docs/archive/handoff-2026-07-10.md` shows ORDER 004 open — DONE as #27;
   cosmetic, HEAD-wins rule covers it).
 
 ---

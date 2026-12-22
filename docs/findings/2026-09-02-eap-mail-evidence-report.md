@@ -413,7 +413,7 @@ the original claim (see § 5).
   collected 73 of 121 tests — `games/exploration/tests/` (48 tests) was
   invisible, and neither close-out heartbeat acknowledged the fix order.
   This is the pilot's **L03**, now cited from two fleet-manager documents
-  (`docs/eap-story.md`, `docs/launch-readiness-2026-07-10.md`) instead of
+  (`docs/eap-story.md`, `docs/archive/launch-readiness-2026-07-10.md`) instead of
   one — **CORRECTED (Codex review, fm #1010): these are two corroborating
   retellings of the same primary measurement, not independent evidence.**
   Both are fleet-manager renderings of `docs/findings/night-review-2026-07-10.md`
@@ -425,7 +425,7 @@ the original claim (see § 5).
   world-readable with vendored Nintendo source, matching all 13 account
   repos being public at the time. This is the pilot's **L04** — same
   finding, now also carrying the residue the pilot missed:
-  `docs/launch-readiness-2026-07-10.md:551-554` records ORDER 003 (the
+  `docs/archive/launch-readiness-2026-07-10.md:551-554` records ORDER 003 (the
   standing R22 guard) appended at `a76ada7` 12:56Z, while the same
   document's own API check confirming `private:true` is timestamped
   ~15:12Z (line 545) — the guard-append precedes the cited
@@ -685,7 +685,7 @@ errors, caught by exactly the external adversarial round the night brief's
 DECIDED section requires. Round 1 (10 findings) is summarized above where
 this note originally stood; round 2 (10 more, on the round-1 fix commit)
 caught residue round 1 missed: FD-17's citation independence overstated —
-`docs/eap-story.md` and `docs/launch-readiness-2026-07-10.md` are two
+`docs/eap-story.md` and `docs/archive/launch-readiness-2026-07-10.md` are two
 corroborating retellings of one primary source, not two independent paths
 (§ 2, FD-01); the "never against `docs/traps.md`" line was itself wrong —
 verifiers DID open it directly (FD-17's `what_i_opened` cites it by

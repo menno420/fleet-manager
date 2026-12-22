@@ -20,6 +20,7 @@ written here — so this page cannot drift from what the folder says it is.
 | Door | What it says it is |
 |---|---|
 | [`activity/`](activity/README.md) | what every session did, wherever it ran |
+| [`archive/`](archive/README.md) | finished records, kept to look back at |
 | [`audits/`](audits/README.md) | dated audits |
 | [`conventions/`](conventions/README.md) | working conventions a live session is expected to follow |
 | [`experiments/`](experiments/README.md) | pre-registered protocols + judge records |
@@ -46,6 +47,9 @@ excluded explicitly rather than silently.)* They are real and several are
 CORE, but they are not doors — they are objects on the floor of this room, and
 listing them here would duplicate [`MAP.md`](MAP.md), which is the repo-wide
 router and already carries them with their tiers.
+
+*(2026-12-22: 13 finished dated pages moved to [`archive/`](archive/README.md);
+52 files remain beside this one.)*
 
 That is a **known defect, stated rather than hidden**: a room with 15 doors and
 64 loose objects makes you check the floor before you can trust the doors. The

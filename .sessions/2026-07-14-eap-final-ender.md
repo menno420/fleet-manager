@@ -7,7 +7,7 @@
 
 ## What was done
 
-1. **Email addendum** — `docs/eap-final-email-draft-2026-07-14.md`: one owner-voice
+1. **Email addendum** — `docs/archive/eap-final-email-draft-2026-07-14.md`: one owner-voice
    paragraph inserted between "What genuinely worked" and "For a future program"
    (fleet-scale fairness · free-window economics · honest Projects verdict:
    long-lived coordination is the unique value; back to regular sessions for now,

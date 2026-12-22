@@ -3,7 +3,7 @@
 > **Status:** `owner-guidance`
 >
 > Living pack for the **next** feedback email to Anthropic (the 2026-07-14 final
-> email was a separate, already-sent artifact — [eap-final-email-draft-2026-07-14.md](eap-final-email-draft-2026-07-14.md)).
+> email was a separate, already-sent artifact — [eap-final-email-draft-2026-07-14.md](archive/eap-final-email-draft-2026-07-14.md)).
 > This doc is the durable home the owner-queue "Anthropic email pack" pointer
 > references. The body below is safe to send as-is; provenance sits in the
 > supporting-evidence section under the copy block (not inside it).
@@ -80,7 +80,7 @@ Per the owner, **auto mode does not read `settings.json`** — so the hint names
 - Triggers created via `create_trigger` store **no MCP connectors**, so any **new** session they spawn runs without connector tools. Moot when firing into an existing session; a real gap for fresh-session-per-fire routines.
 
 ### 6 · The four routines platform bugs (ask #4 — folded from the 07-14 pack)
-Carried forward from [eap-final-email-draft-2026-07-14.md](eap-final-email-draft-2026-07-14.md) appendix theme #3 and the owner-queue "Anthropic email pack" item; evidence in [`docs/CAPABILITIES.md`](CAPABILITIES.md) § routine self-arm rider:
+Carried forward from [eap-final-email-draft-2026-07-14.md](archive/eap-final-email-draft-2026-07-14.md) appendix theme #3 and the owner-queue "Anthropic email pack" item; evidence in [`docs/CAPABILITIES.md`](CAPABILITIES.md) § routine self-arm rider:
 1. **Routine runs are not inspectable** owner-side — the committed heartbeat is the only readable record; trust git, not the panels.
 2. **Runs panel vs. Routines screen disagree** on state.
 3. **Arming is seat-inconsistent** — the same call is pre-granted in one seat, prompts/denies in another.

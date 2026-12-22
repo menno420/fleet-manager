@@ -8,7 +8,7 @@ Recording the PR-landing-audit owner actions (websites #359 manual merge, pokemo
 
 💡 Session idea: Owner-queue items spawned from a dated audit doc should carry an
 optional `SOURCE-AUDIT:` field linking that audit (e.g.
-docs/pr-landing-audit-2026-07-16.md), so a later reconciliation pass can batch-re-verify
+docs/archive/pr-landing-audit-2026-07-16.md), so a later reconciliation pass can batch-re-verify
 a whole audit's items against live GitHub in one query instead of re-deriving each item's
 provenance — turns a one-time audit into a re-checkable cohort. (Dedup-grepped
 `docs/ideas/` + `docs/owner-queue.md` for SOURCE-AUDIT / audit provenance / audit-linked —

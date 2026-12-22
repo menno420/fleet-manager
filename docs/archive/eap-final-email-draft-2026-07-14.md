@@ -1,12 +1,12 @@
 # EAP final feedback email — owner draft (2026-07-14)
 
-> **Status:** `owner-guidance`
+> **Status:** `historical` · archived 2026-12-22, was `owner-guidance`
 >
 > UPDATABLE — stragglers were still pending at final sweep (see the straggler section); the body is safe to send as-is. Counts sit in the visible text; provenance sits in HTML comments (invisible in rendered views and most email clients — strip freely).
 >
 > Rebalanced 2026-07-14 per live owner directive (~11:00Z): the artificial 600-word cap is dropped — the body is fully self-contained (a reader who opens only the email understands the setup, the scale, all 7 ranked asks, and what worked, without any attachment). All measured numbers and the ask ranking are unchanged. Final addendum 2026-07-14 (EAP ender): one scale-context paragraph added in the owner's voice between "What genuinely worked" and "For a future program" (fairness at fleet scale · free-window economics · honest Projects verdict); measured body word count after the addendum: **983** (969 excluding the subject line), counting alphanumeric words and excluding HTML comments.
 
-The final feedback email for the Claude Code EAP (thread "Claude Code Projects Review", Diana Liu / claude-code-early-access@anthropic.com), written for the owner to paste. Sources: the eight landed per-repo audits covering twelve seats, plus [docs/eap-retrospective.md](eap-retrospective.md) §3 — every ANTHROPIC-dispositioned item merged and deduped into the ranked themes below; the long tail lives in the appendix table. Companion: [eap-owner-checklist-2026-07-14.md](eap-owner-checklist-2026-07-14.md).
+The final feedback email for the Claude Code EAP (thread "Claude Code Projects Review", Diana Liu / claude-code-early-access@anthropic.com), written for the owner to paste. Sources: the eight landed per-repo audits covering twelve seats, plus [docs/eap-retrospective.md](../eap-retrospective.md) §3 — every ANTHROPIC-dispositioned item merged and deduped into the ranked themes below; the long tail lives in the appendix table. Companion: [eap-owner-checklist-2026-07-14.md](eap-owner-checklist-2026-07-14.md).
 
 ---
 

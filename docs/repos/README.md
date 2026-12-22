@@ -11,6 +11,9 @@
 > Certainty tags per
 > [`../findings/2026-08-05-foundation-continuation.md`](../findings/2026-08-05-foundation-continuation.md).
 
+- **Belongs here:** where one repository stands and what comes next, one folder each.
+- **Not here:** anything about several repositories, or a copy of what the repository's own docs say.
+
 ## The working model this exists to serve
 
 fleet-manager is **always the boot repo and never the subject repo** — the sole

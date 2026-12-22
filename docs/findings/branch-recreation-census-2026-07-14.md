@@ -6,9 +6,9 @@
 > fm-seat Q-0120 spot-checked at 13:49–13:52Z): **460/491 surviving
 > `claude/*` agent branches (93.7%) sit at EXACTLY their merged PR's head
 > SHA.** Companion to the email draft's ask 4
-> ([eap-final-email-draft-2026-07-14.md](../eap-final-email-draft-2026-07-14.md))
+> ([eap-final-email-draft-2026-07-14.md](../archive/eap-final-email-draft-2026-07-14.md))
 > and owner-checklist row 11
-> ([eap-owner-checklist-2026-07-14.md](../eap-owner-checklist-2026-07-14.md)).
+> ([eap-owner-checklist-2026-07-14.md](../archive/eap-owner-checklist-2026-07-14.md)).
 
 ## Headline
 

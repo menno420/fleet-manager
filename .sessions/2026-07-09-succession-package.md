@@ -30,7 +30,7 @@ entries, and a heartbeat refresh. Nothing in the manager's context may be lost.
 - **`docs/gen2-blueprint.md`** — DRAFT seed standard: seed-state checklist,
   instruction-template deltas vs gen-1, owner setup checklist
   (routines = highest-value click), migration policy, successor open items.
-- **`docs/handoff-2026-07-09.md`** — successor first-read: read order, per-lane
+- **`docs/archive/handoff-2026-07-09.md`** — successor first-read: read order, per-lane
   fleet state, in-flight items (ping-ack, external campaign, venture-lab,
   Codex arm, kit orders, superbot-next ORDER 004 P0, websites ORDER 005, email
   addendum, EAP window closing 2026-07-10), standing rules.

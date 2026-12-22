@@ -22,7 +22,7 @@ for control/status.md this wake.
   inboxes carry the "EAP EXTENDED through 2026-07-21" note verbatim (raw
   reads 11:39Z): substrate-kit @ `0d79ac52e` line 296 · gba-homebrew @
   `0048a5da9` line 99 · idea-engine @ `828b18ea5` line 230 · sim-lab @
-  `17c45585c` line 249; docs/pre-reboot-review-2026-07-15.md on disk.
+  `17c45585c` line 249; docs/archive/pre-reboot-review-2026-07-15.md on disk.
   ORDER 046 flip appended (status: done, both done-when legs cited).
 - **Slice C — triggers snapshot refreshed.** Full `list_triggers` export
   (19 pages, limit 100, cursor-to-exhaustion, capture window 11:43–11:50Z):

@@ -6,6 +6,9 @@
 > surfaces can do without re-deriving it. Dated facts with sources; re-verify
 > anything you build on — these platforms move faster than any doc.
 
+- **Belongs here:** what an AI provider's product can do, dated and with its source.
+- **Not here:** how we choose to use it ([`conventions/`](../conventions/README.md)).
+
 ## Read this first — none of these is a routing table
 
 **These documents describe what each provider *can do*. They assign no roles and

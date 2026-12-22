@@ -73,7 +73,8 @@ inside one is evidence *about* its date, to verify like any other claim.
 | [`ideas/`](ideas/README.md) | TASK | The idea backlog and its lifecycle. |
 | [`prompts/`](prompts/README.md) | RECORD ·mixed | The retired seat-prompt corpus — except the live files enumerated in ONE place, the top of [its README](prompts/README.md) (the two ChatGPT instruction sets, the curious-research review prompt, and the 2026-09-02 continuation prompts — six as of 2026-09-02), all **TASK**. This row used to carry its own list and fell behind; it now points. |
 | [`experiments/`](experiments/README.md) · [`research/`](research/README.md) · [`proposals/`](proposals/README.md) · [`retro/`](retro/README.md) · [`succession/`](succession/README.md) | RECORD | Pre-registered experiments · 2026-07-12 research corpus · seat-era proposals · retros · handoffs. |
-| `eap-*` · `handoff-*` · `owner-actions-*` · other dated root files | RECORD | Dated snapshots of the EAP era; each carries (or is gaining) its era banner. |
+| [`archive/`](archive/README.md) | RECORD | Finished dated pages, moved out of `docs/` on 2026-12-22 so the folder shows what is live. One line each inside. |
+| [`fleet-inconsistencies-2026-07-13.md`](fleet-inconsistencies-2026-07-13.md) · `eap-*` | RECORD | Records of the EAP era that stay in `docs/`: the first because the final EAP mail links to it, the rest because they are undated accounts other records build on. |
 
 ## If you are lost
 

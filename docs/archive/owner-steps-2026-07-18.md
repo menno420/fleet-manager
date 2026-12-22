@@ -1,6 +1,6 @@
 # Owner steps — fleet-wide, 2026-07-18
 
-> **Status:** `audit`
+> **Status:** `historical` · archived 2026-12-22, was `audit`
 >
 > **Era banner, 2026-08-11 (audit D73/D74):** seat-era record — not the live
 > owner list; that is `docs/owner-queue.md`, whose § Context demotes this
