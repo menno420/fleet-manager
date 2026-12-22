@@ -5,8 +5,8 @@
 > **Live, added 2026-12-22:**
 > [`2026-12-22-superbot-and-repo-order-continuation.md`](2026-12-22-superbot-and-repo-order-continuation.md) —
 > continuation prompt for the Claude session that improves SuperBot further (two known bugs, then
-> guard tests) and puts the repositories in order (front doors that call superbot frozen, the estate
-> index, a list of loose ends).
+> guard tests) and makes both repositories easier to find your way in (true front doors, old files
+> moved out of the way, one start page each).
 >
 > **Added 2026-12-21 (fifth), consumed the same day** by the session that landed sb #2501, #2502 and
 > #2503:

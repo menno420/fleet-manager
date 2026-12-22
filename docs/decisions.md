@@ -1279,3 +1279,26 @@ verdict below, as provenance.)*
   It does **not** supersede his 2026-08-28 *"one real well functioning bot …
   without architectural debt"* direction — that one governs the shape this
   input must be in; this one governs what it is for.
+
+## [D-0043] "Order the repos" means easier to find and in a more logical place — files may move, in this repo too
+
+- status: decided
+- date: 2026-12-22
+- verdict: Owner, live, asked whether ordering the repos meant clear docs and
+  links or building the new hub: *"I mean, make things easier to find and in a
+  more logical place etc, wherever applicable."* Files may move to where a
+  reader would look for them, in every repository where that helps, this one
+  included.
+- why: the new hub of [D-0025] has not been started since its preparation in
+  September, and the clutter that made him ask for it is still here: 18 dated
+  snapshots directly in `docs/`, and 100 finished plans between the live ones in
+  superbot's `docs/planning/`.
+- what it changes (`DERIVED`, not his words): [D-0025] said this repository is
+  not reorganized in place, because moving files breaks links. That stays true
+  for a rebuild of the whole repository. It no longer blocks bounded moves, on
+  the condition his own August design set: a tool rewrites every inbound
+  reference and then moves the file
+  ([the design](planning/2026-08-30-fresh-start-redirect.md)).
+- rules out: moving files by hand; reading this as a go for the new hub, or for
+  merging, archiving or deleting repositories (OD-20 stands).
+- provenance: owner, live, 2026-12-22, quoted above in full.
