@@ -41,7 +41,7 @@ sentence of his.
 Facts a fresh session needs that the repo will not volunteer
 (`MEASURED` 2026-08-21, fm #878 review, unless a line says otherwise):
 
-- **Start at its root `README.md`** (added 2026-12-22), which leads to
+- **Start at its root [`README.md`](https://github.com/menno420/superbot/blob/main/README.md)** (added 2026-12-22), which leads to
   `docs/AGENT_ORIENTATION.md`, the reading router, and `docs/current-state.md`.
   "The live tree wins" starts there.
 - **The dependabot PRs are parked by doctrine** (13 open, `MEASURED` 2026-12-22) — D‑0017 explicitly
@@ -50,6 +50,8 @@ Facts a fresh session needs that the repo will not volunteer
 - **What holds a PR** (`MEASURED` 2026-12-21 from the event log of sb #2501 and #2502): the unfinished
   session card. The `do-not-automerge` label only stops auto-merge if it is on the PR when it opens,
   because `auto-merge-enabler.yml` runs on open, reopen and ready and reads the labels of that event.
+  Put on seconds after opening it can go either way: on sb #2507 auto-merge never armed, and the green PR
+  was merged by hand.
   It does stop the automatic Codex review, if it is on before the finished card is pushed.
 - **Working contract:** required check on `main` is `Code Quality`; the kit
   gate (`python3 bootstrap.py check --strict`) runs **honestly red at 2**
@@ -62,6 +64,41 @@ Facts a fresh session needs that the repo will not volunteer
   which are dated venue records, 11 of them deliberately allowlisted.
 
 ## Threads
+
+### Thread: switches, private text, stored values; both repositories in order — **landed and live, sb #2504–#2507** (2026-12-22)
+
+The [continuation prompt](../../prompts/2026-12-22-superbot-and-repo-order-continuation.md) carried out,
+steps 1 to 5. Every pull request merged on green CI; the two that restart the bot were followed by a
+read of the Railway deploy.
+
+- **sb #2504 — the two bugs named below.** The prize panel's **Timed Access** button works, and a ticket
+  transcript channel can be cleared again. Merge `86d1ded`; deploy `e35d79c7` SUCCESS.
+- **sb #2505 — front doors** (docs only). A root `README.md` that says the bot is live and where things
+  are.
+- **sb #2506 — 93 finished plans to `docs/archive/planning/`** (docs only), folders that say what belongs
+  in them. It also lets the session gate accept an old card in which only a link's folder changed.
+- **sb #2507 — the bug classes as tests, and what they found.** Three tests ask the whole bot one
+  question each:
+  - *Does an "enabled" setting stop its feature?* **The AI switch only stopped chat replies**; setup
+    suggestions and the BTD6 explanations ignored it. The gateway now checks it for every request.
+  - *Can everyone read the channel this private text goes to?* **The starboard copied messages out of
+    private channels** (tickets, staff) to the public board. It now posts only what every reader of the
+    board could already see. The security alert channel warns like the log channels do.
+  - *Does a form open on what is stored?* **Running setup again undid choices**: "Where can people use
+    commands?" opened on "Anywhere", so saving it untouched lifted a server's channel limit. Six setup
+    steps and fourteen pop-up forms now open on the stored values.
+  - Codex round 1: one P2, in the paid quality runs only; fixed, no second round. Merge `9637357`;
+    deploy `7b5ce995` SUCCESS, 61 cogs, one login, 0 errors, no migration.
+
+**What members and admins may notice:** a server that never switched AI on gets the built-in setup
+suggestions instead of AI-written ones; starred messages from a channel some board readers can't see are
+no longer posted. Posts already on the board stay.
+
+**Not checked:** none of the new screens was clicked through in Discord. What ordinary members can see
+and do still needs a second, non-staff account in a test server.
+
+**Next:** his pick in `OQ-SUPERBOT-LIVE-PICKS` (A). Without one: the front doors of the
+[other active repositories](../../findings/2026-12-22-hard-to-find-in-the-active-repos.md).
 
 ### Thread: ChatGPT's third live test, fixed — **3 batches landed and live, sb #2501, #2502 and #2503** (2026-12-21)
 
@@ -113,7 +150,7 @@ bot in its own two-member server; the channel and all test rows were removed aft
 **Decided here — the owner may overrule:** switching uwulock off *ends* running locks rather than
 pausing them; a public transcript channel is allowed after a second click.
 
-**Known, not fixed:**
+**Known, not fixed** *(the last two were fixed on 2026-12-22, sb #2504)*:
 - During a prize session only the winners, the bot and Administrators see `#proof`; other staff get it
   back when it ends.
 - A prize session started before sb #2501 has no saved permissions and ends read-only for everyone.

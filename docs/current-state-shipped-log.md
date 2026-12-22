@@ -455,7 +455,7 @@ These continue directly below the eight most recent entries, which stay in
 
 The fleet's **records custodian** (Option A, custodian-primary — owner
 decision 2026-07-11, superbot
-`docs/planning/fleet-centralization-plan-2026-07-11.md` §1): records-custody
+`docs/archive/planning/fleet-centralization-plan-2026-07-11.md` §1): records-custody
 is the CI-enforced primary mission; the `control/` ORDER-relay is the retained
 secondary delivery arm. Canonical here: the generated roster, the owner
 queue (+ generated candidate feed), the cross-repo evidence index, the

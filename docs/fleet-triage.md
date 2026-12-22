@@ -18,7 +18,7 @@
 > dated judgment, not a decree — cite evidence when you change one.
 >
 > **Seed provenance:** superbot
-> [`docs/planning/fleet-review-2026-07-11.md`](https://github.com/menno420/superbot/blob/main/docs/planning/fleet-review-2026-07-11.md)
+> [`docs/archive/planning/fleet-review-2026-07-11.md`](https://github.com/menno420/superbot/blob/main/docs/archive/planning/fleet-review-2026-07-11.md)
 > §1 — the owner-directed 2026-07-11 verified full-fleet review (19-agent
 > fan-out, every load-bearing claim source-verified, Q-0120). That doc stays
 > as the frozen program-narrative snapshot; THIS file is the living register.

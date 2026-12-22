@@ -6,7 +6,7 @@
 > what needs your attention was spread across several surfaces you had to
 > already know about; it is swept from them so it cannot go stale.
 >
-> generated-at 2026-12-22T07:47:23Z
+> generated-at 2026-12-22T09:11:38Z
 
 **What is here:** things only you can decide · questions written for you ·
 documents waiting for your own words · piles that need triage. **What is
@@ -22,6 +22,7 @@ quoted words (`OWNER`) from a session's revisable inference (`DERIVED`).
 - [`choose-estate-migration-order.md`](choose-estate-migration-order.md)
 - [`fill-repository-purposes.md`](fill-repository-purposes.md)
 - [`intent-workbooks.md`](intent-workbooks.md)
+- [`loose-ends-2026-12-22.md`](loose-ends-2026-12-22.md)
 - [`triage-recorded-ideas.md`](triage-recorded-ideas.md)
 
 ## Write — the intent workbooks
@@ -34,12 +35,13 @@ worksheets themselves: [`owner/intent-workbooks/PROGRESS.md`](intent-workbooks/P
 
 ## Decide — open items in the owner queue
 
-43 open of 75 entries in [`docs/owner-queue.md`](../docs/owner-queue.md) (historical duplicate bodies excluded). Each entry there carries its
+43 open of 76 entries in [`docs/owner-queue.md`](../docs/owner-queue.md) (historical duplicate bodies excluded). Each entry there carries its
 own WHAT / WHERE / WHY-IT-MATTERS / UNBLOCKS.
 
-**Open (40)**
+**Open (41)**
 
-- **`OQ-SUPERBOT-LIVE-PICKS`** — 🟡 OPEN — six small calls on the live bot; none
+- **`OQ-LOOSE-ENDS-2026-12`** — 🟡 OPEN — three open pull requests and 174 old
+- **`OQ-SUPERBOT-LIVE-PICKS`** — 🟡 OPEN — seven small calls on the live bot; none
 - **`OQ-SUPERBOT-SUCCESSOR-SCOPE`** — 🟡 OPEN — one question decides the successor's
 - **`OQ-SUPERBOT-NEXT-GATEWAY-LEG`** — 🟡 OPEN — the one leg of verdict gap 1 a session could not run: connect the test app once and read what Discord
 - **`OQ-INTENT-WRITE-UP`** — write your intent, against the questions prepared for
@@ -80,9 +82,8 @@ own WHAT / WHERE / WHY-IT-MATTERS / UNBLOCKS.
 - **`OQ-IDEA-ROUTING-OWNER-ONLY`** — Ideas-Lab items that are owner-only (not auto-routable).
 - **`OQ-SI-CHAIN-DEAD`** — (VENUE: hub first, then owner) Self Improvement seat wakes but never
 
-**Partly answered (2)**
+**Partly answered (1)**
 
-- **`OQ-E1-FINAL-EAP-EMAIL`** — ▶ READ, EDITED AND RESTAGED 2026-09-17 (fm #1047; drafted and first staged 2026-09-03, fm #1017) — what is left is his: the links route, the recipients, the send.
 - **`OQ-KIT-V1-21-RELEASE`** — ◐ HALF-ANSWERED 2026-08-28 — the CUT is timed; the ADOPTERS are not.
 
 **Held by your own word (1)**
@@ -115,14 +116,12 @@ about a repo and marks every line `OWNER` (your words) or `DERIVED`
 
 ## Read and edit — written for your hand, not ours
 
-**11 live** of 23 documents
+**9 live** of 21 documents
 declaring `Status: owner-guidance` — drafted from evidence and waiting
 for your words to replace the inferences:
 
-- [`docs/anthropic-email-pack.md`](../docs/anthropic-email-pack.md)
 - [`docs/owner-profile.md`](../docs/owner-profile.md)
 - [`docs/owner-steps-2026-08-21-laptop-setup.md`](../docs/owner-steps-2026-08-21-laptop-setup.md)
-- [`docs/planning/2026-08-24-final-eap-email-draft.md`](../docs/planning/2026-08-24-final-eap-email-draft.md)
 - [`docs/planning/2026-08-28-owner-intent-questions.md`](../docs/planning/2026-08-28-owner-intent-questions.md)
 - [`docs/prompts/chatgpt-couch-legend-project-instructions.md`](../docs/prompts/chatgpt-couch-legend-project-instructions.md)
 - [`docs/prompts/chatgpt-project-instructions.md`](../docs/prompts/chatgpt-project-instructions.md)

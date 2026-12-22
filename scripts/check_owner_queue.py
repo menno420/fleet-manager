@@ -3,7 +3,7 @@
 
 ================================ PROVENANCE ================================
 Why added : P2 (QUEUE GENERATION) of the fleet centralization plan (superbot
-            docs/planning/fleet-centralization-plan-2026-07-11.md §3b): the
+            docs/archive/planning/fleet-centralization-plan-2026-07-11.md §3b): the
             owner queue is hand-curated, so an item citing "MERGE PR #N" or
             "RESOLVED-PENDING-MERGE of PR #N" silently rots the moment the
             PR lands — on 2026-07-11 items 1–3 and 13 of the live queue

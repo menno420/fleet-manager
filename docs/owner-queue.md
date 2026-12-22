@@ -56,10 +56,21 @@ Master handover + priority order: [PROJECT-CLOSEOUT.md](PROJECT-CLOSEOUT.md) §3
 > the same day — see their notes). Answers given in the sitting come back here
 > as entry updates; the agenda feeds this queue, it does not replace it.
 
-- **`OQ-SUPERBOT-LIVE-PICKS` 🟡 OPEN — six small calls on the live bot; none
+- **`OQ-LOOSE-ENDS-2026-12` 🟡 OPEN — three open pull requests and 174 old
+  branches: close and delete them?** (added 2026-12-22.) **WHAT / WHERE:** one
+  page with advice and room for your answers,
+  [`owner/loose-ends-2026-12-22.md`](../owner/loose-ends-2026-12-22.md). **HOW:**
+  *"close the three"* and *"delete the safe branches"* is enough; a session does
+  the rest. **WHY-IT-MATTERS:** nothing breaks if it waits; it only keeps both
+  repositories hard to read. **UNBLOCKS:** the cleanup.
+  **VERIFIED-NEEDED:** every branch was compared with `main` on 2026-12-22
+  ([the list](findings/2026-12-22-old-branches.md)).
+  *Default if unanswered:* nothing is closed or deleted.
+
+- **`OQ-SUPERBOT-LIVE-PICKS` 🟡 OPEN — seven small calls on the live bot; none
   blocks anything, each has a default already in effect.** (added 2026-12-21,
   the swear jar / uwulock v2 session; updated the same day after the third
-  live test: (E) is done, (F) and (G) are new.) Full context:
+  live test: (E) is done, (F) and (G) are new; (H) added 2026-12-22.) Full context:
   [`repos/superbot/README.md`](repos/superbot/README.md), the thread *"state
   review, swear jar, uwulock v2"* and the re-test thread below it.
   - **WHAT:** (A) **Which feature next?** Giveaways were picked and are live
@@ -75,7 +86,8 @@ Master handover + priority order: [PROJECT-CLOSEOUT.md](PROJECT-CLOSEOUT.md) §3
     come back exactly as they were. (F) Switching uwulock off: **end** the locks
     that are running, or pause them until it is switched on again? (G) A ticket
     transcript channel everyone can read: **allow it after a second click**, or
-    refuse it?
+    refuse it? (H) During a prize session staff who are not administrators can't
+    see `#proof`: **keep it that way**, or let them in?
   - **WHERE / HOW:** say it in any superbot session (*"build giveaways"*,
     *"relabel"*, *"pause the locks"*, *"keep the defaults"*).
   - **WHY-IT-MATTERS / UNBLOCKS:** (A) is the next build. (B) and (C) close two
@@ -85,8 +97,8 @@ Master handover + priority order: [PROJECT-CLOSEOUT.md](PROJECT-CLOSEOUT.md) §3
     and uwulock in a server and try `/uwulock server start`; turn on giveaways
     and run a one-minute `/giveaway start 1m Test`.
   - *Default if unanswered:* nothing new is built, (B) and (C) stay as they
-    are, the defaults in (D) stand, (F) ends them and (G) allows it after a
-    second click.
+    are, the defaults in (D) stand, (F) ends them, (G) allows it after a
+    second click and (H) keeps staff out until the session ends.
 
 - **`OQ-SUPERBOT-SUCCESSOR-SCOPE` 🟡 OPEN — one question decides the successor's
   size; the other five have defaults the work can proceed under.** (added
@@ -670,7 +682,10 @@ Master handover + priority order: [PROJECT-CLOSEOUT.md](PROJECT-CLOSEOUT.md) §3
   a glance at the UI. **The release is a data bundle, not a software release;
   it is deletable in one call once the notebook exists.**
 
-- **`OQ-E1-FINAL-EAP-EMAIL` ▶ READ, EDITED AND RESTAGED 2026-09-17 (fm #1047; drafted and first staged 2026-09-03, fm #1017) — what is left is his: the links route, the recipients, the send.**
+- **`OQ-E1-FINAL-EAP-EMAIL` ✅ DONE — he sent it on 2026-09-19 (12:56 UTC) and had a reply on 2026-09-21.** Read in his own mailbox on 2026-12-22;
+  the send record is in [the draft's § 3](planning/2026-08-24-final-eap-email-draft.md). Nothing is
+  owed.
+- **`OQ-E1-FINAL-EAP-EMAIL` (superseded body) ▶ READ, EDITED AND RESTAGED 2026-09-17 (fm #1047; drafted and first staged 2026-09-03, fm #1017) — what is left is his: the links route, the recipients, the send.** *(Superseded by the entry above; kept for its record.)*
   Shape A (owner, 2026-09-02, [§ 5b](findings/2026-09-02-owner-direction.md)):
   Part 1 proposed from the beat table and his answers (beat 3, the verdict
   paragraph, is his alone), Part 2 kept at the 1,686 words he chose plus two

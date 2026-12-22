@@ -155,11 +155,26 @@ class ArchiveMove(unittest.TestCase):
         self.assertIn("scripts/check.py: names the folder docs/planning", out)
 
     def test_another_checkout_is_fixed_too(self):
-        text = (f"[p](https://github.com/me/app/blob/main/{OLD}) `app/{OLD}` `{OLD}`\n"
+        text = (f"[p](https://github.com/me/app/blob/main/{OLD}) `app/{OLD}` app `{OLD}`\n"
                 "[ours](docs/planning/ours.md) `docs/planning/ours.md`\n")
         hub = make_repo(self.tmp / "hub", {"a.md": text, "docs/planning/ours.md": "x\n"}, "me/hub")
         self.moved({"docs/planning/ours.md": "y\n"}, "--also", str(hub))
         self.assertEqual((hub / "a.md").read_text(), text.replace(OLD, NEW))
+
+    def test_another_checkouts_path_without_a_repository_is_left_and_listed(self):
+        # Several repositories can have the path; app-next is not app.
+        text = f"every repository has `{OLD}`; app-next `{OLD}`\n"
+        hub = make_repo(self.tmp / "hub", {"a.md": text}, "me/hub")
+        _, out = self.moved({}, "--also", str(hub))
+        self.assertEqual((hub / "a.md").read_text(), text)
+        self.assertIn(f"a.md: `{OLD}` names no repository", out)
+
+    def test_a_path_pinned_to_a_commit_is_left(self):
+        text = (f"app `{OLD}` @ `9b35fc46` and `app/{OLD}@53fb5ef`\n"
+                f"[app `{OLD}`](https://github.com/me/app/blob/{'a' * 40}/{OLD})\n")
+        hub = make_repo(self.tmp / "hub", {"a.md": text}, "me/hub")
+        self.moved({"docs/here.md": text}, "--also", str(hub))
+        self.assertEqual((hub / "a.md").read_text(), text)
 
     def test_another_checkouts_own_file_of_the_same_path_is_left(self):
         hub = make_repo(self.tmp / "hub", {"a.md": f"`{OLD}` [p]({OLD})\n", OLD: "theirs\n"}, "me/hub")

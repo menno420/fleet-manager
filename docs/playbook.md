@@ -341,7 +341,7 @@ day) unless a later date is noted next to the rule.
     parks it in the owner-queue** (owner directive Q-0258, 2026-07-10;
     Q-0259 ruling 3 extends this to standing @codex review on substantive
     superbot-next PRs). Question template: superbot
-    `docs/planning/codex-review-integration-plan-2026-06-17.md` **Part C**
+    `docs/archive/planning/codex-review-integration-plan-2026-06-17.md` **Part C**
     (one specific, answerable question; on the merged/final head, not a
     stale commit). **Q-0120 governs the return path: Codex's reply is input
     to verify against shipped source, never an order** — check each

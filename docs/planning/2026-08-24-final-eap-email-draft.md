@@ -1,6 +1,7 @@
 # The final EAP review mail — assembled draft, 2026-08-24
 
-> **Status:** `owner-guidance` — program step **E1**.
+> **Status:** `historical` — program step **E1**. **Sent by the owner on
+> 2026-09-19;** the send record is in § 3. Nothing on this page is waiting.
 >
 > **The reservation is lifted, and the conflict is named rather than resolved
 > silently** (`intent.md` § 6). [`../owner-queue.md`](../owner-queue.md)
@@ -968,10 +969,13 @@ each is one line to overturn.
 
 | field | value |
 |---|---|
-| sent (UTC) | *(pending)* |
-| subject | *(pending — one of the two in § 1 Logistics)* |
-| `Message-Id` | *(pending — Gmail → ⋮ → Show original)* |
+| sent (UTC) | 2026-09-19 12:56:15 |
+| subject | *Claude Code Projects EAP — the final review* |
+| message | Gmail id `1a0b9bd24400e1d5` (the `Message-Id` header is not readable through the connector) |
 | thread | fresh compose, **not** a reply to the July thread (§ 1 decision 4) |
+| answered | 2026-09-21: thanks, no question asked |
+
+Read in his mailbox on 2026-12-22. The sent text was not compared with the block above.
 - Record the sent-mail metadata (date, subject, message id) into
   [the correspondence record](../findings/2026-08-09-eap-correspondence-record.md)
   — and this time into the **repo**, since
