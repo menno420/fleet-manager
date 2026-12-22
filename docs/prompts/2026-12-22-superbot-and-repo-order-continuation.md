@@ -78,7 +78,7 @@ DECIDED (do not re-litigate)
 - New bot features stay OFF by default per server. Fixes are not features.
 - Any feature that quotes or counts member text in a public post needs a channel-audience check.
 - Finish and certify existing features before starting new ones (superbot Q-0209), unless he picks.
-- Dependabot PRs are parked by doctrine (D-0017). Leave them unless he asks.
+- Dependabot PRs are parked by doctrine (decision 17 in fm docs/decisions.md). Leave them unless he asks.
 
 REJECTED, AND WHY
 - Another ChatGPT re-test prompt right now: offered on 2026-12-21, he said "Not now". It can come
@@ -93,8 +93,8 @@ OPEN (his calls; put them in your first reply as short choices, then keep workin
   words. State it in your first reply; if he agrees, record it as his decision.
 - During a prize session, staff who aren't admins can't see #proof. Keep it, or let them in?
 - "Order the repos" is read here as OD-20's clear documentation. The bigger reading is the new hub
-  `estate`, whose next step is step 3 of D-0035 (folder READMEs and the migration list), untouched
-  since September. Don't start that without his word.
+  `estate` (decision 35 in fm docs/decisions.md). Its migration list exists since 4 September; the
+  folder READMEs are next. Don't start that without his word.
 - Has the EAP mail been sent? If yes, the program's NOW pointer (E1) is stale: update it in step 2.
 
 LIVE-BOT RULES
