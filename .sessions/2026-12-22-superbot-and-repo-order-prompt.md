@@ -42,6 +42,9 @@ Corrected after that merge: the prompt said superbot's map pages compete with it
 from their file names. Opened, each has its own job, scripts and the read-only `.claude/CLAUDE.md` name
 them, and `repo-sector-map.md` is the owner's own three-tap route. The prompt now leaves them alone.
 
+Owner, live, asked whether to shorten the public log entry about a private repository: *"Shorten log
+entry"*. The 2026-12-18 entry in `docs/activity/off-repo-log.md` now only says that work happened.
+
 ## Close-out
 
 - Layer-2 handoff: docs/repos/superbot/README.md, the third live test thread gains the "Next" pointer
