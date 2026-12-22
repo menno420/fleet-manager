@@ -41,6 +41,11 @@ WHAT IT CHECKS
      "verified YYYY-MM-DD" stamp; missing-declared-count /
      row-count-mismatch — the header's "all <N> repositories" matches the
      row count, so a silently dropped folderless row reds.
+  7. (only with --live or --account) unlisted-repository /
+     row-without-repository — the rows match the account itself. Checks 1–6
+     read nothing but this repository, so a repository created elsewhere stayed
+     invisible while they passed: `creator-kit` for a day, `mornight-library`
+     until 2026-12-22.
 
 SEVERITY CONTRACT (sibling-parity: check_docs_links.py)
   Direct run exits 1 when anything is inconsistent, 0 when clean.
@@ -52,6 +57,11 @@ USAGE
   python3 scripts/check_estate_index.py --advisory   # report-only, exit 0
   python3 scripts/check_estate_index.py --root PATH  # check a fixture tree
   python3 scripts/check_estate_index.py --selftest   # offline fixtures
+  python3 scripts/check_estate_index.py --live       # also ask GitHub (`gh`)
+  python3 scripts/check_estate_index.py --account F  # also compare with a saved
+      list: one `owner/name` or `name` per line, or the JSON that the
+      claude-code-remote `list_repos` tool returns. Use this in a cloud session,
+      where `gh` may only reach the attached repositories.
 
 No third-party deps: stdlib only.
 """
@@ -62,6 +72,8 @@ import argparse
 import json
 import os
 import re
+import shutil
+import subprocess
 import sys
 import tempfile
 
@@ -243,6 +255,61 @@ def check(root: str):
     return findings
 
 
+def parse_account(text: str) -> set[str]:
+    """Repository names from a saved account list (JSON or one per line).
+
+    Raises ValueError when nothing usable is in it: an empty list would report
+    every row as gone, or, worse, an unreadable one would report nothing.
+    """
+    try:
+        data = json.loads(text)
+    except json.JSONDecodeError:
+        names = [ln.strip() for ln in text.splitlines() if ln.strip()]
+    else:
+        if isinstance(data, dict):
+            if data.get("has_more"):
+                raise ValueError("the saved list is one page of several "
+                                 "(has_more is true)")
+            data = data.get("repos")
+        if not isinstance(data, list):
+            raise ValueError("expected a JSON list of repositories")
+        names = [r if isinstance(r, str) else r.get("full_name") or r.get("name")
+                 for r in data]
+    out = {str(n).rsplit("/", 1)[-1] for n in names if n}
+    if not out:
+        raise ValueError("the account list is empty")
+    return out
+
+
+def live_account() -> set[str]:
+    """Every repository the signed-in `gh` account owns, private ones included."""
+    exe = shutil.which("gh")
+    if exe is None:
+        raise RuntimeError("the `gh` CLI is not installed")
+    p = subprocess.run(
+        [exe, "api", "--paginate", "user/repos?per_page=100&affiliation=owner",
+         "--jq", ".[].name"],
+        capture_output=True, text=True, encoding="utf-8")
+    if p.returncode != 0:
+        raise RuntimeError(p.stderr.strip()[:200] or "gh api failed")
+    return parse_account(p.stdout)
+
+
+def check_account(root: str, account: set[str]):
+    """Findings from comparing the ESTATE rows with the account's repositories."""
+    path = os.path.join(root, "docs", "ESTATE.md")
+    if not os.path.isfile(path):
+        return []  # check() already reports the missing index
+    rows, _ = parse_rows(open(path, encoding="utf-8").read())
+    return [("unlisted-repository",
+             f"`{name}` exists in the account but has no ESTATE.md row")
+            for name in sorted(account - set(rows))] + [
+            ("row-without-repository",
+             f"row `{name}` names a repository the account does not hold "
+             f"(renamed, deleted or transferred?)")
+            for name in sorted(set(rows) - account)]
+
+
 def selftest() -> int:
     failures = []
 
@@ -381,11 +448,31 @@ def selftest() -> int:
         if "missing-index" not in kinds:
             failures.append("missed missing-index")
 
+    # the account comparison, both directions, and every accepted list format
+    with tempfile.TemporaryDirectory() as tmp:
+        build(tmp, clean, folders=["alpha"], routes=pair)
+        if check_account(tmp, {"alpha", "beta"}):
+            failures.append("a matching account was flagged")
+        got = check_account(tmp, {"alpha", "born-elsewhere"})
+        if [k for k, _ in got] != ["unlisted-repository", "row-without-repository"]:
+            failures.append(f"account comparison wrong: {got}")
+    for text in ("me/alpha\nbeta\n", '["me/alpha", "beta"]',
+                 '{"repos": [{"full_name": "me/alpha"}, {"name": "beta"}]}'):
+        if parse_account(text) != {"alpha", "beta"}:
+            failures.append(f"account list misread: {text!r}")
+    for text in ("", "[]", '{"repos": []}', '{"message": "forbidden"}',
+                 '{"repos": ["me/alpha"], "has_more": true}'):
+        try:
+            parse_account(text)
+        except ValueError:
+            continue
+        failures.append(f"unusable account list accepted: {text!r}")
+
     if failures:
         for f in failures:
             print(f"SELFTEST FAIL: {f}")
         return 1
-    print("selftest: 13/13 cases pass")
+    print("selftest: all cases pass")
     return 0
 
 
@@ -394,12 +481,34 @@ def main() -> int:
     ap.add_argument("--root", default=".")
     ap.add_argument("--advisory", action="store_true")
     ap.add_argument("--selftest", action="store_true")
+    source = ap.add_mutually_exclusive_group()
+    source.add_argument("--live", action="store_true",
+                        help="compare the rows with the live account (`gh`)")
+    source.add_argument("--account", metavar="FILE",
+                        help="compare the rows with a saved account list")
     args = ap.parse_args()
 
     if args.selftest:
         return selftest()
 
-    findings = check(os.path.abspath(args.root))
+    root = os.path.abspath(args.root)
+    findings = check(root)
+    if args.live or args.account:
+        try:
+            if args.live:
+                account = live_account()
+            else:
+                with open(args.account, encoding="utf-8") as f:
+                    account = parse_account(f.read())
+        except (OSError, RuntimeError, ValueError) as exc:
+            # Never let "could not look" read as "nothing is missing".
+            findings.append(("account-unreadable",
+                             f"the account was NOT compared: {exc}"))
+        else:
+            findings += check_account(root, account)
+            print(f"compared with {len(account)} repositories in the account")
+    else:
+        print("NOTE: the live account was not compared; use --live or --account")
     for kind, msg in findings:
         if args.advisory:
             print(f"::warning::estate-index {kind}: {msg}")

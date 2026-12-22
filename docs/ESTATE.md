@@ -28,21 +28,23 @@
 > were **not** touched and remain unarchived. Archiving is reversible; the
 > disposition reasoning is unchanged.
 >
-> **Baseline:** **all 28 repositories** verified against the live account,
-> `MEASURED` 2026-08-26 (`GET /user/repos`). This line read *"all 27"* until then and was
-> wrong for a day: `creator-kit` was created 2026-08-25 and reached no record
-> here until the activity log's invisible-work sweep found it
-> ([the visibility finding](findings/2026-08-26-cross-session-visibility.md) § 3).
-> **That is the failure mode this file is most exposed to** — a repository born
-> outside a hub session is invisible to the hub until someone counts. 26 of the
-> 28 were verified
+> **Baseline:** **all 29 repositories**, compared by name with the live account
+> (`MEASURED` 2026-12-22, `list_repos`). A repository born outside a hub session is
+> invisible here until someone counts, and it has happened twice: `creator-kit`
+> was missing for a day
+> ([the visibility finding](findings/2026-08-26-cross-session-visibility.md) § 3)
+> and `mornight-library` until this count. **So the count is now a check:**
+> `python3 scripts/check_estate_index.py --live` names every repository on the
+> account that has no row, and every row that has no repository. Where a session
+> cannot list the account, save the `list_repos` answer and pass it with
+> `--account FILE`. Without either flag the check says it did not look.
+> The rows' *contents* are older than their names: 26 were verified
 > against their own trees on **2026-08-21** by the fleet-wide review
 > (fm #878, method and evidence: [`findings/2026-08-21-fleet-estate-review.md`](findings/2026-08-21-fleet-estate-review.md)),
 > and the two created after it — **`spider-bot`** (2026-08-24) and
-> **`creator-kit`** (2026-08-25) — verified live at registration. Re-derive the account list any time: `list_repos`
-> (claude-code-remote MCP), or `GET /user/repos` over the direct-PAT path. Consistency between this
-> file, `docs/repos/`, and the doc-routes is checked by
-> `python3 scripts/check_estate_index.py` (advisory).
+> **`creator-kit`** (2026-08-25) — verified live at registration. A row with a
+> newer date in its state column says so itself. The same script checks that this
+> file, `docs/repos/` and the doc-routes agree (advisory).
 
 ## How to use it
 
@@ -69,9 +71,10 @@
 | `creator-kit` | **Menno Creator Kit** — a reusable starting point for physical ideas in **FreeCAD** and spatial experiments in **Godot**, deliberately usable without coding: eight named parts driven by `freecad/dimensions.txt`, a Godot workbench scene, Windows `.cmd` launchers · "the creator kit", "the FreeCAD thing" | **active, brand new and barely recorded** — created **2026-08-25T21:14:50Z**, one seed commit, 111 files, substrate-kit v1.21.0 vendored. Its own `docs/current-state.md` is still the **unrendered kit template** (every `${...}` slot unfilled) and `.sessions/` holds no card, so **the repo cannot answer for itself yet**. `REASONED`: built on the laptop — Windows launchers and a FreeCAD library are not what a Linux container produces. **Registered 2026-08-26 (fm #947)**, the day after creation, and only because the activity log's invisible-work sweep surfaced it — see [the visibility finding](findings/2026-08-26-cross-session-visibility.md) § 3 | `README.md` | on demand |
 | `websites` | estate web surfaces: control-plane · botsite · dashboard (Railway) + review (Pages static since 2026-08-20/21) | **active** — keep-bot-only cutover landed 2026-08-20/21 | `docs/decisions.md` + `.sessions/` | [`repos/websites/`](repos/websites/README.md) |
 | `product-forge` | seat-era shell whose living asset is **phone-controller** — shipped Android Bluetooth-HID controller app, v0.22.0 signed releases | **active** (app thread); graduation to own repo = program step R2, next | `products/phone-controller/README.md` | [`repos/product-forge/`](repos/product-forge/README.md) |
-| `superbot` | the **FROZEN** repo behind the **LIVE production Discord bot** (Railway `reliable-grace` `worker`). No root README — its entry is `docs/AGENT_ORIENTATION.md`. Hard rail: never touch worker/Postgres uninvited | **frozen behavior/UX oracle** — maintenance class only; the clean game-community successor **exists: `spider-bot`, live since 2026-08-24** (plan: [GCB](planning/2026-08-21-game-community-bot/README.md)), and this repo remains untouched | `docs/AGENT_ORIENTATION.md` → `docs/current-state.md` | [`repos/superbot/`](repos/superbot/README.md) |
+| `superbot` | the **LIVE production Discord bot** (Railway `reliable-grace` `worker`) · "the bot", "SuperBot". Merging anything under `disbot/` restarts it. Hard rail: never touch the worker's or Postgres's configuration uninvited | **live and actively improved** (verified 2026-12-22: 34 merges into `disbot/` since 2026-12-16, after none since 2026-07-14). A successor is planned and waits on the owner's scope answer (`OQ-SUPERBOT-SUCCESSOR-SCOPE` in [`owner-queue.md`](owner-queue.md)). *History: this row said FROZEN, maintenance only, from 2026-08-21 to 2026-12-22; `spider-bot` was built as its clean game-community successor and is a separate, live bot* | `README.md` → `docs/AGENT_ORIENTATION.md` → `docs/current-state.md` | [`repos/superbot/`](repos/superbot/README.md) |
 | `substrate-kit` | the estate's method kit (single-file `bootstrap.py`, PL register = program law, adopter registry) · "the kit" | **infrastructure** — v1.21.0 cut 2026-08-13; its next worklist lives HERE, not in the kit | `control/status.md` → `docs/PROJECT-CLOSEOUT.md` | [`repos/substrate-kit/`](repos/substrate-kit/README.md) |
 | `estate-backups` | **PRIVATE** Actions venue for Railway-Postgres work (sealed-box one-shot secrets) | **infrastructure, dormant** between owner asks; executes `OQ-BOT-DB-BTD6-PRUNE` when answered | `README.md` + the two workflows | [`repos/estate-backups/`](repos/estate-backups/README.md) |
+| `mornight-library` | private | | | — |
 
 ## Paused / owner-gated — real assets, waiting on the owner
 
@@ -197,7 +200,7 @@ present in that repository's own files first.
 `product-forge` was re-probed after its first term turned out not to be in the
 root README: `controller` and `bluetooth`, both verified present in
 `products/phone-controller/README.md`, both return **0**. `superbot` has no root
-README at all and is indexed anyway, so indexing does not track README presence.
+README at all *(it has one since 2026-12-22)* and is indexed anyway, so indexing does not track README presence.
 
 **Corrected 2026-08-23, same session, on `@codex` review of fm #912.** The first
 version of this note said *"only 3 of 26"* on the strength of **11** probes and
@@ -291,7 +294,7 @@ removes the stated blocker on the deletion question.~~
 
 ## When the owner's words don't name a repo
 
-- **"the bot"** — three candidates since 2026-08-24: the live production bot is `superbot` (frozen oracle, hard rail); `superbot-next` is the parked architecture donor; **the game-community bot is `spider-bot`** (live in the Slingy Spider server — GCB-1 resolved by creation). Slingy-Spider-server work almost certainly means `spider-bot`; say which one you mean before acting.
+- **"the bot"** — three candidates since 2026-08-24: the live production bot is `superbot` (actively improved; hard rail on its Railway service); `superbot-next` is the parked architecture donor; **the game-community bot is `spider-bot`** (live in the Slingy Spider server — GCB-1 resolved by creation). Slingy-Spider-server work almost certainly means `spider-bot`; say which one you mean before acting.
 - **"the idle game"** — ambiguous: the *product* is `couch-legend`; the bot's
   idle *engine* is `superbot-idle`. Recent context decides; ask only if it
   genuinely could be either.

@@ -18,7 +18,7 @@
 
 `superbot-next` is the **ground-up rebuild** of the production Discord bot
 ("SuperBot 2.0"): Python 3.11, layered plugin architecture, 49 subsystems +
-kernel, 3,660 tests, validated against the frozen `superbot` as behavioral
+kernel, 3,660 tests, validated against `superbot` (frozen at the time) as behavioral
 oracle — **golden parity full-corpus green, 533/533**. It closed
 complete-parked with the program on 2026-07-21; the only activity since is the
 kit lane (#602 → v1.20.1, 2026-08-05; #606 → v1.21.0, 2026-08-13, the last

@@ -1,46 +1,50 @@
 # superbot — the entry point
 
-> **Status:** `living-ledger` · true as of **2026-08-21**
+> **Status:** `living-ledger` · front page true as of **2026-12-22**; each thread below carries its own date
 >
 > **What this is:** fleet-manager's entry point for `menno420/superbot` —
 > where the last session left off and where the next one should look.
 > **Canonical for nothing.** The repo's own `docs/operations/` runbooks win
-> on what runs where; the live tree wins over everything. Depth files are
-> **not yet written** — created on demand (the keep-bot-only close; the
-> Tier-1 row was "cleared to build" since 2026-08-08) and carries only the
-> entry point so far.
+> on what runs where; the live tree wins over everything. This one page is the
+> whole folder; depth files are created when a thread needs one.
 >
 > Certainty tags per
 > [`../../findings/2026-08-05-foundation-continuation.md`](../../findings/2026-08-05-foundation-continuation.md).
 
 ## The one-paragraph answer
 
-`superbot` is the **FROZEN** repo behind the LIVE production Discord bot:
-the `reliable-grace` Railway `worker` service deploys it (`disbot/bot1.py`),
-and the estate's hardest rail protects that service and its Postgres —
-never stop, scale, disconnect, delete, or change config without the owner's
-explicit directive. **Rebuild behavior changed 2026-08-14**: before W1 the
-worker had `watchPatterns: []`, so EVERY push rebuilt it (344 production-bot
-restarts measured in one billing cycle); W1 installed the watch filter
-`['disbot/**', 'requirements.txt', 'requirements-dev.txt', 'pyproject.toml',
-'Procfile']`, live-tested the same hour — sb #2446's workflows-only merge
-produced a **SKIPPED** worker deployment, the bot did not restart. So
-workflow/runbook-only maintenance is now rebuild-safe; a push touching
-`disbot/**` or a root build input still restarts the bot. Schedule
-retirements remain the recurring work class (they burn Actions runs, not
-the bot). A clean game-community successor is now the planned direction; `superbot-next`
-is its architecture donor rather than the deployment target
-([paired Tier-1 folder](../superbot-next/README.md)). The authoritative
-pre-repository plan is
-[`docs/planning/2026-08-21-game-community-bot/`](../../planning/2026-08-21-game-community-bot/README.md).
+`superbot` is the owner's **LIVE production Discord bot, and it is being
+actively improved**: 34 merges into `disbot/` between 2026-12-16 and 2026-12-22
+(`MEASURED`), after none since 2026-07-14. The `reliable-grace` Railway `worker`
+service deploys it (`disbot/bot1.py`), and the estate's hardest rail protects
+that service and its Postgres: never stop, scale, disconnect, delete, or change
+config without the owner's explicit directive.
+
+- **A merge into `disbot/**` or a root build file restarts the live bot.** Read
+  the Railway deploy before the next one. Docs, tests and workflow changes do not
+  restart it (watch filter since 2026-08-14, live-tested on sb #2446; before that
+  every push did, 344 restarts in one billing cycle).
+- **A successor is planned, not started.** Its scope is the owner's to set:
+  `OQ-SUPERBOT-SUCCESSOR-SCOPE` in [`owner-queue.md`](../../owner-queue.md). Until
+  then this repo is where the bot gets better.
+- **What is still his to pick:** `OQ-SUPERBOT-LIVE-PICKS`, same file.
+
+*History:* from 2026-08-21 to 2026-12-22 this page called the repo **frozen**, a
+behaviour reference for a clean game-community bot. That bot was built as
+[`spider-bot`](../spider-bot/README.md) and is separate and live
+([plan](../../planning/2026-08-21-game-community-bot/README.md));
+[`superbot-next`](../superbot-next/README.md), the ground-up rebuild, is parked.
+Work on this one resumed on 2026-12-16 at the owner's request. That it is
+therefore no longer frozen is a session's reading of what he asked for, not a
+sentence of his.
 
 Facts a fresh session needs that the repo will not volunteer
-(`MEASURED` 2026-08-21, fm #878 review):
+(`MEASURED` 2026-08-21, fm #878 review, unless a line says otherwise):
 
-- **There is no root README.** The repo's real entry is
-  `docs/AGENT_ORIENTATION.md` (its own reading router), then
-  `docs/current-state.md`. "The live tree wins" starts there.
-- **8 open PRs are all dependabot, parked by doctrine** — D‑0017 explicitly
+- **Start at its root `README.md`** (added 2026-12-22), which leads to
+  `docs/AGENT_ORIENTATION.md`, the reading router, and `docs/current-state.md`.
+  "The live tree wins" starts there.
+- **The dependabot PRs are parked by doctrine** (13 open, `MEASURED` 2026-12-22) — D‑0017 explicitly
   exempts third-party automation (`../../decisions.md` § D‑0017); do not start
   dispositioning them as abandoned session work.
 - **What holds a PR** (`MEASURED` 2026-12-21 from the event log of sb #2501 and #2502): the unfinished
@@ -120,7 +124,7 @@ pausing them; a public transcript channel is allowed after a second click.
 - Once set, a ticket transcript channel can be changed but not cleared, anywhere in the bot.
 
 **Next:** [`the 2026-12-22 continuation prompt`](../../prompts/2026-12-22-superbot-and-repo-order-continuation.md)
-fixes those two and corrects this page's "FROZEN".
+fixes those two and corrects this page's "FROZEN" *(done 2026-12-22)*.
 
 **Still untested:** what ordinary members can see and do. It needs a second, non-staff account in a
 test server. The live test was blocked on it too.

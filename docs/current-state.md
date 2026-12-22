@@ -134,8 +134,8 @@ copy product architecture or internal product state. Canonical intent:
   `spider-swing` went to the top: its README contradicts its own ledger about the
   Play release, which is the one thread with an external clock. § 7 of the audit
   carries a turnkey fix brief for each; none of the fixes has been done. Separately measured:
-  `superbot` has **no root README**, and **9 of 15 satellite READMEs never name
-  this hub** ([back-link audit](findings/2026-08-23-front-door-audit.md)), which
+  `superbot` had **no root README** (it has one since 2026-12-22), and **9 of 15
+  satellite READMEs never name this hub** ([back-link audit](findings/2026-08-23-front-door-audit.md)), which
   is a real return-path gap but **does not size D2** — presence is not truth.
   This is orientation work, so **OD-13** is satisfied rather than overridden.
 - **Spider Bot has a purpose, from him, and it is newer than every record here

@@ -43,7 +43,7 @@ The split is the design, and it is a split by *what can be derived*:
 
 | lane | file | written by | covers |
 |---|---|---|---|
-| **derived** | [`estate-log.md`](estate-log.md) | `python3 tools/estate_activity.py refresh` | every session card in every **non-archived** repository inside a rolling window — on the default branch **and on open PR branches**, so a born-red card in flight is visible before it merges — **automatically**, because the card already exists |
+| **derived** | [`estate-log.md`](estate-log.md) | `python3 tools/estate_activity.py refresh` | every session card in every **non-archived, public** repository inside a rolling window — on the default branch **and on open PR branches**, so a born-red card in flight is visible before it merges — **automatically**, because the card already exists |
 | **hand-written** | [`off-repo-log.md`](off-repo-log.md) | `python3 tools/estate_activity.py log …` | work that touches no repository and therefore cannot be derived: laptop setup, a ChatGPT or Gemini sitting, a Drive reorganisation, an install |
 
 Nothing has to be remembered for the derived lane, which is why it carries the
@@ -149,6 +149,12 @@ python3 tools/estate_activity.py refresh --stdout   # look without writing
 It works from either GitHub path — `$GITHUB_PAT` over direct egress in a
 container, or the `gh` CLI on the laptop — so the same command is correct in
 both places.
+
+**Private repositories are left out before anything is read** (2026-12-22),
+because this file is public: the log says how many were left out and nothing
+else about them. A session that cannot list the account saves the `list_repos`
+answer and adds `--account FILE`; a repository it could not read is named as
+not checked, never counted as quiet.
 
 **On demand, not on a schedule.** A cron that commits a regenerated file to
 `main` every day is exactly the churn class the estate has been retiring
