@@ -34,15 +34,16 @@ This repo gets one thread entry in `docs/repos/superbot/README.md`, an update to
 
 All three merged on green CI, each deploy read healthy before the next merge: `eb8ffb6a`, `710535aa`,
 `2086593a` (SUCCESS, 61 cogs, 0 errors). Codex: four P1s on the first batch and three P2s on the second, all real
-and fixed; the third was clean. Four rounds in total across the three PRs. Restart recovery, blocked in
+and fixed; the third was clean. Five rounds in total across the three PRs (two, one, two). Restart recovery, blocked in
 the live test, was shown to work with the sandbox test bot. This record PR is docs-only, so no Codex
 round ([D-0019]).
 
 ## What the next session should know
 
-- The `do-not-automerge` label does not hold a superbot PR whose auto-merge is already armed: sb
-  #2501 and #2502 both merged with the label on, the moment CI went green. The unfinished session
-  card is what holds it. `MEASURED` twice, 2026-12-21.
+- The `do-not-automerge` label only stops auto-merge if it is on the PR when it opens. On sb #2501 and
+  #2502 it was added a few seconds after opening, and both merged with it on, the moment CI went
+  green. The unfinished session card is what holds a PR. *(Corrected 2026-12-22: this line first
+  blamed auto-merge "already being armed"; the event log shows the label came first.)*
 - The new screens were not clicked through in Discord. The re-test should cover the ten findings, plus
   what an ordinary member sees, which needs a second account.
 - A restart test needs no user: seed the state with the bot's own services under the sandbox token,
