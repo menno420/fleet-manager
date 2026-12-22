@@ -18,13 +18,14 @@ What it rewrites
   * links to this repository's own main branch on GitHub
 
 What it leaves, and says so
-  * a link pinned to a commit: the file is still there, at that commit
+  * a link or path pinned to a commit: the file is still there, at that commit
   * a bare file name with no folder: it is still that file's name
   * the same path in another repository
   * files matching ``--leave GLOB``, for records that must keep what they said
 
 What it cannot decide, and lists under "read by hand"
   * code that lists or globs the folder a file leaves
+  * in the ``--also`` checkout, a path with no repository's name before it
 
 It refuses, writing nothing, when a source is not tracked, a destination exists,
 a file named by ``--refuse-if-mentioned-in`` mentions a source, or a link that
@@ -50,6 +51,8 @@ LINK = re.compile(r"\]\(\s*(?:<(?P<angle>[^<>\n]*)>|(?P<plain>[^\s()<>]+(?:\([^\
 # [label]: target
 REFDEF = re.compile(r"^ {0,3}\[[^\]\n]+\]:[ \t]+<?(?P<plain>[^\s<>]+)>?", re.M)
 HREF = re.compile(r"(?:href|src)=[\"'](?P<plain>[^\"'\n]+)[\"']")
+PINNED = re.compile(  # `path` @ `abc1234`, or a link's text whose address is a commit
+    r"[`\"']?\s*@\s*`?[0-9a-f]{7,40}\b|[`\"']?\]\(https?://[^\s)]*/[0-9a-f]{40}/")
 SCHEME = re.compile(r"^[a-zA-Z][a-zA-Z0-9+.-]*:")
 PATH_CHARS = r"A-Za-z0-9_@%+~./\-"
 CODE_SUFFIXES = {".py", ".sh", ".js", ".cjs", ".mjs", ".ts", ".yml", ".yaml", ".toml", ".json", ".cfg"}
@@ -187,7 +190,7 @@ class Rewriter:
             if not self.foreign:
                 self.plan.leave("a bare file name", here)
             return None
-        if re.search(r"\b[0-9a-f]{7,40}:$", text[max(0, m.start() - 41): m.start()]):
+        if re.search(r"\b[0-9a-f]{7,40}:$", text[max(0, m.start() - 41): m.start()]) or PINNED.match(text, m.end()):
             self.plan.leave("pinned to a commit or branch", here)
             return None
         for old in olds:
@@ -198,9 +201,12 @@ class Rewriter:
         if self.foreign:
             if path not in olds or path in self.paths:
                 return None
-            # No repository named, and this one has no such file.
-            self.plan.by_hand.append(f"{here}: `{path}` names no repository, taken to mean {self.name}")
-            return self.plan.moves[path]
+            # This checkout has no such file, but several repositories may.
+            short = re.escape((self.name or "/").split("/")[1])
+            if re.search(rf"(?<![\w-]){short}(?![\w-])[^\w\n]*\n?[^\w\n]*$", text[max(0, m.start() - 60): m.start()]):
+                return self.plan.moves[path]
+            self.plan.by_hand.append(f"{here}: `{path}` names no repository; left as it is")
+            return None
         base = posixpath.dirname(here)
         aim = posixpath.normpath(posixpath.join(base, path))
         for old in olds:

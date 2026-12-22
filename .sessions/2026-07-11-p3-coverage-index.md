@@ -8,7 +8,7 @@ worker dispatched by coordinator cse_012o8pySy5K3AV6JWoPKryZL
 ## Declared at open (born-red)
 
 Scope: **P3 of the fleet centralization plan** (superbot
-`docs/planning/fleet-centralization-plan-2026-07-11.md` §3c/§3e/§4, Option A
+`docs/archive/planning/fleet-centralization-plan-2026-07-11.md` §3c/§3e/§4, Option A
 custodian-primary in force; P1 = fm PRs #81–#84, P2 = fm #85 → `70c9520`
 already live). This slice ships, on branch `claude/p3-coverage-index`:
 

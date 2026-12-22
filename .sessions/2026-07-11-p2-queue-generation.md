@@ -8,7 +8,7 @@ worker dispatched by coordinator cse_012o8pySy5K3AV6JWoPKryZL
 ## Declared at open (born-red)
 
 Scope: **phase P2 (QUEUE GENERATION) of the fleet centralization plan**
-(superbot `docs/planning/fleet-centralization-plan-2026-07-11.md` §3b/§5,
+(superbot `docs/archive/planning/fleet-centralization-plan-2026-07-11.md` §3b/§5,
 owner-directed, Option A custodian-primary in force). Kills the
 "already-satisfied ask" + "stale pending-merge" drift class (items 1–3 and 13
 of the queue would all have fired today). Deliverables this PR:

@@ -7,27 +7,25 @@
 > canonical in each repository's own `.sessions/` card — this file is a
 > pointer index, never a copy.
 >
-> **Window:** the last **7 calendar days** (UTC). **Generated:** 2026-12-22 07:25Z.
+> **Window:** the last **7 calendar days** (UTC). **Generated:** 2026-12-22 09:09Z.
 > **Scope: the 16 PUBLIC, NON-ARCHIVED repositories** — 9 archived and 4 private ones are left
 > out, so no count here is a total for the estate. This file is public;
 > private repositories are never named in it.
-> **Cards:** 48 across 2 repositories, of which **1 is in flight** on an open PR.
-> **Venue stated:** 48 of 48.
+> **Cards:** 54 across 2 repositories, of which **0 are in flight** on an open PR.
+> **Venue stated:** 54 of 54.
 
 ## In flight right now — cards on open PR branches
 
 Not yet on any default branch. This is the born-red claim another
 session collides with, so read it before starting work in these repos.
 
-| repo | PR | venue | card |
-|---|---|---|---|
-| `superbot` | [#2504](https://github.com/menno420/superbot/pull/2504) | `cloud-container` | 2026-12-22-timed-access-transcript-none.md |
+None.
 
 ## What ran where
 
 | venue | cards |
 |---|--:|
-| `cloud-container` | 48 |
+| `cloud-container` | 54 |
 
 `unstated` is an honest null, never a guess: a card with no
 📍 Venue: line means nobody said, not `cloud-container`.
@@ -39,14 +37,20 @@ and nothing else. This is the split that made the log necessary.
 
 | repo | cards | reachable from a fleet-manager session without this log |
 |---|--:|---|
-| `superbot` | 35 | **no** |
-| `fleet-manager` | 13 | yes |
+| `superbot` | 38 | **no** |
+| `fleet-manager` | 16 | yes |
 
 ## Sessions, newest first
 
 | date | repo | venue | model | status | card |
 |---|---|---|---|---|---|
-| 2026-12-22 ⏳ | `superbot` | `cloud-container` | claude | `in-progress` | [2026-12-22-timed-access-transcript-none.md](https://github.com/menno420/superbot/pull/2504/files) |
+| 2026-12-22 | `superbot` | `cloud-container` | claude | `complete` | [2026-12-22-finished-plans-to-the-archive.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-22-finished-plans-to-the-archive.md) |
+| 2026-12-22 | `superbot` | `cloud-container` | claude | `complete` | [2026-12-22-front-doors.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-22-front-doors.md) |
+| 2026-12-22 | `superbot` | `cloud-container` | claude | `complete` | [2026-12-22-switches-privacy-stored-values.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-22-switches-privacy-stored-values.md) |
+| 2026-12-22 | `superbot` | `cloud-container` | claude | `complete` | [2026-12-22-timed-access-transcript-none.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-22-timed-access-transcript-none.md) |
+| 2026-12-22 | `fleet-manager` | `cloud-container` | claude | `complete` | [2026-12-22-archive-dated-pages.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-12-22-archive-dated-pages.md) |
+| 2026-12-22 | `fleet-manager` | `cloud-container` | claude | `complete` | [2026-12-22-archive-move-tool.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-12-22-archive-move-tool.md) |
+| 2026-12-22 | `fleet-manager` | `cloud-container` | claude | `complete` | [2026-12-22-front-doors-and-a-logical-place.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-12-22-front-doors-and-a-logical-place.md) |
 | 2026-12-22 | `fleet-manager` | `cloud-container` | claude | `complete` | [2026-12-22-superbot-and-repo-order-prompt.md](https://github.com/menno420/fleet-manager/blob/HEAD/.sessions/2026-12-22-superbot-and-repo-order-prompt.md) |
 | 2026-12-21 | `superbot` | `cloud-container` | opus-5 | `complete` | [2026-12-21-giveaways.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-21-giveaways.md) |
 | 2026-12-21 | `superbot` | `cloud-container` | claude | `complete` | [2026-12-21-live-test-3-configuration.md](https://github.com/menno420/superbot/blob/HEAD/.sessions/2026-12-21-live-test-3-configuration.md) |
@@ -111,6 +115,4 @@ No `.sessions/` directory, so no session there can ever appear above.
 Adopting substrate-kit is what closes this, per repository.
 Public and non-archived only, like everything else here.
 
-None.
-
-Not checked, because the session that generated this file had no access to them: `couch-legend`, `creator-kit`, `curious-research`, `gba-homebrew`, `idea-engine`, `product-forge`, `sim-lab`, `spider-bot`, `spider-swing`, `substrate-kit`, `superbot-next`, `superbot-plugin-hello`, `venture-lab`, `websites`.
+`curious-research`, `superbot-plugin-hello`

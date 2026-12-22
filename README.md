@@ -16,8 +16,8 @@ estate's life. In **July 2026** (07-07 → 07-21) it ran at full intensity as an
 **autonomous-Projects program** on Claude Code's **Early Access Program (EAP)**:
 parallel Claude "seats", each owning a repo, coordinated from here — which is why
 this repo is full of rosters, prompts, ORDERs and telemetry. The EAP concluded
-and **the program closed on 2026-07-21**. The seats no longer exist. One owner task survives from that era: **E1**, his own final EAP review
-email — owner-reserved, no session touches it.
+and **the program closed on 2026-07-21**. The seats no longer exist. The last task from that era, **E1**, his own final EAP review
+email, is done: he sent it on 2026-09-19.
 
 Since then everything runs in **regular owner-directed sessions, one finished
 thing at a time**, working the [consolidation program](docs/planning/2026-07-26-consolidation-program.md).

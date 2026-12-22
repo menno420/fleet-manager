@@ -3,7 +3,7 @@
 
 ================================ PROVENANCE ================================
 Why added : P1 (FRESHNESS) of the fleet centralization plan (superbot
-            docs/planning/fleet-centralization-plan-2026-07-11.md §3a):
+            docs/archive/planning/fleet-centralization-plan-2026-07-11.md §3a):
             the roster was regenerated only when the manager agent woke AND
             hand-exported the trigger registry — if the seat parked, the
             roster silently froze (live proof: ~13h stale on 2026-07-11

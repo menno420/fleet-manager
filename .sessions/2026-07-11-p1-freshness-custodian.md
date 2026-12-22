@@ -8,7 +8,7 @@ worker dispatched by coordinator cse_012o8pySy5K3AV6JWoPKryZL
 ## Declared at open (born-red)
 
 Scope: **phase P1 (FRESHNESS) of the fleet centralization plan** (superbot
-`docs/planning/fleet-centralization-plan-2026-07-11.md` §3a/§5, owner-directed,
+`docs/archive/planning/fleet-centralization-plan-2026-07-11.md` §3a/§5, owner-directed,
 Option A custodian-primary in force). Kills the single-point-of-freshness that
 let the roster go ~13h stale and the silent-dark class that gen #6 caught
 (NINE lane failsafes auto-disabled `ended_reason=auto_disabled_env_deleted`,

@@ -256,7 +256,7 @@ The single densest day of the program. Per fleet-manager's own economics finding
 
 - **The owner decided Option A, custodian-primary**: fleet-manager became the
   fleet's records custodian (owner decision 2026-07-11, superbot
-  `docs/planning/fleet-centralization-plan-2026-07-11.md` §1). Executed the same
+  `docs/archive/planning/fleet-centralization-plan-2026-07-11.md` §1). Executed the same
   day: P1 freshness (committed trigger snapshots, headless roster-regen on an
   Actions cron), P2 a generated owner-queue with stable OQ-slugs, P3 coverage plus
   an evidence index. **The generated roster superseded superbot's hand-kept

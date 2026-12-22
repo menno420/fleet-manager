@@ -367,8 +367,8 @@ the Slice 0 items themselves, which are complete fm-side.
    relayed as ONE ORDER; branch `claude/fm-dispatch-0409z`;
    premise-checked unsatisfied at superbot `619f488`).
 2. **superbot** · supersession banners on the two frozen seeds
-   `docs/planning/fleet-centralization-plan-2026-07-11.md` +
-   `docs/planning/fleet-review-2026-07-11.md` → pointer to fm
+   `docs/archive/planning/fleet-centralization-plan-2026-07-11.md` +
+   `docs/archive/planning/fleet-review-2026-07-11.md` → pointer to fm
    `docs/planning/2026-07-14-central-docs-plan.md` (plan §1
    Self-application / Slice 0 item 9) · same.
    → ✅ dispatched — superbot PR #2094 / ORDER 005 / MERGED (same

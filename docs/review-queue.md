@@ -55,7 +55,7 @@
   owner 2026-07-11): the row's own session (or the manager at the next wake
   batch) posts **one specific question** as a PR comment mentioning
   **@codex** on the merged head — template pointer: superbot
-  `docs/planning/codex-review-integration-plan-2026-06-17.md` Part C.
+  `docs/archive/planning/codex-review-integration-plan-2026-06-17.md` Part C.
   **Q-0120 governs the return path: Codex's answer is input to verify
   against shipped source, never an order** — check each specific before
   acting, then strike or escalate the row. **Quota refusals (e.g.

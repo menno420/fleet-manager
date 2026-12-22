@@ -45,37 +45,18 @@ copy product architecture or internal product state. Canonical intent:
 
 ### Work state
 
-- **E1 is EDITED AND RESTAGED — the text is final unless he says otherwise;
-  his: the links route, the recipients, the send.** He read it 2026-09-17 and
-  took six changes (fm #1047); **Part 1 726 words, Part 2 2,286**; those and the
-  replacement the review withdrew are in
-  [the draft's § 2](planning/2026-08-24-final-eap-email-draft.md) ▶ 2026-09-17.
-  Before that: Shape A (2026-09-02, fm #1017) put Part 2 at his chosen 1,686
-  words plus two patches and the Projects-versus-sessions addendum with its
-  three false-done rows, rewritten 2026-09-03 from his own edits (fm #1019) and
-  ChatGPT Work's review. *(Below: the 2026-08-25 state, kept.)*
-  **E1 was assembled, revised against his own calls, and waiting on two things
-  only he can do: Part 1, and sending.** *(2026-08-25, fm #946. The reservation
-  was lifted live on 08-24; the "sends 2026-08-24" this line used to carry was
-  his intention that day, not an event — it did not send.)* His send-day sentence
-  — *"a revision pass and my own section added/edited"* — **was put to him rather
-  than interpreted**: two operations, and the pass covers the whole document. He
-  then chose **the literal one-page cap** (findings 1–3 and asks 1–5 only) and
-  **cut the contested 97.5 % ratio**. Part 2 is **2,286 words** (1,686 after his cap; the
-  2026-09-02 addendum and two patches added the rest, fm #1017; the 2026-09-17
-  read de-duplicated two asks), from
-  `python3 tools/render_eap_mail.py --count` rather than from prose — the figure
-  had been wrong in all three places it was written. **A session still does not
-  send it** *(the "does not draft Part 1" half of this sentence was superseded
-  2026-09-02 by Shape A — Part 1 is proposed for him to rewrite, fm #1017)*. **The evidence base for Part 2's widening landed
-  2026-09-02 (fm #1010):**
+- **SuperBot is live and being improved, at his request since 2026-12-16; the repositories are being
+  put in order alongside.** Where it stands: [`repos/superbot/README.md`](repos/superbot/README.md)
+  § Threads. What waits for him: `OQ-SUPERBOT-LIVE-PICKS` and `OQ-LOOSE-ENDS-2026-12` in
+  [`owner-queue.md`](owner-queue.md).
+- **E1 is DONE: he sent the final EAP mail on 2026-09-19** and had a reply on 2026-09-21 (read in his
+  mailbox 2026-12-22). The text (Part 1 726 words; Part 2 is **2,286 words**, by
+  `python3 tools/render_eap_mail.py --count`), every call he made on it and the send record are in
+  [the draft](planning/2026-08-24-final-eap-email-draft.md); the steps on the way are in the program's
+  § 7 ledger. The evidence behind Part 2:
   [`findings/2026-09-02-eap-mail-evidence-report.md`](findings/2026-09-02-eap-mail-evidence-report.md)
-  — two overnight fan-outs (12 verified Fleet A findings, a 3-row false-done
-  ledger, three judged spines), evidence only, no mail text; its § 5 (what the
-  critics found wrong) and § 10 (the handoff) are the load-bearing sections
-  for whichever session next works the mail with him. It went through
-  seventeen Codex rounds; the three-round cap that followed is
-  [`traps.md`](traps.md) TRAP-009 (its decision is stamped there).
+  (fm #1010). It went through seventeen Codex rounds; the three-round cap that followed is
+  [`traps.md`](traps.md) TRAP-009.
 - **D2 is the actionable program step. `OQ-FM-D2-TARGET` is ✅ ANSWERED
   2026-08-28 — `spider-swing`** (owner, live, the OD-24 sitting; OD-26 and
   [`owner-queue.md`](owner-queue.md)). ~~STILL OPEN~~ — that reading was
@@ -476,7 +457,7 @@ copy product architecture or internal product state. Canonical intent:
   an owner-queue entry since it is not an ask.
   E1 did **not** send on 2026-08-24; it is assembled and revised, and waits on
   his Part 1 and his compose (fm #946) — and since 2026-09-03 it is drafted in
-  full and staged as his Gmail draft (fm #1017).
+  full and staged as his Gmail draft (fm #1017). **He sent it on 2026-09-19.**
 
 - **The E1 evidence pack — what the projects created, measured; and the review
   site stops calling a finished program live** (2026-08-23, fm #919 +
@@ -614,8 +595,8 @@ window.
 **Current:** the authoritative next action is the consolidation program's NOW
 pointer in
 [`planning/2026-07-26-consolidation-program.md`](planning/2026-07-26-consolidation-program.md).
-E1 is drafted, reviewed, edited and restaged as his Gmail draft (fm #1047,
-2026-09-17) — the links route and the send remain his alone; D2 is the available track and **its
+E1 is done (he sent it 2026-09-19). NOW is his standing request to improve SuperBot and put the
+repositories in order; D2 is the lettered track behind it and **its
 target is `spider-swing`** (`OQ-FM-D2-TARGET` ANSWERED 2026-08-28, OD-26).
 ~~its next-repo target awaits the owner~~ — corrected 2026-09-04 (fm #1020);
 OD-15 had superseded the older `shiftlife` target on 2026-08-10 and he named

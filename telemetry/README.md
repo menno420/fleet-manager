@@ -17,7 +17,7 @@ bodies (no fields stripped). Matches the expected-shape block documented in
 `scripts/gen_roster.py`.
 
 **Why (P1 FRESHNESS, superbot
-`docs/planning/fleet-centralization-plan-2026-07-11.md` §3a, fm PR #81):**
+`docs/archive/planning/fleet-centralization-plan-2026-07-11.md` §3a, fm PR #81):**
 `list_triggers` is **MCP-only** — no headless process can call it — so the
 snapshot dump is inherently a CCR-wake step. Committing it gives
 (1) `gen_roster.py` a **headless source**, consumed by the roster-regen cron

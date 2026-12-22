@@ -1,6 +1,7 @@
 # Anthropic email pack — capability self-knowledge (owner draft)
 
-> **Status:** `owner-guidance`
+> **Status:** `historical` — superseded by the final EAP mail, which he sent on 2026-09-19
+> ([the draft and its send record](planning/2026-08-24-final-eap-email-draft.md)).
 >
 > Living pack for the **next** feedback email to Anthropic (the 2026-07-14 final
 > email was a separate, already-sent artifact — [eap-final-email-draft-2026-07-14.md](archive/eap-final-email-draft-2026-07-14.md)).
