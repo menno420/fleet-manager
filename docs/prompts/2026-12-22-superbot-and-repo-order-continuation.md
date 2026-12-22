@@ -25,10 +25,10 @@ HIS WORDS (2026-12-22)
 WHERE THINGS STAND (measured 2026-12-22; re-check at HEAD before relying on any of it)
 - superbot main = dbf2ad8, live and healthy: 61 cogs, 14 servers, 0 errors. ChatGPT's third live
   test is fixed in sb #2501-#2503. The new screens have not been clicked through in Discord.
-- 34 superbot PRs merged since 1 December, 0 in October and November. Yet the
-  front doors still call the repo FROZEN: fm docs/ESTATE.md (its superbot row and "the bot" near the
-  end), the top of fm docs/repos/superbot/README.md, the banner of superbot docs/current-state.md
-  and superbot docs/NEXT-TASKS.md.
+- 34 superbot PRs merged since 1 December, 0 in October and November. Yet the front doors still
+  call the repo FROZEN: fm docs/ESTATE.md (its superbot row and "the bot" near the end), the top of
+  fm docs/repos/superbot/README.md, the banner of superbot docs/current-state.md and superbot
+  docs/NEXT-TASKS.md.
 - The account holds 29 repositories. docs/ESTATE.md says 28: mornight-library (private) is missing.
   scripts/check_estate_index.py still passes, because it never compares with the live account.
 - Open PRs: fleet-manager #1042, #1050 and #1051, all from other sessions; 13 dependabot PRs on
@@ -61,7 +61,7 @@ THE WORK, IN THIS ORDER (one focused PR per step; use CI waits for the next step
    - In superbot's .sessions/2026-12-21-live-test-3-configuration.md, "No second round" is wrong:
      Codex also ran on 01651ec, clean.
 3. Turn the bug classes the live tests keep finding into tests; fix what they uncover. Start with
-   the switches, which found the worst bug:
+   the switches, because that is where the uwulock P1 was:
    - every "enabled" setting either is read where the feature runs or says what keeps running;
    - every channel setting that receives private text goes through utils/channel_privacy;
    - every settings panel shows the stored values when it opens on a server that is already set up.
@@ -78,7 +78,8 @@ DECIDED (do not re-litigate)
 - New bot features stay OFF by default per server. Fixes are not features.
 - Any feature that quotes or counts member text in a public post needs a channel-audience check.
 - Finish and certify existing features before starting new ones (superbot Q-0209), unless he picks.
-- Dependabot PRs are parked by doctrine (decision 17 in fm docs/decisions.md). Leave them unless he asks.
+- Dependabot PRs are parked by doctrine (decision 17 in fm docs/decisions.md). Leave them unless
+  he asks.
 
 REJECTED, AND WHY
 - Another ChatGPT re-test prompt right now: offered on 2026-12-21, he said "Not now". It can come
@@ -137,8 +138,8 @@ OUT OF SCOPE
 LESSONS FROM THE LAST SESSION
 - A report names one screen; the same bug usually sits in every other place that writes the setting.
   List them all before fixing (one ticket finding became three fixes).
-- Check a cause before recording it. Two notes about why a label failed were wrong because the order
-  of events was assumed instead of read.
+- Check a cause before recording it. The note on why the do-not-automerge label failed was wrong,
+  because the order of events was assumed instead of read.
 - The sandbox test bot (superbot's verify-bot skill) can prove restart recovery on real Discord
   without a user. What ordinary members see still needs a second, non-staff account from him.
 
