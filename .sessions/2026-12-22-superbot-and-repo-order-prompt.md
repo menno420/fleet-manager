@@ -24,6 +24,13 @@ further and to order the repos a bit moree etc."*
 - Two mistakes of mine corrected: the number of Codex rounds, and why the `do-not-automerge` label did
   not hold sb #2501 and #2502 (`.sessions/2026-12-21-superbot-live-test-3-fixes.md`).
 
+## Correction (same session, after merge)
+
+The first version of the prompt told the next session to run `tools/estate_activity.py refresh`. A test
+run showed that it writes the card names of private repositories into the public
+`docs/activity/estate-log.md` (`mornight-library`: 0 lines there now, 10 after the run). The output was
+discarded, not committed. The prompt now says to fix the tool first.
+
 ## Close-out
 
 - Layer-2 handoff: docs/repos/superbot/README.md, the third live test thread gains the "Next" pointer
