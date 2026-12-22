@@ -38,6 +38,10 @@ applicable."* Recorded in `docs/decisions.md` (the last entry). The prompt gaine
 counts from both main branches: 100 finished plans at the top level of superbot's `docs/planning/`, 93
 of them not mentioned in `disbot/`; 65 files directly in this repo's `docs/`, 18 of them dated.
 
+Corrected after that merge: the prompt said superbot's map pages compete with its start page. That came
+from their file names. Opened, each has its own job, scripts and the read-only `.claude/CLAUDE.md` name
+them, and `repo-sector-map.md` is the owner's own three-tap route. The prompt now leaves them alone.
+
 ## Close-out
 
 - Layer-2 handoff: docs/repos/superbot/README.md, the third live test thread gains the "Next" pointer
