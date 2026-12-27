@@ -720,14 +720,16 @@ own case count.
 
 ---
 
-## `session_start.py` — the six mandatory reads, delivered at boot
+## `session_start.py` — choose the task route at boot
 
-`SessionStart`, advisory, fail-open. Added 2026-08-31. It prints the
-cold-orientation contract — README.md's numbered six-read order, each line with
-what the read gives — into the session's opening context, and stats every path
-first so a moved document is reported as moved instead of printed as a live link.
+`SessionStart` is advisory and fails open. Under D-0044 and OD-27, start at
+the Fleet README. Follow a product entry to its own sources for product work.
+Reserve the six-step review for estate planning, shared policy or a proposed
+migration. The replacement is deferred. Missing-file checks still cover the
+estate inventory on every start. Run `python -B .claude/hooks/test_session_start.py`
+from the repository to exercise the reminder without writing telemetry.
 
-**Why a mechanism and not another paragraph.** The six-read rule has been stated
+**Original motivation (August 2026).** **Why a mechanism and not another paragraph.** The six-read rule has been stated
 in prose and missed three times, each instance recorded in `.claude/CLAUDE.md`
 itself: entry 0 (2026-08-05, the read path started at the program, so a session
 following it exactly never learned the owner's reflection existed), entry 2b
@@ -747,7 +749,7 @@ as the cross-session chain's seam.
    satellite repo, root is the bare clone parent — are both silent. This hook
    cannot warn in either (it does not run either); its **firing** is the signal,
    which is why the injected text says so in one line.
-2. **That the six documents still exist at this HEAD.** Same discipline as
+2. **That the six primary paths and two companion files still exist at this HEAD.** Same discipline as
    `tools/check_doc_routes.py`, whose docstring rates a pointer at a moved doc
    *"worse than no hook, because the session stops looking"* — and whose
    `--strict` treats a missing file as a hard error, not a note.
@@ -769,8 +771,8 @@ test-signal; selective firing is the worst of the three."*
 
 | `source` | injected |
 |---|---|
-| `resume`, `compact`, `fork` — **the closed WARM set** | a ~0.4 kB pointer; `compact` says why it is being re-shown |
-| everything else, **unrecognised and absent values included** | the full contract (~2.2 kB) |
+| `resume`, `compact`, `fork` — **the closed WARM set** | a short ownership and task reminder; `compact` says why it is being re-shown |
+| everything else, **unrecognised and absent values included** | the cold task selector |
 
 **Cold is the default, and the closed set is the warm one.** Under-injecting on
 a real cold start loses the orientation this exists to deliver; over-injecting on
@@ -800,10 +802,8 @@ satellite repo. The env-first version would have reported all
 eight paths missing precisely on the rescue surface, or matched same-named files
 in another clone (Codex, fm #992 R1, P2) — **a missing-doc warning that fires
 only when it is wrong is worse than none.** The mismatch is not merely avoided
-but *reported*: `_root_note` says this repo's `.claude/` did not auto-load, so
-its skills and `CLAUDE.md` are unavailable and the hooks are running from an
-installed registration — a state that looks exactly like a normal boot from the
-inside.
+but *reported*. `_root_note` identifies both paths and asks the session to
+verify what loaded there.
 
 **It does not say which root replaced it, and this paragraph used to.** The
 comparison establishes only that fleet-manager is not the session root;
