@@ -9,8 +9,7 @@ current state. It is kept because other records cite it.
 ([`findings/`](../findings/README.md), [`audits/`](../audits/README.md),
 [`retro/`](../retro/README.md)), or a page that something outside this repository links to.
 
-**How a page gets here:** `python3 tools/archive_move.py docs/<page>.md --to docs/archive`, never by
-hand. It rewrites every link to the page. Then set its status to `historical` and add a line below.
+**How a page gets here:** Check outside citations, scripts, generated inputs and anchors first. Keep externally linked records in place. For an authorized move, preview `python3 tools/archive_move.py docs/<page>.md --to docs/archive`. Inspect the proposed link changes, repeat with `--apply` only after review, then verify the diff and inbound links. Mark the moved page historical and add its entry below. Keep the final EAP draft at its checked path. Moving it can skip the mail checks in [repo_checks.sh](../../scripts/repo_checks.sh).
 
 Moved 2026-12-22, all from the autonomous-Projects program that closed on 2026-07-21:
 

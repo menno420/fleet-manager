@@ -5,6 +5,18 @@
 > **Tier: TASK** — live; read when your task touches it.
 > Where you are in the estate: [the map](../docs/MAP.md).
 
+### Choose the source before editing
+
+| Output or task | Start here |
+|---|---|
+| Owner attention | [Owner index generator](gen_owner_index.py). Edit the underlying queue or owner records. |
+| Findings and workbook progress | [Findings generator](gen_findings_index.py) and [workbook generator](gen_workbook_progress.py). Verify generated output after a source change. |
+| Session activity | [Activity instructions](../docs/activity/README.md) and [activity tool](estate_activity.py). Keep private machine records local. |
+| Archive a finished record | [Archive procedure](../docs/archive/README.md) and [move tool](archive_move.py). Review incoming links and checkers first. |
+| Required checks | [Repo checks](../scripts/repo_checks.sh) and [preflight](../scripts/preflight.py). Tool presence alone does not establish enforcement. |
+
+### Tool inventory
+
 The two checkers at the top run inside the REQUIRED `substrate-gate` check with
 `--strict`. The four hook-adjacent `test_*` files are executable suites for the hook
 implementations under `.claude/hooks/` and `.codex/hooks/`.

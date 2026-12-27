@@ -5,6 +5,15 @@
 > **Tier: TASK** — live; read when your task touches it.
 > Where you are in the estate: [the map](../docs/MAP.md).
 
+### Which result can I trust?
+
+- [Gate workflow](../.github/workflows/substrate-gate.yml) → [host checks](repo_checks.sh) and [preflight](preflight.py). Read the failing step. Distinguish an in-progress card hold from unrelated failures.
+- [Estate index check](check_estate_index.py) exercises fixtures with `--selftest`. Run the actual table check separately. Account coverage needs `--live` or supplied account data.
+- [Link checker](check_docs_links.py) is an additional audit. Verify external destinations, incoming links and anchors separately. Do not equate CI success with complete link coverage.
+- The roster and inbox describe the retired program. Keep compatibility checks until dependencies are reviewed. A passing legacy checker cannot prove active ownership.
+
+### Earlier inventory
+
 The one that matters daily is `preflight.py` — the added-card lane, repo
 checkers, and owner-comment contract/tests, the same predicate CI's
 `substrate-gate` evaluates. Most of the rest are seat-era advisory checkers
