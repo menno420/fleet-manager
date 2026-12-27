@@ -1,5 +1,7 @@
 # The SuperBot rebuild — comparative review and successor plan
 
+> **28 December 2026** · Historical comparison. The live SuperBot product owns its own roadmap. No replacement is scheduled. See [the working program](../2026-07-26-consolidation-program.md#current-step).
+
 > **Status:** `plan` · 2026-09-04 · produced by an Ultracode fan-out session on
 > `menno420/fleet-manager`.
 >

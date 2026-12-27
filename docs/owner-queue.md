@@ -7,6 +7,19 @@
 > resolved log. Item ids are stable `OQ-` slugs (content-derived): an item keeps its slug
 > through rewrites and its move to Resolved.
 
+## What needs a decision now
+
+28 December triage. Search this page by the stable ID for the evidence and choices.
+
+| Topic | What to do |
+|---|---|
+| December product choices | Check `OQ-SUPERBOT-LIVE-PICKS` against current product work before asking. The product session owns follow-up. |
+| Old PRs and branches | `OQ-LOOSE-ENDS-2026-12` remains separate from local cleanup. Refresh ownership and preservation evidence before any proposal. No blanket permission. |
+| Working environment | Discuss automatic recovery of verified interruptions before changing tools. An invisible process does not establish abandonment. |
+| Later | Revisit kit naming and intent questions when touching those areas. Successor scope and gateway experiments are dormant for this pass. |
+
+**Already answered** · D2 is Spider Swing. E1 was sent. Hand-write repository adapters when authorized. Move 1 stays held. [Decision 44](decisions.md) defers the new hub. Preserve original questions below. Historical OPEN labels require rechecking with the owning repository.
+
 ## Context
 
 This is the current surface for decisions and manual actions that genuinely
@@ -933,12 +946,7 @@ Master handover + priority order: [PROJECT-CLOSEOUT.md](PROJECT-CLOSEOUT.md) §3
   live: *"Agents.md should indeed be everywhere."* Execution is PKT-B4's ×N
   rows, still sequenced (the four audit-failure repos after their Wave C
   fixes) and **held until your GO on plan execution** (*"no execution yet"*,
-  same sitting). One design question your yes reopens is parked for the
-  substrate-kit **review round** (OD-24 — the sitting itself happened
-  2026-08-28 and left it parked): hand-write the 19 files (PKT-B4 as
-  recorded) or teach the kit to plant and maintain them
-  ([`findings/2026-08-28-owner-direction.md`](findings/2026-08-28-owner-direction.md)
-  §§ 5, 7). **Original ask, kept for provenance — decide whether to add a
+  same sitting). The [sitting answers](findings/2026-08-28-od24-sitting-answers.md) §6 settled the method. Hand-write per repository. The earlier [proposal](findings/2026-08-28-owner-direction.md) explains the alternatives. **Original ask, kept for provenance — decide whether to add a
   minimal root `AGENTS.md`:**
   **UPDATED 2026-08-26 evening: the per-repo packet exists and one word starts
   it** — [the execution packets](planning/2026-08-26-estate-execution-packets.md)

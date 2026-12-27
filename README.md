@@ -36,19 +36,11 @@ this repo is full of rosters, prompts, ORDERs and telemetry. The EAP concluded
 and **the program closed on 2026-07-21**. The seats no longer exist. The last task from that era, **E1**, his own final EAP review
 email, is done: he sent it on 2026-09-19.
 
-Since then everything runs in **regular owner-directed sessions, one finished
-thing at a time**, working the [consolidation program](docs/planning/2026-07-26-consolidation-program.md).
-What he is working on and why: **methods and enforcement before high-value
-product work** (OD-13 — make sessions reliable first, via the
-[agent-operating-environment roadmap](docs/planning/2026-08-08-agent-operating-environment-roadmap.md)),
-with **spider-swing and the superbot repos as the important products** (OD-15).
-Most of what you can see here is therefore **memory, not instruction** — the
-[map](docs/MAP.md) marks every area CORE, TASK or RECORD so you always know
-which you are holding.
+Work is owner-directed. [D-0044](docs/decisions.md) defers a replacement hub. Improve this one incrementally. The [current step](docs/planning/2026-07-26-consolidation-program.md#current-step) governs estate work.
 
 ## Full estate review — six steps
 
-Use this order for estate-wide orientation. Step 4 includes the roadmap and redirect.
+Use this order for estate-wide orientation. Read step 4 for the active plan. The August redirect is historical.
 
 1. **This README** — purpose, the story, this list, the map.
 2. **[`docs/intent.md`](docs/intent.md)** — *why the repo exists*: what
@@ -57,19 +49,8 @@ Use this order for estate-wide orientation. Step 4 includes the roadmap and redi
 3. **[`docs/current-state.md`](docs/current-state.md)** — *what is true now*:
    live state, work state, what shipped recently.
 4. **[The consolidation program](docs/planning/2026-07-26-consolidation-program.md)**
-   — *the goals and the plan*: the owner-directive table (OD-1…OD-15), the step
-   tracks, the NOW pointer and its standing corrections. It is a `living-ledger`
-   and **the** plan — OD-13/14/15 are dated 2026-08-08/10 and the actionable work
-   derives from its NOW pointer. **Read it together with
-   [the agent-operating-environment roadmap](docs/planning/2026-08-08-agent-operating-environment-roadmap.md)**:
-   the roadmap is the methods-and-enforcement subplan that `OD-13` prioritises
-   *ahead of* the lettered product steps — not a replacement for the program. A
-   session that reads only the program learns the steps but not that OD-13 puts
-   the roadmap's phases first. **Execution target redirected 2026-08-30
-   (owner-live): the plan executes in a fresh hub repository and this repo
-   becomes the read-only archive — read
-   [the fresh-start redirect](docs/planning/2026-08-30-fresh-start-redirect.md)
-   with both.**
+   — read NOW and OD-27, then the [methods sequence](docs/planning/2026-08-08-agent-operating-environment-roadmap.md#delivery-order).
+   For the original migration rationale only, see the [deferred proposal](docs/planning/2026-08-30-fresh-start-redirect.md).
 5. **[`docs/fleet-account-2026-07-26.md`](docs/fleet-account-2026-07-26.md)** —
    *how it came to existence*: the EAP story from 2025-08 to the close,
    owner-reviewed. Read once; do not re-derive the history.

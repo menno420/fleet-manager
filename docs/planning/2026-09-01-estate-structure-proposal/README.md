@@ -1,5 +1,7 @@
 # The `estate` structure proposal — what is behind each door
 
+> **28 December 2026** · Deferred design. Use the retrieval and placement tests in Fleet Manager. No seed or cutover. See [the working program](../2026-07-26-consolidation-program.md#current-step).
+
 > **Status:** `plan` · plan input under OD-26 § 13. Three short files, one
 > question each; the owner answered the six letters they raised on 2026-09-01
 > (all defaults). Companion measurements:
