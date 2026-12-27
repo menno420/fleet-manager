@@ -281,14 +281,14 @@ Evidence for the fleet-manager pass:
 
 | Step | What | Done when |
 |---|---|---|
-| **E1** | Help the owner write and send the **final EAP review email**: fresh thread, short, Part 1 owner voice / Part 2 Claude, the numbered wish list + the good parts. Method + sources: [`2026-07-26-final-eap-email-plan.md`](2026-07-26-final-eap-email-plan.md). | The owner has sent it from a fresh compose; §7 row added; the unsent 07-18 draft + email-pack get a superseded note. |
+| **E1** | Completed 19 September. [Drafting plan and sources](2026-07-26-final-eap-email-plan.md). | The owner sent the final EAP review. No further send. |
 
 ### Track D — Documentation *(priority 1, OD-7)*
 
 | Step | What | Done when |
 |---|---|---|
 | **D1** | Refresh `.claude/CLAUDE.md` (hub boot file) to the post-program era: sessions-not-seats, this program as the entry point, live-vs-historical map. | A fresh session orients from the boot file alone, without the 3-try failure. **← this PR** |
-| **D2** | Fleet pass completed in August. Next product pass is `spider-swing` (OD-26). OD-15 withdrew the original ShiftLife order. | A fresh reader can identify purpose, current state and next step in three files. |
+| **D2** | Fleet pass completed in August. Next product pass is `spider-swing` (OD-26). OD-15 withdrew the original ShiftLife order. Banner seat records as historical and link current state and closeout from the product front page. | A fresh reader can identify purpose, current state and next step in three files. |
 | **D3** | Fill the empty journal guidebooks with the real recurring traps (fm's `.session-journal.md` is placeholder headings today). Seed list: exit-code-read-through-a-pipe; proxied-vs-direct GitHub paths; born-red flow; MCP PR-read staleness; badge vocabulary. | Guidebook sections non-empty in fm + each active repo, each trap citing its incident. |
 | **D4** | ~~Retire the dead apparatus *records*~~ **— roster half DONE 2026-08-07.** The owner ruled *"retire the roster, I don't need it"*; both `roster-regen.yml` crons and `roster-freshness.yml`'s `pull_request` trigger are gone (`workflow_dispatch` kept, OD-3), `docs/roster.md` is era-bannered `historical`, PR #808 closed. **Still open:** the trigger-registry and prompt-registry docs, and the three generated `projects/curious-research/` prompt copies that its 2026-08-07 handover flagged. | Roster no longer regenerates against a seatless fleet ✅; the remaining seat-era docs say so at the top. |
 

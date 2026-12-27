@@ -1,6 +1,6 @@
 # 2026-08-26 — the estate execution packets: one plan, per-repo, for the two boot venues
 
-> **28 December 2026 · Planning evidence. D2 was answered on 28 August. Spider Swing is next in that track. Bulk rollout remains held. See [the working program](2026-07-26-consolidation-program.md#current-step).
+> **28 December 2026** · Planning evidence. D2 was answered on 28 August. Spider Swing is next in that track. Bulk rollout remains held. See [the working program](2026-07-26-consolidation-program.md#current-step).
 
 > **Status:** `plan` · 2026-08-26 (evening) · the execution decomposition of
 > [the legibility plan](2026-08-26-legibility-and-intent-plan.md), owner-directed

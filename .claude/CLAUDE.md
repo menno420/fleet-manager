@@ -72,28 +72,9 @@ test; do not confuse the two.
    it; read it before task-specific docs so you don't act on stale state.
 1b. **The program:** `docs/planning/2026-07-26-consolidation-program.md` §3 NOW and OD-27 set the current scope.
 2. **Methods:** `docs/planning/2026-08-08-agent-operating-environment-roadmap.md` gives the delivery order. The August redirect is historical.
-2b. **What supersedes the plan's next-actions:**
-   `docs/findings/2026-08-05-foundation-continuation.md` — the revised order of
-   work (foundation before rebuild), and a **certainty legend that governs how to
-   read every dated claim in this repo**: `MEASURED` / `MEASURED-PRIOR` / `OWNER` /
-   `REASONED` / `REVIEWED` / `UNVERIFIED` / `NOT-VERIFIABLE`. Its follow-on,
-   `docs/findings/2026-08-06-checker-classification.md`, carries the kit's checker
-   classification and the boot-path audit. **This entry exists for the same reason
-   entry 0 does** (2026-08-06): the doc calls itself the one that "supersedes
-   everything else about what to do next", and on the day it was written *nothing*
-   in this read path referenced it — it was reachable only by being handed a prompt
-   that named it. A document that lives only in a handoff prompt is not in the repo.
-3. **The story & state:** `docs/fleet-account-2026-07-26.md` — what happened
-   (2025-08 → now) and each repo's terminal state, owner-reviewed. Read once;
-   don't re-derive the history — it already distils `eap-story`,
-   `eap-retrospective`, `dispatch-log` and the rest.
-4. **Owner-only items:** `docs/owner-queue.md` — the consolidated queue of
-   genuinely owner-only asks (stable `OQ-` slugs). **Read it whole** when the
-   task involves owner actions; active and historical material are distributed
-   through the file.
-5. **The handover:** `docs/PROJECT-CLOSEOUT.md` §3 — the priority-ordered
-   continuation threads, each self-contained. Two were still open 15 days after
-   the close because no one re-read them.
+2b. **Evidence:** `docs/findings/2026-08-05-foundation-continuation.md` defines certainty labels. Its dated worklist does not set priorities. For checker classification see `docs/findings/2026-08-06-checker-classification.md`.
+3. **History:** `docs/fleet-account-2026-07-26.md` and `docs/PROJECT-CLOSEOUT.md` describe the retired program.
+4. **Owner action:** use the relevant OQ entry and later answers in `docs/owner-queue.md`. Check the target repository before repeating a question.
 
 **Then the one for the repo you are actually working on:** `docs/repos/<name>/README.md`
 — **Layer 2**, one folder per repo, and the entry point stands alone. This list

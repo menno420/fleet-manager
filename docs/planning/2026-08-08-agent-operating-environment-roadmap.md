@@ -21,7 +21,7 @@
 
 | Order | Work and owner | Finish when |
 |---|---|---|
-| 1 · Active | Fleet maintainer repairs contradictory routes and separates live work from records. Reuse Phase 1 retrieval and the September blind test. | A cold reader finds the correct authority for at least 9 of 10 questions within four steps and places three unseen documents. Record wrong turns. Test an owner lookup separately. |
+| 1 · Active | Fleet maintainer repairs contradictory routes and separates live work from records. Reuse Phase 1 retrieval and the September blind test. | Use the [original conditions](2026-09-01-estate-structure-proposal/kit-prerequisites-and-migration.md). Independent blind scoring, 9 of 10 in four doors or fewer, no backtracking or index. Test three unaided placements and an owner lookup separately. Label any adapted trials. |
 | 2 · Next | A writer with Hub access aligns the two laptop adapters and capability ledgers. Test a new Claude session and a new GPT session. | Both can locate a claim, name unavailable access and distinguish checkout, task and cleanup rights. Keep private details local. |
 | 3 · Design only | Review interrupted work with the owner before changing any claim tool. Include inaccessible processes, shared indices, PID reuse and concurrent acquisition. | Agree on recovery authority, then prove single-writer behavior and lossless handoff on disposable fixtures before rollout. |
 | 4 · Planned | Repeat D2 on Spider Swing. Adapt only demonstrated fixes, then reassess websites and substrate-kit. | Compare retrieval and placement before and after each pass. Do not copy a standard folder tree into every product. |
