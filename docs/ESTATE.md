@@ -15,11 +15,10 @@
 > were last verified; a dated row is *visible* staleness, which is the design
 > (`repos/README.md` § Threads).
 >
-> **Every row now has a disposition.** Keep / archive / delete, and
+> **August dispositions covered the 26 repositories then reviewed.** Keep / archive / delete, and
 > rework-vs-fresh for each keep, with a stated reason per repo:
 > [`planning/2026-08-22-repo-dispositions.md`](planning/2026-08-22-repo-dispositions.md)
-> (OD-18, 2026-08-22 — **keep 14 · archive 12 · delete 0**). It is a
-> **EXECUTED 2026-08-23 for the nine ungated rows** (program step **R5**, fm
+> (OD-18, 2026-08-22 — **keep 14 · archive 12 · delete 0**). **Executed 2026-08-23 for the nine ungated rows** (program step **R5**, fm
 > #912). `MEASURED` by fresh live re-read after the run: **26 repositories, 9
 > archived, 0 deleted** — `superbot-games`, `superbot-idle`,
 > `superbot-mineverse`, `trading-strategy`, the three `codetool-lab-*` repos,
@@ -63,11 +62,9 @@
    attaching anything (`repos/README.md` § The working model).
 3. Read the repository's stable owner-feedback route at
    `docs/owner-comments/<repo>/README.md`. Open the records under
-   **Unconsumed** before acting; consumed history is preserved but is not
-   active work. Existing Layer-2 prompt routes inject this companion index
-   automatically.
+   **Unconsumed** before acting. Consumed history stays available. Verify the companion explicitly when hooks are absent.
 4. No folder → the row's **read first** column names the repo's own entry
-   point. Public repos need a raw fetch for read-only work, not `add_repo`.
+   point. Use a read-only GitHub route for orientation.
 
 ## Active — where work actually goes now
 

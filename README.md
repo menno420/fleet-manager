@@ -11,7 +11,7 @@ For product work, open the relevant entry, then the product repository. Verify l
 | I want to… | Start here |
 |---|---|
 | Improve SuperBot, its live dashboard or public site | [SuperBot entry](docs/repos/superbot/README.md) → [product](https://github.com/menno420/superbot/blob/main/README.md). Check deployed source before web edits. |
-| Work on Slingy Spider | [Spider Swing entry](docs/repos/spider-swing/README.md) → [game status](https://github.com/menno420/spider-swing/blob/main/docs/current-state.md). The [community bot](docs/repos/spider-bot/README.md) is separate. |
+| Work on Slingy Spider | [Spider Swing entry](docs/repos/spider-swing/README.md) → [game](https://github.com/menno420/spider-swing) and [game status](https://github.com/menno420/spider-swing/blob/main/docs/current-state.md). The [community bot](docs/repos/spider-bot/README.md) is separate. |
 | Change another website | [Match hostname and source](docs/repos/websites/README.md). Names like dashboard occur in several repositories. |
 | Check Railway | Identify the project and service. For SuperBot use its [deployment guide](https://github.com/menno420/superbot/blob/main/docs/operations/production-deployment.md). Compare the last successful revision and health for each service. |
 | Work on shared tooling | [Substrate kit](docs/repos/substrate-kit/README.md) → [source](https://github.com/menno420/substrate-kit). Check the version actually adopted by the affected repository. |
@@ -19,6 +19,7 @@ For product work, open the relevant entry, then the product repository. Verify l
 | Find the last session | [Fleet cards](.sessions/README.md) · [cross-repo activity](docs/activity/README.md) · [off-repo work](docs/activity/off-repo-log.md). Check Hub sessions locally for private laptop work. |
 | Resolve a decision | [D decisions](docs/decisions.md) · [OD directives](docs/planning/2026-07-26-consolidation-program.md) · [Q references](docs/q-index.md) · [open owner actions](docs/owner-queue.md). |
 | Start or finish a Fleet PR | [Claim, review and merge](docs/conventions/README.md) → [landing procedure](.claude/skills/session-close/SKILL.md). |
+| Record a measured agent error | Put the dated finding in [docs/findings/](docs/findings/README.md). Promote a proven prevention to [traps](docs/traps.md) only after review. |
 | Find another project or dependency | [Estate](docs/ESTATE.md) → [repository entries](docs/repos/README.md). For cross-repo work verify both owners, interface, rollout order and open work. Link the PRs. |
 
 Finish your own approved work through review and merge when checks pass. Respect explicit holds and release restrictions. Summarize the result and any remaining blockers in chat.

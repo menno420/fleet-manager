@@ -34,4 +34,4 @@ Follow the [landing procedure](../../.claude/skills/session-close/SKILL.md). Che
 
 ## Other conventions
 
-[Adversarial review](adversarial-review.md) is a proposal. [Outbox rollover](outbox-rollover.md) concerns retired records. [Earlier provider routing](vertex-first-for-gemini.md) must be read with [decision 20](../decisions.md). Check current access and cost authority before any provider call. [August audit](../audits/2026-08-10-full-read/raw/gists.tsv).
+[Adversarial review](adversarial-review.md) is a proposal. [Outbox rollover](outbox-rollover.md) concerns retired records. [Earlier provider routing](vertex-first-for-gemini.md) must be read with [decision 20](../decisions.md). See [provider records](../providers/README.md). Check current access and cost authority before any provider call. [August audit](../audits/2026-08-10-full-read/raw/gists.tsv).

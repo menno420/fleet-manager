@@ -22,20 +22,10 @@ Keep the first paragraph useful without the thread history. Point to the product
 
 ## The working model this exists to serve
 
-fleet-manager is **always the boot repo and never the subject repo** — the sole
-exception being work on fleet-manager itself. So a session:
-
-1. boots here (single source, so this repo's `.claude/` actually loads),
-2. **orients from the repo's folder below — before attaching anything**,
-3. reads `../owner-comments/<repo>/README.md` and opens its **Unconsumed**
-   records (the prompt route supplies this stable companion automatically),
-4. attaches the working repo (`add_repo`),
-5. works there,
-6. at close, updates that repo's folder here and mechanically consumes any
-   feedback it acted on or reconciled.
-
-Because step 6 happens while the session is still inside fleet-manager, **no
-cross-repo write is involved anywhere in this loop.**
+1. Read the relevant Fleet entry before opening a working tree. Verify the actual session root. A clone, cloud connector and product session can load different instructions.
+2. Check [owner feedback](../owner-comments/README.md) for the target repository and open its unconsumed records. Do not rely on a hook firing.
+3. Switch to the target repository for instructions, live state, open work, implementation and verification. Use a separate claim there. Reading a route grants no write authority.
+4. Keep product changes in that repository. Update only the relevant Fleet thread and consume reconciled feedback using the established procedure when authorized. If Fleet is read-only, state exactly what handoff remains in the product card or chat.
 
 ## What a folder IS — a handoff, not an encyclopedia
 
