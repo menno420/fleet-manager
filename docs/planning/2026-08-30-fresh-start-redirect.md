@@ -8,7 +8,7 @@
 > checklist and the cutover checklist belong to the dedicated planning
 > sessions this document feeds.
 
-> **Deferred 28 December 2026 · [D-0044](../decisions.md).** The following is the original case for migration. Work continues in Fleet Manager. Retain the acceptance tests and migration safeguards. Do not seed a new repository or freeze this one.
+> **Deferred 28 December 2026 · [Decision 44](../decisions.md).** The following is the original case for migration. Work continues in Fleet Manager. Retain the acceptance tests and migration safeguards. Do not seed a new repository or freeze this one.
 
 ## The directive, his words
 

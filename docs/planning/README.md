@@ -26,11 +26,11 @@ Disposition reviewed 28 December 2026. The [repository dispositions](2026-08-22-
 | 2026-09-04 | [**The SuperBot rebuild — comparative review and successor plan**](2026-09-04-superbot-rebuild/00-README.md) | Deferred · use the live product backlog |
 | 2026-09-01 | [**The `estate` structure proposal**](2026-09-01-estate-structure-proposal/README.md) | Deferred · keep placement tests and provenance |
 | 2026-08-30 | [**Independent `estate` structure review**](2026-08-30-independent-estate-structure-review.md) | Retain · challenge the proposal before any restart |
-| 2026-08-30 | [**The fresh-start redirect**](2026-08-30-fresh-start-redirect.md) | Deferred by D-0044 · preserve the original reasons |
+| 2026-08-30 | [**The fresh-start redirect**](2026-08-30-fresh-start-redirect.md) | Deferred by [Decision 44](../decisions.md) · preserve the original reasons |
 | 2026-08-29 | [**The initiative loop — design decided**](2026-08-29-initiative-loop-design.md) | Partial · retain measured feedback, respect the Move 1 hold |
 | 2026-08-28 | [**Questions to write against — the owner intent sitting**](2026-08-28-owner-intent-questions.md) | Owner-paced · see [elicitation evidence](../findings/2026-08-28-owner-intent-elicitation.md) |
 | 2026-08-28 | [**The OD-24 round's open questions — the discussion agenda**](2026-08-28-od24-round-open-questions.md) | Historical · consult the [answers](../findings/2026-08-28-od24-sitting-answers.md) first |
-| 2026-08-21 | [**Game Community Bot — authoritative pre-repository plan**](2026-08-21-game-community-bot/README.md) | Historical design · Spider Bot has a specific remit under D-0042 |
+| 2026-08-21 | [**Game Community Bot — authoritative pre-repository plan**](2026-08-21-game-community-bot/README.md) | Historical design · Spider Bot has a specific remit under [decision 42](../decisions.md) |
 | 2026-08-20 | [Railway keep-bot-only worklist](2026-08-20-railway-keep-bot-only-worklist.md) | Completed work history · verify service sources again |
 | 2026-08-10 | [Repo navigation plan](2026-08-10-repo-navigation-plan.md) | Active method · test retrieval and placement |
 | 2026-08-26 | [**The estate execution packets**](2026-08-26-estate-execution-packets.md) | Retain · reuse bounded work packets only after checking present needs |

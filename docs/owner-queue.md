@@ -18,7 +18,7 @@
 | Working environment | Discuss automatic recovery of verified interruptions before changing tools. An invisible process does not establish abandonment. |
 | Later | Revisit kit naming and intent questions when touching those areas. Successor scope and gateway experiments are dormant for this pass. |
 
-**Already answered** · D2 is Spider Swing. E1 was sent. Hand-write repository adapters when authorized. Move 1 stays held. [D-0044](decisions.md) defers the new hub. Preserve original questions below. Historical OPEN labels require rechecking with the owning repository.
+**Already answered** · D2 is Spider Swing. E1 was sent. Hand-write repository adapters when authorized. Move 1 stays held. [Decision 44](decisions.md) defers the new hub. Preserve original questions below. Historical OPEN labels require rechecking with the owning repository.
 
 ## Context
 

@@ -29,9 +29,9 @@ copy product architecture or internal product state. Canonical intent:
 
 ### Work state
 
-- **Fleet Manager remains the working hub.** D-0044 defers the replacement. The September baseline, kit preparation and proposed tree are evidence for incremental improvements. No migration, mass rollout or retirement is scheduled.
+- **Fleet Manager remains the working hub.** [Decision 44](decisions.md) defers the replacement. The September baseline, kit preparation and proposed tree are evidence for incremental improvements. No migration, mass rollout or retirement is scheduled.
 - **Current focus** · Test the short routes from [#1081](https://github.com/menno420/fleet-manager/pull/1081) and align the shared development workflow. See [the delivery order](planning/2026-08-08-agent-operating-environment-roadmap.md#delivery-order).
-- **Product ownership** · [SuperBot](repos/superbot/README.md) is live with its own development session. [Spider Swing](repos/spider-swing/README.md) is the agreed next D2 documentation target. Spider Bot serves that game's Discord server (D-0042).
+- **Product ownership** · [SuperBot](repos/superbot/README.md) is live with its own development session. [Spider Swing](repos/spider-swing/README.md) is the agreed next D2 documentation target. Spider Bot serves that game's Discord server ([decision 42](decisions.md)).
 - **Owner decisions** · [Queue](owner-queue.md) for action, [decisions](decisions.md) for settled policy. E1 was sent on 19 September. The August discussion settled hand-written adapters, with bulk work still held. Do not rebuild the held contribution mechanism under another name.
 - **Parallel work** · Check the target repository's own PRs and session records. [Fleet cards](../.sessions/README.md) cover this hub alone. [Activity](activity/README.md) is a snapshot. Check laptop claims separately.
 
