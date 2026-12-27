@@ -69,6 +69,7 @@ inside one is evidence *about* its date, to verify like any other claim.
 |---|---|---|
 | [Intent](intent.md) · [state](current-state.md) · [program](planning/2026-07-26-consolidation-program.md#current-step) | CORE for estate work | Follow the [applicable route](../README.md). |
 | [Fleet history](fleet-account-2026-07-26.md) · [owner reflection](owner-reflection-2026-07-21.md) | RECORD | Context for the full review. |
+| [Earlier orientation](AGENT_ORIENTATION.md) · [Playbook](playbook.md) | TASK · mixed | Use current mechanisms only. Ignore retired seat and dispatch instructions. |
 | [Execution surfaces](execution-surfaces.md) | TASK | Dated measurements. Probe again on this machine. |
 | [`current-state-shipped-log.md`](current-state-shipped-log.md) | RECORD | The hub's merged-work log plus the seat-era sections lifted off the boot path (OD-17, 2026-08-22). Provenance, never orientation — `current-state.md` keeps the recent window. |
 | [`../owner/`](../owner/README.md) | **CORE** | **The owner's single attention surface** — one generated index (`tools/gen_owner_index.py`) sweeping the sources below into four sections: decisions owed, open questions, documents written for his hand, ideas awaiting triage. Root-level, not under `docs/`, because it is his front door rather than a document class. Never hand-edit the index; add siblings beside it. |
@@ -78,14 +79,14 @@ inside one is evidence *about* its date, to verify like any other claim.
 | [`owner-comments/`](owner-comments/README.md) | TASK | Durable **public** repository-specific owner feedback: exact JSON records, a stable routed index per ESTATE row, a cheap derived root index, and consumed history preserved by move rather than deletion. |
 | [`decisions.md`](decisions.md) | TASK | The `[D-NNNN]` decision ledger (append-only). |
 | [`CAPABILITIES.md`](CAPABILITIES.md) | TASK | The verified capability/wall ledger + THE DISCOVERY RULE. Append-only below the seed fence. |
-| [`traps.md`](traps.md) | **CORE** | The trap register (D3 / roadmap § 5.4) — the estate's recurring **execution** mistakes in TRAP · TRIGGER · WHY · REQUIRED PREVENTION · VERIFY · ORIGIN form. You are not meant to read it at the moment you need it: six of its seven entries are delivered by `doc-routes` at the point of action. CAPABILITIES records what the estate *can do*; this records what it keeps *getting wrong*. |
+| [`traps.md`](traps.md) | **CORE** | Recurring execution errors and verified prevention. Check the relevant entry even if your session did not load the routing hook. |
 | [`SKILLS-local.md`](SKILLS-local.md) · [`SKILLS.md`](SKILLS.md) | TASK | The installed skill roster (one line each — the file carries its own count) and the ⚠ re-apply table for kit upgrades. |
 | [`ESTATE.md`](ESTATE.md) | TASK | The estate index — every repository the account holds, one line each: what it is, state, aliases, canonical entry, Layer-2 link. The "which repo owns this?" router. |
 | [`repos/`](repos/README.md) | TASK | Layer 2 — per-repo entry points and handoffs (coverage table inside; unbuilt repos are on demand, each with an ESTATE.md row). |
 | [`providers/`](providers/README.md) | TASK | Per-provider capability references (Claude, ChatGPT, Gemini, Grok, …). |
 | [`conventions/`](conventions/README.md) | TASK | Shared workflow, claims, review, handoffs and legacy conventions. |
 | [`planning/`](planning/README.md) | TASK | Plans, the program, the roadmap, this map's design. Index inside distinguishes live from superseded. |
-| [`audits/`](audits/README.md) | RECORD ·mixed | Dated audits — except the [full-read audit](audits/2026-08-10-full-read/README.md)'s `findings.md`, which is **TASK**: the live edit-pass worklist. |
+| [`audits/`](audits/README.md) | RECORD ·mixed | [December navigation trials](audits/2026-12-28-navigation.md) and dated audits — except the [full-read audit](audits/2026-08-10-full-read/README.md)'s `findings.md`, which is **TASK**: the live edit-pass worklist. |
 | [`findings/`](findings/README.md) | RECORD ·mixed | Dated findings — except the two ★ read-path entries (foundation-continuation, checker-classification), which are **TASK**: read before acting on the program's next-actions. |
 | [`ideas/`](ideas/README.md) | TASK | The idea backlog and its lifecycle. |
 | [`prompts/`](prompts/README.md) | RECORD · mixed | Retired seat prompts. Check [the prompt ledger](prompts/README.md) for current exceptions. |
