@@ -11,7 +11,7 @@
 
 | tier | meaning | your obligation |
 |---|---|---|
-| **CORE** | mandatory orientation | read on every cold start — the numbered order in [`README.md`](../README.md) |
+| **CORE** | orientation | follow the applicable route in [`README.md`](../README.md) |
 | **TASK** | live surfaces | read when your task touches them; routed from here and the boot table |
 | **RECORD** | the estate's memory | never required for orientation; preserved and dated — provenance, **not certified accuracy** (this audit found record-tier claims false when written) |
 
@@ -23,7 +23,7 @@ inside one is evidence *about* its date, to verify like any other claim.
 
 | file | tier | what it is |
 |---|---|---|
-| [`README.md`](../README.md) | **CORE** | The front door: the story, the mandatory reading order, this map. |
+| [`README.md`](../README.md) | **CORE** | The front door: the story, task routes, this map. |
 | [`CONSTITUTION.md`](../CONSTITUTION.md) | TASK | The working agreement: act-vs-ask rails, owner-only classes, how rules change. |
 | [`MISSION.md`](../MISSION.md) | RECORD | The seat-era mission (era-bannered 2026-08-08); the program's NOW pointer replaced it. |
 | [`bootstrap.py`](../bootstrap.py) | TASK | The vendored substrate-kit engine (GENERATED — never edit). `python3 bootstrap.py check --strict` is the one local gate. |
@@ -52,7 +52,7 @@ inside one is evidence *about* its date, to verify like any other claim.
 
 | area | tier | what it is |
 |---|---|---|
-| [`intent.md`](intent.md) · [`current-state.md`](current-state.md) · [the program](planning/2026-07-26-consolidation-program.md) · [`fleet-account-2026-07-26.md`](fleet-account-2026-07-26.md) · [`owner-reflection-2026-07-21.md`](owner-reflection-2026-07-21.md) | **CORE** | The mandatory reads — see [`README.md`](../README.md) for the order and what each gives you. |
+| [`intent.md`](intent.md) · [`current-state.md`](current-state.md) · [the program](planning/2026-07-26-consolidation-program.md) · [`fleet-account-2026-07-26.md`](fleet-account-2026-07-26.md) · [`owner-reflection-2026-07-21.md`](owner-reflection-2026-07-21.md) | **CORE** | Full estate review — see [`README.md`](../README.md) for the order and what each gives you. |
 | [`current-state-shipped-log.md`](current-state-shipped-log.md) | RECORD | The hub's merged-work log plus the seat-era sections lifted off the boot path (OD-17, 2026-08-22). Provenance, never orientation — `current-state.md` keeps the recent window. |
 | [`../owner/`](../owner/README.md) | **CORE** | **The owner's single attention surface** — one generated index (`tools/gen_owner_index.py`) sweeping the sources below into four sections: decisions owed, open questions, documents written for his hand, ideas awaiting triage. Root-level, not under `docs/`, because it is his front door rather than a document class. Never hand-edit the index; add siblings beside it. |
 | [`owner-queue.md`](owner-queue.md) | TASK | The consolidated queue of genuinely owner-only asks (`OQ-` slugs). |

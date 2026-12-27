@@ -11,19 +11,16 @@
 > Certainty tags per
 > [`../../findings/2026-08-05-foundation-continuation.md`](../../findings/2026-08-05-foundation-continuation.md).
 
-## The one-paragraph answer
+## Product route · 2026-12-27
 
-`superbot` is the owner's **LIVE production Discord bot, and it is being
-actively improved**: 34 merges into `disbot/` between 2026-12-16 and 2026-12-22
-(`MEASURED`), after none since 2026-07-14. The `reliable-grace` Railway `worker`
-service deploys it (`disbot/bot1.py`), and the estate's hardest rail protects
-that service and its Postgres: never stop, scale, disconnect, delete, or change
-config without the owner's explicit directive.
+Start in [menno420/superbot](https://github.com/menno420/superbot/blob/main/README.md). Follow its agent orientation, current state and NEXT-TASKS. Check active PRs and recent cards there. Read the dated threads below only for background.
 
-- **A merge into `disbot/**` or a root build file restarts the live bot.** Read
-  the Railway deploy before the next one. Docs, tests and workflow changes do not
-  restart it (watch filter since 2026-08-14, live-tested on sb #2446; before that
-  every push did, 344 restarts in one billing cycle).
+Railway service configuration checked on 27 December lists `menno420/superbot` as source for the live `superbot-production` worker, panel and site. Check each service's current watch paths and deployment separately using the [production guide](https://github.com/menno420/superbot/blob/main/docs/operations/production-deployment.md). A worker replacement interrupts the bot. Never stop, scale, disconnect, delete or reconfigure the worker or Postgres without the owner's explicit directive.
+
+## Background · 2026-12-22
+
+34 changes merged into `disbot/` from 16 to 22 December after none since 14 July.
+
 - **A successor is planned, not started.** Its scope is the owner's to set:
   `OQ-SUPERBOT-SUCCESSOR-SCOPE` in [`owner-queue.md`](../../owner-queue.md). Until
   then this repo is where the bot gets better.
