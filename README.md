@@ -10,6 +10,8 @@ The full map of everything here, one line per area: [`docs/MAP.md`](docs/MAP.md)
 
 ## Choose a route
 
+Finish your own approved work through review and merge when checks pass. Respect explicit holds and release restrictions. Summarize the result and any remaining blockers in chat.
+
 For a single product, read its row and the top of its linked entry. Then switch to the product repository. Check its instructions, current state, work queue, claims, open PRs and relevant session cards. Stop here once you know who owns the work and where to verify it. If the route is unclear, check the [estate index](docs/ESTATE.md) and flag the gap.
 
 | Task | Start here |

@@ -2,7 +2,7 @@
 
 > **Status:** `complete`
 
-- **📊 Model:** gpt-6 · unknown · docs-only
+- **📊 Model:** gpt-6 · medium · docs-only
 - **📍 Venue:** chatgpt-work
 - **🔗 Session:** unavailable — this venue supplies no Claude session link.
 
@@ -11,6 +11,8 @@
 ## Previous-session review
 
 #1080 closed the EAP mail and repaired moved links. The six-step route still takes a product session through the old program. The SuperBot entry still points to an old Railway name.
+
+Effort records the local Codex configuration. The actual runtime level was not independently exposed.
 
 ## Scope
 
@@ -22,3 +24,4 @@ Owner requested a draft for one shared map, short product routes and product-own
 - Checked the three linked product entries, target README files and the Railway service sources and watch filters. The panel and site currently share the bot repository. Separate deployment checks remain essential.
 - Read-only scope outside these docs. No runtime, automation, production or permission changes. The connector does not run local hooks. Check substrate-gate on the draft before merge.
 - Follow-up for the owner and a fresh session after approval: ask where a live panel fix belongs and verify that the answer reaches superbot without opening the July program. Align the laptop Hub's old six-read wording after adoption.
+- Owner confirmed the finish-and-merge default and waived the additional external review for this documentation change. The first gate rejected an unknown effort label. Checked the local configuration before correcting it.
