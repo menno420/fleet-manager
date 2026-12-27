@@ -14,6 +14,12 @@
 - **Belongs here:** where one repository stands and what comes next, one folder each.
 - **Not here:** anything about several repositories, or a copy of what the repository's own docs say.
 
+## Find a project
+
+[All repositories and dependencies](../ESTATE.md) · [SuperBot](superbot/README.md) · [Spider Swing](spider-swing/README.md) · [Spider Bot](spider-bot/README.md) · [Website ownership](websites/README.md) · [Shared tooling](substrate-kit/README.md)
+
+Keep the first paragraph useful without the thread history. Point to the product's current state and open work. Mark dated observations explicitly. Update only the affected thread at handoff. A product runbook belongs with its code.
+
 ## The working model this exists to serve
 
 fleet-manager is **always the boot repo and never the subject repo** — the sole

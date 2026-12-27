@@ -16,6 +16,10 @@
 
 ## The one-paragraph answer
 
+For the **live SuperBot panel or site**, use [SuperBot](../superbot/README.md) and its [deployment guide](https://github.com/menno420/superbot/blob/main/docs/operations/production-deployment.md). The December 27 source check places the panel in `dashboard/` and the public site in `botsite/` there. The [websites README](https://github.com/menno420/websites/blob/main/README.md) still describes the earlier consolidation. For any other host, match the domain to the current deployment and source before editing. Check Pages separately for the review export.
+
+**September snapshot** · The service names below are historical evidence.
+
 `websites` is the estate's four-service web repo: **control-plane** (the
 owner's readiness board + journal browser), **botsite** (the SuperBot
 marketing/testing site), **dashboard** (read-only bot inventory) — all three

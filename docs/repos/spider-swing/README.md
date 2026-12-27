@@ -16,6 +16,10 @@
 
 ## The one-paragraph answer
 
+**Development route · 28 December.** [Game README](https://github.com/menno420/spider-swing/blob/main/README.md) → [working agreement](https://github.com/menno420/spider-swing/blob/main/CONSTITUTION.md) → [current state](https://github.com/menno420/spider-swing/blob/main/docs/current-state.md). The product ledger prioritizes core feel, difficulty and upgrades. Check [open PRs](https://github.com/menno420/spider-swing/pulls) and the product's latest cards before choosing work. For a Discord request see [Spider Bot](../spider-bot/README.md).
+
+The D2 documentation pass is targeted here. Recheck the [December baseline](../../findings/2026-12-22-hard-to-find-in-the-active-repos.md) before acting. The remaining thread and build details below are dated August observations.
+
 **Slingy Spider** is an Android-first 2D physics swing game in Godot 4.7.1 /
 GDScript — a spider swings by attaching silk to anchors, and a pursuing bird
 enforces pace. `MEASURED` 2026-08-21 against the GitHub API: `menno420/spider-swing`,

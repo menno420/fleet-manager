@@ -48,6 +48,15 @@
 
 ## How to use it
 
+**28 December 2026** · Matched all 29 names and nine archive flags to GitHub. Unarchived does not imply active development. Product details below retain their own dates. The August disposition list covered 26 repositories. No move or archive is authorized by this index.
+
+| Request | Responsibility |
+|---|---|
+| Community moderation, member games, public bot site or control panel | [SuperBot](repos/superbot/README.md). Check each deployed service separately. |
+| Android swinging game or its Discord community | [Spider Swing](repos/spider-swing/README.md) for gameplay and [Spider Bot](repos/spider-bot/README.md) for its server. |
+| Review export or another web property | [Websites](repos/websites/README.md). Verify hostname, service and source first. |
+| Shared repository tooling or local environment | [Substrate kit](repos/substrate-kit/README.md) for reusable tooling. [Workflow](conventions/README.md) for laptop and cloud handoffs. |
+
 1. The owner names work → find the repo below (the **aliases** column carries
    his vocabulary where it differs from the repo name).
 2. Read the row, then the **Layer 2** folder if one exists — *before*
@@ -64,17 +73,17 @@
 
 | repo | what it is · aliases | state (verified 2026-08-21) | read first (in the repo) | Layer 2 |
 |---|---|---|---|---|
-| `fleet-manager` | this hub — the estate's router and records home | active | `README.md` six-read order | — (its intent: [`intent.md`](intent.md)) |
+| `fleet-manager` | this hub — the estate's router and records home | active | `README.md` task routes | — (its intent: [`intent.md`](intent.md)) |
 | `spider-swing` | **Slingy Spider** — Android 2D physics swing game, Godot 4.7.1. The owner's evening product | **active** — build 0.45.0 vc66; signed vc64 sits on Play's internal testing track (2026-08-05); core-feel tuning is the north star | `docs/current-state.md` | [`repos/spider-swing/`](repos/spider-swing/README.md) |
 | `spider-bot` | **Spider Bot** — the AI community bot of the **Slingy Spider** Discord server; the GCB plan's clean game-community repo (Python 3.12 + discord.py 2.7 + Railway worker) · "the spider bot", "the community bot" | **active** (verified 2026-08-24) — **LIVE on Railway** (`spider-bot`/`worker`; push to main auto-deploys to production, no PR gate); v0.1.0 + Phase-0 hardening 2026-08-24 (ruff + 78-test pytest harness + informational CI `quality`); tester funnel, human-only roster and AI chat running in the real server | `README.md` → `CLAUDE.md` (the 12 invariants) | [`repos/spider-bot/`](repos/spider-bot/README.md) |
 | `couch-legend` | **Couch Legend** — idle stoner sim, the first Grok-prototype graduation; live on Pages · "the Lucid Chronicle" = its looks contract (#3), not a rename | **active** — the life story LANDED 2026-08-21 (#7: adopted tuning, save v2 `lifeHigh`, 18 chapters + 3 painted scenes live, § 9.6 rails re-checked); kit-seeded v1.21.0 (#5: required checks `ci` + `substrate-gate`, land-it-yourself); next: the Android/Capacitor shell (DESIGN § 7) + the owner's late-game feel pass | `docs/DESIGN.md` (binding) | [`repos/couch-legend/`](repos/couch-legend/README.md) |
 | `creator-kit` | **Menno Creator Kit** — a reusable starting point for physical ideas in **FreeCAD** and spatial experiments in **Godot**, deliberately usable without coding: eight named parts driven by `freecad/dimensions.txt`, a Godot workbench scene, Windows `.cmd` launchers · "the creator kit", "the FreeCAD thing" | **active, brand new and barely recorded** — created **2026-08-25T21:14:50Z**, one seed commit, 111 files, substrate-kit v1.21.0 vendored. Its own `docs/current-state.md` is still the **unrendered kit template** (every `${...}` slot unfilled) and `.sessions/` holds no card, so **the repo cannot answer for itself yet**. `REASONED`: built on the laptop — Windows launchers and a FreeCAD library are not what a Linux container produces. **Registered 2026-08-26 (fm #947)**, the day after creation, and only because the activity log's invisible-work sweep surfaced it — see [the visibility finding](findings/2026-08-26-cross-session-visibility.md) § 3 | `README.md` | on demand |
-| `websites` | Verify the target first. The live SuperBot panel and site use `superbot` as of 2026-12-27. Other estate web surfaces: control-plane · botsite · dashboard (Railway) + review (Pages static since 2026-08-20/21) | **active** — keep-bot-only cutover landed 2026-08-20/21 | `docs/decisions.md` + `.sessions/` | [`repos/websites/`](repos/websites/README.md) |
-| `product-forge` | seat-era shell whose living asset is **phone-controller** — shipped Android Bluetooth-HID controller app, v0.22.0 signed releases | **active** (app thread); graduation to own repo = program step R2, next | `products/phone-controller/README.md` | [`repos/product-forge/`](repos/product-forge/README.md) |
-| `superbot` | the **LIVE production Discord bot** (Railway `superbot-production` `worker`) · "the bot", "SuperBot". Worker, panel and site watch different paths in `superbot`. Verify each deployment (source checked 2026-12-27). Hard rail: never touch the worker's or Postgres's configuration uninvited | **live and actively improved** (verified 2026-12-22: 34 merges into `disbot/` since 2026-12-16, after none since 2026-07-14). A successor is planned and waits on the owner's scope answer (`OQ-SUPERBOT-SUCCESSOR-SCOPE` in [`owner-queue.md`](owner-queue.md)). *History: this row said FROZEN, maintenance only, from 2026-08-21 to 2026-12-22; `spider-bot` was built as its clean game-community successor and is a separate, live bot* | [`README.md`](https://github.com/menno420/superbot/blob/main/README.md) → `docs/AGENT_ORIENTATION.md` → `docs/current-state.md` | [`repos/superbot/`](repos/superbot/README.md) |
-| `substrate-kit` | the estate's method kit (single-file `bootstrap.py`, PL register = program law, adopter registry) · "the kit" | **infrastructure** — v1.21.0 cut 2026-08-13; its next worklist lives HERE, not in the kit | `control/status.md` → `docs/PROJECT-CLOSEOUT.md` | [`repos/substrate-kit/`](repos/substrate-kit/README.md) |
+| `websites` | Verify the target first. The live SuperBot panel and site use `superbot` as of 2026-12-27. Older control-plane, botsite and dashboard material, review export | Identify by hostname and deployed source | `docs/decisions.md` + `.sessions/` | [`repos/websites/`](repos/websites/README.md) |
+| `product-forge` | seat-era shell whose living asset is **phone-controller** — shipped Android Bluetooth-HID controller app, v0.22.0 signed releases | **active** (app thread); R2 graduation proposal requires fresh authority | `products/phone-controller/README.md` | [`repos/product-forge/`](repos/product-forge/README.md) |
+| `superbot` | the **LIVE production Discord bot** (Railway `superbot-production` `worker`) · "the bot", "SuperBot". Worker, panel and site watch different paths in `superbot`. Verify each deployment (source checked 2026-12-27). Hard rail: never touch the worker's or Postgres's configuration uninvited | **live and actively improved** (verified 2026-12-22: 34 merges into `disbot/` since 2026-12-16, after none since 2026-07-14). [Successor scope](owner-queue.md) is outside the live product route. | [`README.md`](https://github.com/menno420/superbot/blob/main/README.md) → `docs/AGENT_ORIENTATION.md` → `docs/current-state.md` | [`repos/superbot/`](repos/superbot/README.md) |
+| `substrate-kit` | the estate's method kit (single-file `bootstrap.py`, PL register = program law, adopter registry) · "the kit" | **infrastructure** — compare the adopter and released versions | [kit README](https://github.com/menno420/substrate-kit/blob/main/README.md) | [`repos/substrate-kit/`](repos/substrate-kit/README.md) |
 | `estate-backups` | **PRIVATE** Actions venue for Railway-Postgres work (sealed-box one-shot secrets) | **infrastructure, dormant** between owner asks; executes `OQ-BOT-DB-BTD6-PRUNE` when answered | `README.md` + the two workflows | [`repos/estate-backups/`](repos/estate-backups/README.md) |
-| `mornight-library` | private | | | — |
+| `mornight-library` | Private project | Scope requires owner direction | Authorized repository entry only | — |
 
 ## Paused / owner-gated — real assets, waiting on the owner
 
@@ -167,6 +176,8 @@ handling; not tested against these repos. Two consequences worth carrying:
   returned **292 before and 292 after**), but most of this account was never in
   that index at all — see the warning below.
 - **Deleting breaks them**, silently and for anyone who has the command.
+
+<a id="dependency-verification"></a>
 
 ## ⚠️ `search/code` does NOT cover this account — dependency sweeps are unreliable
 
@@ -262,7 +273,7 @@ removes the stated blocker on the deletion question.~~
 
 > **WITHDRAWN 2026-09-04 (fm #1020). It widened nothing, and it contradicted
 > this file's own warning 83 lines above it.** The sweep it rests on is exactly
-> the method [§ `search/code` does NOT cover this account](#️-searchcode-does-not-cover-this-account--dependency-sweeps-are-unreliable)
+> the method [§ `search/code` does NOT cover this account](#dependency-verification)
 > refutes: `MEASURED` 2026-08-23, **7 of 26 repositories are indexed and 19 are
 > not**, so a zero from an unindexed repository is indistinguishable from a
 > genuine absence. A search that cannot see 19 repositories does not establish
@@ -318,8 +329,7 @@ removes the stated blocker on the deletion question.~~
   by hash in its `plugins.lock.json`; games' adapters were never built (R1).
 - `superbot-mineverse` closeout = the SuperBot-World fleet **MASTER**; the
   games/idle closeouts route their fleet-wide threads to it.
-- `websites` serves the bot's public surfaces (botsite, dashboard) under the
-  old names since W1; `review` is Pages-static.
+- [SuperBot](repos/superbot/README.md) owns the live panel and public site per the 27 December source check. [Websites](repos/websites/README.md) contains names from the earlier arrangement. Verify current service sources before editing. The review export is a separate Pages route.
 - `couch-legend` → `product-forge`: the Android/Capacitor step reuses
   phone-controller's keystore/release rails.
 - `spider-swing` + `couch-legend` → this repo's `image-prompt` /

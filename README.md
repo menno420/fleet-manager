@@ -1,103 +1,49 @@
-# fleet-manager — the estate router and records home
+# Fleet Manager
 
-fleet-manager is the owner's **router and records home**. It helps a fresh
-session find the right repository, learn where the last session left off, and
-locate the estate-wide records that genuinely belong here. Product truth stays
-in each product repository; this repo points to it instead of copying it.
+Start here to find a project, see who is working on it or trace a decision. Fleet Manager owns cross-project guidance and records. Each product owns its implementation, backlog and release instructions.
 
-Canonical purpose and boundaries: [`docs/intent.md`](docs/intent.md).
-The full map of everything here, one line per area: [`docs/MAP.md`](docs/MAP.md).
+[What matters now](docs/planning/2026-07-26-consolidation-program.md#current-step) · [Waiting on Menno](owner/README.md) · [All repositories](docs/ESTATE.md) · [Where to file something](docs/MAP.md#where-to-write) · [Open Fleet work](https://github.com/menno420/fleet-manager/pulls)
 
 ## Choose a route
 
-Finish your own approved work through review and merge when checks pass. Respect explicit holds and release restrictions. Summarize the result and any remaining blockers in chat.
+For product work, open the relevant entry, then the product repository. Verify local instructions, current state, queue, outstanding owner feedback, open PRs, claims and recent session notes there. Stop reading Fleet when ownership and the verification path are clear.
 
-For a single product, read its row and the top of its linked entry. Then switch to the product repository. Check its instructions, current state, work queue, claims, open PRs and relevant session cards. Stop here once you know who owns the work and where to verify it. If the route is unclear, check the [estate index](docs/ESTATE.md) and flag the gap.
-
-| Task | Start here |
+| I want to… | Start here |
 |---|---|
-| SuperBot, including its live panel and public site | [SuperBot entry](docs/repos/superbot/README.md) → [product README](https://github.com/menno420/superbot/blob/main/README.md). Check service source before editing web code. |
-| Spider Swing game | [Game entry](docs/repos/spider-swing/README.md) → [game repository](https://github.com/menno420/spider-swing). The Discord bot is separate. |
-| Other web work | Identify the hostname and deployment source first. Use the [websites entry](docs/repos/websites/README.md) only for surfaces owned there. |
-| Laptop setup | On the laptop use the OneDrive Hub README, capability records and local checkout claims. A cloud session should state which facts need local verification. |
-| Cross-repository change | Read the affected [index rows](docs/ESTATE.md), then confirm each side's owner, interface, rollout order and open work. Link the product PRs. |
-| Historical research | Use the [map](docs/MAP.md) and dated records. The autonomous program ended in July 2026. |
+| Improve SuperBot, its live dashboard or public site | [SuperBot entry](docs/repos/superbot/README.md) → [product](https://github.com/menno420/superbot/blob/main/README.md). Check deployed source before web edits. |
+| Work on Slingy Spider | [Spider Swing entry](docs/repos/spider-swing/README.md) → [game status](https://github.com/menno420/spider-swing/blob/main/docs/current-state.md). The [community bot](docs/repos/spider-bot/README.md) is separate. |
+| Change another website | [Match hostname and source](docs/repos/websites/README.md). Names like dashboard occur in several repositories. |
+| Check Railway | Identify the project and service. For SuperBot use its [deployment guide](https://github.com/menno420/superbot/blob/main/docs/operations/production-deployment.md). Compare the last successful revision and health for each service. |
+| Work on shared tooling | [Substrate kit](docs/repos/substrate-kit/README.md) → [source](https://github.com/menno420/substrate-kit). Check the version actually adopted by the affected repository. |
+| Use the laptop or switch agents | [Working together](docs/conventions/README.md). On Windows start at OneDrive Hub, check the relevant capability ledger and local claims. Cloud sessions must flag local unknowns. |
+| Find the last session | [Fleet cards](.sessions/README.md) · [cross-repo activity](docs/activity/README.md) · [off-repo work](docs/activity/off-repo-log.md). Check Hub sessions locally for private laptop work. |
+| Resolve a decision | [D decisions](docs/decisions.md) · [OD directives](docs/planning/2026-07-26-consolidation-program.md) · [Q references](docs/q-index.md) · [open owner actions](docs/owner-queue.md). |
+| Start or finish a Fleet PR | [Claim, review and merge](docs/conventions/README.md) → [landing procedure](.claude/skills/session-close/SKILL.md). |
+| Find another project or dependency | [Estate](docs/ESTATE.md) → [repository entries](docs/repos/README.md). For cross-repo work verify both owners, interface, rollout order and open work. Link the PRs. |
 
-For changes to shared policy, estate planning or a hub migration, follow the full route below. The root `AGENTS.md` is a successor proposal pending cutover.
+Finish your own approved work through review and merge when checks pass. Respect explicit holds and release restrictions. Summarize the result and any remaining blockers in chat.
 
 ## The story in 60 seconds — why this repo exists
 
-The owner runs a personal estate of ~20 repositories (games, a Discord bot,
-websites, tooling), built up since **2025-08** — that pre-history is most of the
-estate's life. In **July 2026** (07-07 → 07-21) it ran at full intensity as an
-**autonomous-Projects program** on Claude Code's **Early Access Program (EAP)**:
-parallel Claude "seats", each owning a repo, coordinated from here — which is why
-this repo is full of rosters, prompts, ORDERs and telemetry. The EAP concluded
-and **the program closed on 2026-07-21**. The seats no longer exist. The last task from that era, **E1**, his own final EAP review
-email, is done: he sent it on 2026-09-19.
-
-Work is owner-directed. [D-0044](docs/decisions.md) defers a replacement hub. Improve this one incrementally. The [current step](docs/planning/2026-07-26-consolidation-program.md#current-step) governs estate work.
+The autonomous Projects program ended on 21 July 2026. Its seats, orders and schedules are history. Owner-directed sessions continue here. [D-0044](docs/decisions.md) defers replacing this hub. Improve the existing structure in small, tested steps.
 
 ## Full estate review — six steps
 
-Use this order for estate-wide orientation. Read step 4 for the active plan. The August redirect is historical.
+Use this deeper route for shared policy, estate planning or a proposed migration.
 
-1. **This README** — purpose, the story, this list, the map.
-2. **[`docs/intent.md`](docs/intent.md)** — *why the repo exists*: what
-   "working" means to the owner, the non-goals, who does what across
-   Claude / ChatGPT / Gemini / Grok / Codex. His words, labelled.
-3. **[`docs/current-state.md`](docs/current-state.md)** — *what is true now*:
-   live state, work state, what shipped recently.
-4. **[The consolidation program](docs/planning/2026-07-26-consolidation-program.md)**
-   — read NOW and OD-27, then the [methods sequence](docs/planning/2026-08-08-agent-operating-environment-roadmap.md#delivery-order).
-   For the original migration rationale only, see the [deferred proposal](docs/planning/2026-08-30-fresh-start-redirect.md).
-5. **[`docs/fleet-account-2026-07-26.md`](docs/fleet-account-2026-07-26.md)** —
-   *how it came to existence*: the EAP story from 2025-08 to the close,
-   owner-reviewed. Read once; do not re-derive the history.
-6. **[`docs/owner-reflection-2026-07-21.md`](docs/owner-reflection-2026-07-21.md)**
-   — *how the owner thinks*: verification over capability, decide rather than
-   default to asking.
+1. This README sets the boundary and route.
+2. [Intent](docs/intent.md) explains what the owner values.
+3. [Current state](docs/current-state.md) identifies today's responsibilities.
+4. [Program NOW](docs/planning/2026-07-26-consolidation-program.md#current-step) sets priority. [Methods](docs/planning/2026-08-08-agent-operating-environment-roadmap.md#delivery-order) sets acceptance. The [August redirect](docs/planning/2026-08-30-fresh-start-redirect.md) is deferred.
+5. [Fleet account](docs/fleet-account-2026-07-26.md) explains the old program. Read once for context.
+6. [Owner reflection](docs/owner-reflection-2026-07-21.md) explains the emphasis on verification.
 
-After those reads, a session must be able to state without guessing: what this
-repo is for, what era it is in, what the owner is working on and why, and what
-the next actionable step is. If it cannot, the front door is defective — record
-the missing fact rather than compensating by searching harder.
-
-Claude Code also auto-loads [`.claude/CLAUDE.md`](.claude/CLAUDE.md) (hooks,
-skills, capabilities, the deeper task-routed path). Other surfaces may not load
-anything — this README is deliberately surface-neutral.
+A reader should be able to name the owner, current task, authoritative source and next check. Record a wrong turn in the session card.
 
 ## Live map (TASK tier — read when the task touches them)
 
-| Need | Canonical place |
-|---|---|
-| Everything, one line per area | [`docs/MAP.md`](docs/MAP.md) |
-| Why this repo exists and how to decide | [`docs/intent.md`](docs/intent.md) |
-| Live hub state | [`docs/current-state.md`](docs/current-state.md) |
-| Program progress and next action | [Consolidation program](docs/planning/2026-07-26-consolidation-program.md) |
-| Owner-only decisions and manual actions | [`docs/owner-queue.md`](docs/owner-queue.md) |
-| **Which repo owns a request** — every repository, one line each | [`docs/ESTATE.md`](docs/ESTATE.md) |
-| **What every session did, wherever it ran** (local + cloud) | [`docs/activity/`](docs/activity/README.md) |
-| Repository-specific owner feedback — active + preserved history | [`docs/owner-comments/`](docs/owner-comments/README.md) |
-| Per-repo entry points and handoffs | [`docs/repos/`](docs/repos/README.md) |
-| Verified capabilities and route facts | [`docs/CAPABILITIES.md`](docs/CAPABILITIES.md) |
-| Decisions ledger | [`docs/decisions.md`](docs/decisions.md) |
-| What is wrong with this repo (edit-pass worklist) | [the full-read audit](docs/audits/2026-08-10-full-read/README.md) |
-| Session landing procedure | [`.claude/skills/session-close/SKILL.md`](.claude/skills/session-close/SKILL.md) |
+[Map](docs/MAP.md) · [Plan register](docs/planning/README.md) · [Owner feedback](docs/owner-comments/README.md) · [Capabilities](docs/CAPABILITIES.md) · [Claude adapter](.claude/CLAUDE.md) · [Codex hooks](.codex/hooks/README.md). Root [AGENTS.md](AGENTS.md) preserves a successor proposal. Verify what actually loaded.
 
 ## Historical map (RECORD tier)
 
-The autonomous program's apparatus is preserved, era-bannered, and never a live
-channel: [`docs/PROJECT-CLOSEOUT.md`](docs/PROJECT-CLOSEOUT.md) (the hub
-closeout) · [`docs/roster.md`](docs/roster.md) · [`control/`](control/README.md) ·
-[`telemetry/`](telemetry/README.md) · [`projects/`](projects/README.md) ·
-[`docs/prompts/`](docs/prompts/README.md) *(mixed — its live exceptions are
-enumerated in ONE place, the top of [its own README](docs/prompts/README.md):
-the two ChatGPT instruction sets, the curious-research review prompt, and the
-2026-09-02/03 continuation prompts — seven files as of 2026-09-03; this line used
-to keep its own list and fell one file behind twice)*.
-Never use the historical parts to answer "what is
-happening now?" — the [map](docs/MAP.md) lists every RECORD area.
-
-The current files above always win over a dated snapshot. Source and merged
-repository state win over every document.
+[Closeout](docs/PROJECT-CLOSEOUT.md) · [roster](docs/roster.md) · [control](control/README.md) · [telemetry](telemetry/README.md) · [projects](projects/README.md) · [prompt exceptions](docs/prompts/README.md) · [August audit](docs/audits/2026-08-10-full-read/README.md). Check live sources before acting on dated material.
