@@ -1302,3 +1302,13 @@ verdict below, as provenance.)*
 - rules out: moving files by hand; reading this as a go for the new hub, or for
   merging, archiving or deleting repositories (OD-20 stands).
 - provenance: owner, live, 2026-12-22, quoted above in full.
+
+## [D-0044] Improve Fleet Manager in place and defer the replacement
+
+- status: decided
+- date: 2026-12-28
+- verdict: Keep Fleet Manager as the working hub. The owner deferred rebuilding from scratch, potentially indefinitely. Apply the useful design goals incrementally in existing repositories.
+- why: People and agents need to find, place and verify information without learning several overlapping systems. A second live hub would split ownership.
+- scope: This replaces the execution direction in [D-0025] and pauses the sequence in [D-0035]. Preserve the name, designs, owner answers and generated baseline as evidence. Reopening migration needs a new owner decision. No repository creation, cutover, retirement or cleanup follows from this decision.
+- retained: [D-0043] still governs bounded moves and link rewriting. OD-20 and existing holds stand. Keep shared rules in one place, short surface-specific instructions, dated evidence and measured retrieval and placement tests.
+- provenance: Owner direction in the supervised Fleet Manager review, 28 December 2026. See OD-27 and [the current step](planning/2026-07-26-consolidation-program.md#current-step).

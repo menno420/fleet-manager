@@ -13,6 +13,22 @@
 > Phase 2/3 designs are `OWNER` on intent and `REASONED` on mechanism until
 > something is built and tested.
 
+<a id="delivery-order"></a>
+
+## Delivery order in Fleet Manager · 28 December 2026
+
+[Program NOW](2026-07-26-consolidation-program.md#current-step) sets priority. These are implementation slices under OD-27. The phase designs below explain their origin.
+
+| Order | Work and owner | Finish when |
+|---|---|---|
+| 1 · Active | Fleet maintainer repairs contradictory routes and separates live work from records. Reuse Phase 1 retrieval and the September blind test. | A cold reader finds the correct authority for at least 9 of 10 questions within four steps and places three unseen documents. Record wrong turns. Test an owner lookup separately. |
+| 2 · Next | A writer with Hub access aligns the two laptop adapters and capability ledgers. Test a new Claude session and a new GPT session. | Both can locate a claim, name unavailable access and distinguish checkout, task and cleanup rights. Keep private details local. |
+| 3 · Design only | Review interrupted work with the owner before changing any claim tool. Include inaccessible processes, shared indices, PID reuse and concurrent acquisition. | Agree on recovery authority, then prove single-writer behavior and lossless handoff on disposable fixtures before rollout. |
+| 4 · Planned | Repeat D2 on Spider Swing. Adapt only demonstrated fixes, then reassess websites and substrate-kit. | Compare retrieval and placement before and after each pass. Do not copy a standard folder tree into every product. |
+| 5 · Retain for evidence | Phase 2 intent tests and Phase 3 shared procedures. Trace a failed task back to intent, missing information or missing enforcement. | Prototype only for recurring failures. Measure false positives and upkeep before proposing a gate under §6. |
+
+Phase 1's initial trial is limited evidence. Keep §4.9 advisory. The held contribution mechanism cannot be rebuilt under another name. Defer the successor, universal registry, automatic rollout and new enforcement. No change to a kit, hook, workflow or deployment is authorized here.
+
 ## 1 · The goal, in one paragraph
 
 `OWNER`. Build an agent operating environment where Claude, GPT/Codex, Gemini or
