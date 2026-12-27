@@ -5,7 +5,7 @@
 > that built most of it **closed 2026-07-21**; everything now runs in **regular
 > sessions like yours**, working the consolidation program with the owner, one
 > step at a time. The cold-orientation contract is
-> **README.md's six-read mandatory order** (§ Cold orientation below); this file
+> **README.md's task routes** (§ Cold orientation below); this file
 > is its Claude-side half.
 
 ## Boot triad — know yourself first (every session)
@@ -42,23 +42,9 @@
 3. **What you can do** — the capabilities ledger below. Default posture:
    **you have full capability — act.**
 
-## Cold orientation — the six mandatory reads (owner directive, 2026-08-10)
+## Cold orientation
 
-**On every cold start, follow `README.md`'s numbered six-read order** — this
-file counts as read one's Claude-side half; the others are `docs/intent.md`,
-`docs/current-state.md`, the consolidation program **paired with
-`docs/planning/2026-08-08-agent-operating-environment-roadmap.md`** (read 4 is
-both — `OD-13` makes the roadmap the current plan and the program the older
-track), `docs/fleet-account-2026-07-26.md` and
-`docs/owner-reflection-2026-07-21.md`, each annotated there with what it gives
-you. Then state the repo's **purpose,
-era, what the owner is working on and why, and the next step**. If this boot
-file did not auto-load, `README.md` alone carries the whole order — it is the
-surface-neutral front door. Do not hide a failed orientation by hunting through
-extra documents; record the missing fact instead.
-
-The quick mid-task re-check (not a substitute for the six on a cold start) is
-`docs/current-state.md` + the program's NOW pointer. **What ran anywhere else —
+Use README.md → Choose a route. A product visit ends at the relevant product entry and its repository. For estate planning, shared policy and hub migrations follow the full six steps, including the roadmap and fresh-start redirect. Report missing ownership or unclear routing. For an estate progress check revisit `docs/current-state.md` and the program's NOW pointer. **What ran anywhere else —
 including on the owner's laptop — is `docs/activity/`**, and nothing else in
 this repo carries it: `.sessions/` here is fleet-manager's own work only. **The one-line-per-area map
 with tiers (CORE / TASK / RECORD) is `docs/MAP.md`** — the router for everything
@@ -67,7 +53,7 @@ not on a path here. Owner directive + design:
 
 ## Deep read path (in order — for comprehension and task-specific work)
 
-The six reads above orient you. The path below adds the owner's
+The path below adds the owner's
 working principles, provenance, history, and owner-only queue when the task
 requires full comprehension. It is deliberately deeper than the acceptance
 test; do not confuse the two.
