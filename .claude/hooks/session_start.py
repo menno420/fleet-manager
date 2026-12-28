@@ -1,31 +1,8 @@
 #!/usr/bin/env python3
 """SessionStart — deliver the cold-orientation contract at the one moment it applies.
 
-WHY THIS EXISTS
----------------
-`README.md` § "Mandatory reading order" and `.claude/CLAUDE.md` § "Cold
-orientation" both state the six-read order. Stating it has failed at least
-three times, each instance recorded in the boot file itself:
-
-  · 2026-08-05 — the deep read path started at the program, so a session that
-    followed it exactly never learned `docs/owner-reflection-2026-07-21.md`
-    existed. Fixed by adding entry 0.
-  · 2026-08-06 — `2026-08-05-foundation-continuation.md` called itself the doc
-    that "supersedes everything else about what to do next" and NOTHING in the
-    read path referenced it; it was reachable only by being handed a prompt
-    that named it. Fixed by adding entry 2b.
-  · 2026-08-10 — the 2026-08-08 roadmap appeared in neither the boot file nor
-    README, while `current-state.md` carried it BELOW its own "preserved, not
-    current" banner. Fixed by adding entry 1b.
-
-Three defects, three repairs, and all three repairs were another paragraph of
-prose in the file whose prose had just failed. `docs/intent.md` § 4 names that
-as the wrong move — *records may grow; instructions may not; the fix for an
-unfollowed rule is a mechanism that delivers it at the right moment.* The right
-moment for orientation is boot, and until now nothing fired there:
-`docs/findings/2026-08-29-estate-agent-error-audit.md:259` measured it —
-*"`fleet-manager` wires no `SessionStart` hook."* OD-24 §4 names the event as
-the cross-session chain's seam.
+README.md owns task routing (D-0044, OD-27). Keep the six-step estate
+inventory for moved-file diagnostics without assigning it to product tasks.
 
 WHAT IT ADDS THAT PROSE CANNOT
 ------------------------------
@@ -46,16 +23,14 @@ carry, because each is only knowable at boot:
        much: the root could be a satellite repo with a full `.claude/` of its
        own, or the bare clone parent with none, and the comparison cannot tell
        them apart. From the inside both look exactly like a normal boot.
-2. **Whether the six documents are still there.** Same discipline as
+2. **Whether the estate documents are still there.** Same discipline as
    `tools/check_doc_routes.py`: a pointer at a moved or deleted doc is worse
    than no pointer, because the session stops looking. Every path is checked
    with `isfile` — matching that checker's `Path.is_file()`, so a directory
    reusing a document's old pathname still reports as missing — and a missing
    one is named rather than printed as a live link.
 3. **Which start this is.** `source` distinguishes a cold boot from a resume or
-   a post-compaction continuation; the six-read mandate is written for the cold
-   case, and re-injecting it verbatim after every compaction would spend context
-   restating what the session already did.
+   a post-compaction continuation. A warm start rechecks ownership and holds.
 
 CONTRACT (identical to every other advisory hook here)
 ------------------------------------------------------
@@ -142,58 +117,24 @@ LOG = os.path.join(CACHE_DIR, "log.jsonl")
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.realpath(__file__))))
 
 # Set when Claude Code launched us. Compared against REPO rather than used as
-# it: a mismatch means this repo's .claude/ did not auto-load, which is worth
+# it: a mismatch calls for checking what loaded, which is worth
 # saying out loud — but NOT which root replaced it. See _root_note.
 SESSION_ROOT = os.environ.get("CLAUDE_PROJECT_DIR")
 
-# The six reads, in README.md's numbered order, each with what the read GIVES —
-# so skipping one is a decision rather than an accident (README.md:34-37).
-#
-# Read 4 is deliberately three paths in one entry. README.md:45-58 makes the
-# program and the roadmap a PAIR (OD-13 puts the roadmap's phases ahead of the
-# lettered product steps, so a session reading only the program learns the steps
-# but not their order), and [D-0025] adds the redirect on top. Splitting them
-# into three numbered reads would silently turn the owner's six-read contract
-# into an eight-read one; keeping them as one entry preserves the contract and
-# the pairing at the same time.
+# README step 4 includes the roadmap and the deferred redirect. Keep those
+# companion paths in diagnostics without presenting them as active directives.
 READS = [
-    ("README.md",
-     "purpose, the story, this list, the map"),
-    ("docs/intent.md",
-     "WHY the repo exists — what 'working' means to him, the non-goals, "
-     "who does what across Claude / ChatGPT / Gemini / Grok / Codex"),
-    ("docs/current-state.md",
-     "what is TRUE NOW — live state, work state, what shipped recently"),
-    ("docs/planning/2026-07-26-consolidation-program.md",
-     "the goals and the plan — the OD table, the step tracks, the NOW pointer. "
-     "Read it WITH docs/planning/2026-08-08-agent-operating-environment-roadmap.md "
-     "(OD-13 puts the roadmap's phases ahead of the lettered steps) AND "
-     "docs/planning/2026-08-30-fresh-start-redirect.md ([D-0025]: the plan "
-     "executes in a FRESH hub; this repo becomes the read-only archive)"),
-    ("docs/fleet-account-2026-07-26.md",
-     "how it came to exist — the EAP story to the close. Read once; "
-     "do not re-derive the history"),
-    ("docs/owner-reflection-2026-07-21.md",
-     "how the OWNER thinks — the wall is verification not capability; "
-     "decide rather than default to asking"),
+    "README.md",
+    "docs/intent.md",
+    "docs/current-state.md",
+    "docs/planning/2026-07-26-consolidation-program.md",
+    "docs/fleet-account-2026-07-26.md",
+    "docs/owner-reflection-2026-07-21.md",
 ]
-
-# Companions to read 4, checked for existence with the six but never numbered —
-# see the READS comment on why they are not separate reads.
 COMPANIONS = [
     "docs/planning/2026-08-08-agent-operating-environment-roadmap.md",
     "docs/planning/2026-08-30-fresh-start-redirect.md",
 ]
-
-# README.md:66-69 — the acceptance test, verbatim in substance. A session that
-# cannot answer these has met a defective front door and should record the
-# missing fact rather than compensating by searching harder.
-ACCEPTANCE = (
-    "After these six you must be able to state WITHOUT GUESSING: what this repo "
-    "is for · what era it is in · what the owner is working on and why · what "
-    "the next actionable step is. If you cannot, the front door is defective — "
-    "record the missing fact instead of hunting through extra documents."
-)
 
 # WARM is the closed set; everything else is cold. A resume or a
 # post-compaction continuation already walked the contract, or had its context
@@ -255,80 +196,45 @@ def _missing_note(missing: list[str]) -> str:
 
 
 def _root_note() -> str:
-    """Say so when the session root is not this repo — and no more than that.
-
-    What the comparison ESTABLISHES: fleet-manager is not the session root, so
-    this repo's `.claude/` did not auto-load and the hook is running from an
-    installed registration.
-
-    What it does NOT establish is which root produced the mismatch, and the
-    first version asserted one anyway — "this is the multi-root boot… only the
-    installer's hooks are live". `tools/install_root_hooks.py` targets whichever
-    root the environment names, so the root can equally be a SATELLITE REPO
-    whose own hooks, skills and CLAUDE.md are loaded and live (Codex, fm #992
-    R2, P2). Naming the bare-clone-parent case would then be a confident wrong
-    diagnosis in the one message whose value is that it only appears when
-    something is genuinely off. So the note reports the fact and names both
-    possibilities without picking.
-    """
+    """Report a different root without assuming what else loaded there."""
     if not SESSION_ROOT or os.path.realpath(SESSION_ROOT) == os.path.realpath(REPO):
         return ""
     return (
-        f"\n\n⚠ SESSION ROOT IS NOT THIS REPO — root is {SESSION_ROOT}, the "
-        f"reads above are under {REPO}. So this repo's .claude/ did not "
-        "auto-load: its skills and CLAUDE.md are NOT available to you, and "
-        "these hooks are running from an installed registration. What IS "
-        "loaded depends on the root, which this check cannot see — a satellite "
-        "repo brings its own .claude/, the bare clone parent brings none. "
-        "Check `ls /root/.claude/projects/` if it matters; invoke this repo's "
-        "skills by name, because nothing will route you to them."
+        f"\n\nSESSION ROOT IS NOT THIS REPO - root is {SESSION_ROOT}. "
+        f"Fleet paths resolve under {REPO}. Verify which instructions, skills "
+        "and hooks loaded in the actual session root."
     )
 
 
 def _cold_block(missing: list[str]) -> str:
+    route = ("README.md is missing. Verify the Fleet checkout before routing."
+             if "README.md" in missing else "Start at README.md and choose the task route.")
     lines = [
-        "COLD ORIENTATION — the six mandatory reads (README.md § Mandatory "
-        "reading order; owner directive 2026-08-10).",
-        "",
-        "This is a mechanism, not a reminder: the same rule was stated in prose "
-        "three times (2026-08-05, 08-06, 08-10) and missed three times. Read "
-        "these in order before acting. A fresh session should NOT read "
-        "everything — after these six, docs/MAP.md routes the rest.",
-        "",
+        f"COLD ORIENTATION - Fleet Manager SessionStart ran. {route}",
+        "Product work: open the project entry, then verify the product's own "
+        "instructions, current state, queue, owner feedback, open PRs, claims "
+        "and recent cards. The product owns implementation and release.",
+        "Shared policy, estate planning or a proposed migration: use README's "
+        "full estate review. Fleet Manager remains the working hub. Replacement "
+        "is deferred indefinitely (D-0044, OD-27).",
+        "Identify the owner, current task, authoritative source and next check. "
+        "Record a wrong turn in the session card.",
     ]
-    for i, (path, gives) in enumerate(READS, 1):
-        mark = "" if _present(path) else "  ⚠ MISSING AT THIS HEAD"
-        lines.append(f"{i}. {path}{mark}")
-        lines.append(f"   → {gives}")
-    lines += ["", ACCEPTANCE]
-    lines += [
-        "",
-        "Also live, and not part of the six: docs/MAP.md (one line per area, "
-        "CORE/TASK/RECORD) · docs/ESTATE.md (every repository, one line) · "
-        "docs/activity/ (what sessions did ANYWHERE, including his laptop — "
-        "this repo's .sessions/ is fleet-manager's work alone) · "
-        "docs/traps.md (the recurring execution mistakes, delivered by route "
-        "at the moment each one happens).",
-        "",
-        "This hook firing is proof that the hook apparatus loaded. When root is "
-        "a satellite repo or the bare clone parent, it goes quiet with no error "
-        "and nothing says so — see the root warning below if one is present.",
-    ]
+    if any(path in missing for path in READS):
+        lines.append("Route diagnostics (only missing estate paths):")
+        lines.extend(f"{path}  MISSING AT THIS HEAD" for path in READS if path in missing)
     return "\n".join(lines) + _missing_note(missing) + _root_note()
 
 
 def _warm_block(source: str, missing: list[str]) -> str:
-    what = ("context was just compacted, so the orientation you did at boot may "
-            "no longer be in the window"
-            if source == "compact" else
-            "this session continues earlier context")
+    what = ("context was just compacted" if source == "compact"
+            else "this session continues earlier context")
     return (
-        f"SESSION RESUMED ({source}) — {what}. The cold-orientation contract is "
-        "README.md § Mandatory reading order (six reads, in order). Re-walk it "
-        "if you cannot currently state: what this repo is for · what era it is "
-        "in · what the owner is working on and why · the next actionable step. "
-        "The quick mid-task re-check is docs/current-state.md + the "
-        "consolidation program's NOW pointer."
+        f"SESSION RESUMED ({source}) - {what}. Recheck the current writer, "
+        "head, claims and holds before continuing. Verify the Fleet README is present "
+        "before using its task route. Product repositories own their "
+        "queues and release rules. Fleet Manager remains the working hub "
+        "(D-0044, OD-27)."
     ) + _missing_note(missing) + _root_note()
 
 
@@ -368,16 +274,16 @@ def main() -> None:
     # is cold (Codex, fm #992 R3, P2). It fails in the wrong direction: the whole
     # asymmetry argument is that an unrecognised value must get the FULL
     # contract, and a cased variant is an unrecognised value until upstream says
-    # otherwise. Costing a resume ~500 tokens is the safe error here.
+    # otherwise. Costing a resume extra context is the safe error here.
     source = raw or "unknown"
 
-    missing = [p for p, _ in READS if not _present(p)]
+    missing = [p for p in READS if not _present(p)]
     missing += [p for p in COMPANIONS if not _present(p)]
 
     # COLD is the default: warm is the closed set, everything else falls to the
     # full contract. Under-injecting on a real cold start loses the orientation
-    # this hook exists to deliver; over-injecting on a warm one costs ~500
-    # tokens. The asymmetry picks the default, and stating WARM as the closed
+    # this hook exists to deliver; over-injecting on a warm one costs extra
+    # context. The asymmetry picks the default, and stating WARM as the closed
     # set is what makes an unrecognised value fail safe — see WARM_SOURCES.
     cold = source not in WARM_SOURCES
     text = _cold_block(missing) if cold else _warm_block(source, missing)
