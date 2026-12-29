@@ -5,6 +5,10 @@
 - **Belongs here:** text to paste into a session, exactly as it is sent.
 - **Not here:** the reasoning behind it ([`planning/`](../planning/README.md) or [`findings/`](../findings/README.md)).
 
+> **Live, added 2026-12-29:**
+> [`2026-12-29-superbot-sonnet-game-wave.md`](2026-12-29-superbot-sonnet-game-wave.md) — four Sonnet
+> session prompts for SuperBot's games, RPG feel and Dungeon Master, one of them multi-agent.
+>
 > **Added 2026-12-22, consumed the same day** by the session that landed sb #2504–#2507 and
 > fm #1077–#1080:
 > [`2026-12-22-superbot-and-repo-order-continuation.md`](2026-12-22-superbot-and-repo-order-continuation.md) —
