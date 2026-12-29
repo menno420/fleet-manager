@@ -62,6 +62,14 @@ Facts a fresh session needs that the repo will not volunteer
 
 ## Threads
 
+### Thread: a held ChatGPT wave and a Sonnet game wave — **open**, 2026-12-29
+
+Read on 29 December at superbot `1057a8a`: nine ChatGPT sessions (01–09) hold draft PRs sb #2807–#2819
+for one coordinated release, and #2729, #2740, #2760 and #2770 are held too. None touches the adventure,
+fight or explore code. Four Sonnet prompts for that free ground are in
+[`prompts/2026-12-29-superbot-sonnet-game-wave.md`](../../prompts/2026-12-29-superbot-sonnet-game-wave.md);
+their PRs are also to stay draft. Check the live PR list before relying on this.
+
 ### Thread: switches, private text, stored values; both repositories in order — **landed and live, sb #2504–#2507** (2026-12-22)
 
 The [continuation prompt](../../prompts/2026-12-22-superbot-and-repo-order-continuation.md) carried out,
