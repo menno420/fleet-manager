@@ -1,9 +1,9 @@
 # 2026-12-31 — SuperBot overnight: independent verification lane
 
 > **Status:** `in-progress`
-> **📊 Model:** Claude
-> **📍 Venue:** cloud container
-> **🔗 Session:** session_01QRypXUvys1QmqfSYN4bGAX — SuperBot overnight role ownership and multiplayer reliability
+- **📊 Model:** Claude
+- **📍 Venue:** cloud-container
+- **🔗 Session:** [session_01QRypXUvys1QmqfSYN4bGAX](https://claude.ai/code/session_01QRypXUvys1QmqfSYN4bGAX) · "SuperBot overnight role ownership and multiplayer reliability"
 
 About to run: adversarial review of SuperBot's held role-ownership stack
 (#2960–#2965) and independent multiplayer, logging, permissions, recovery and
