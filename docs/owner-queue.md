@@ -69,6 +69,17 @@ Master handover + priority order: [PROJECT-CLOSEOUT.md](PROJECT-CLOSEOUT.md) §3
 > the same day — see their notes). Answers given in the sitting come back here
 > as entry updates; the agenda feeds this queue, it does not replace it.
 
+- **`OQ-SUPERBOT-HELD-DRAFTS-2026-12-31` 🟡 OPEN — held SuperBot drafts wait for a supervised release, and four choices.**
+  **WHAT:** merge nothing until a supervised sitting; merging SuperBot deploys the bot. **WHERE:**
+  [superbot#2838](https://github.com/menno420/superbot/issues/2838#issuecomment-8268483586) (heads, order, the one conflict).
+  **HOW:** (1) Release order: independent fixes first (#2975 with #2979, #2969, #2976, #2977, #2981), one at a time with a deploy
+  check; the role stack (#2960–#2965 and successors) stays held. (2) `!warn` needs Manage Roles, the panel's Warn needs Timeout
+  Members: recommended Timeout Members for both. (3) Leaving the server removes a member from a shared adventure for good (#2969):
+  keep or not? (4) A demoted member is now refused Help/Back on protected panels (#2977): keep or not?
+  **WHY-IT-MATTERS:** the fixes include a coin-minting double bet and lost stakes. **UNBLOCKS:** releases.
+  **VERIFIED-NEEDED:** nothing was tried in Discord; before #2961 is released, production needs a read-only look for XP rules
+  without a role id. *Default if unanswered:* everything stays held.
+
 - **`OQ-LOOSE-ENDS-2026-12` 🟡 OPEN — three open pull requests and 174 old
   branches: close and delete them?** (added 2026-12-22.) **WHAT / WHERE:** one
   page with advice and room for your answers,
