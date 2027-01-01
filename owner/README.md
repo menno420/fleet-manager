@@ -6,7 +6,7 @@
 > what needs your attention was spread across several surfaces you had to
 > already know about; it is swept from them so it cannot go stale.
 >
-> generated-at 2026-12-22T09:11:38Z
+> generated-at 2026-12-31T23:58:25Z
 
 **What is here:** things only you can decide · questions written for you ·
 documents waiting for your own words · piles that need triage. **What is
@@ -35,11 +35,12 @@ worksheets themselves: [`owner/intent-workbooks/PROGRESS.md`](intent-workbooks/P
 
 ## Decide — open items in the owner queue
 
-43 open of 76 entries in [`docs/owner-queue.md`](../docs/owner-queue.md) (historical duplicate bodies excluded). Each entry there carries its
+44 open of 77 entries in [`docs/owner-queue.md`](../docs/owner-queue.md) (historical duplicate bodies excluded). Each entry there carries its
 own WHAT / WHERE / WHY-IT-MATTERS / UNBLOCKS.
 
-**Open (41)**
+**Open (42)**
 
+- **`OQ-SUPERBOT-HELD-DRAFTS-2026-12-31`** — 🟡 OPEN — held SuperBot drafts wait for a supervised release, and four choices.
 - **`OQ-LOOSE-ENDS-2026-12`** — 🟡 OPEN — three open pull requests and 174 old
 - **`OQ-SUPERBOT-LIVE-PICKS`** — 🟡 OPEN — seven small calls on the live bot; none
 - **`OQ-SUPERBOT-SUCCESSOR-SCOPE`** — 🟡 OPEN — one question decides the successor's

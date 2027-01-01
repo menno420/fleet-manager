@@ -62,6 +62,14 @@ Facts a fresh session needs that the repo will not volunteer
 
 ## Threads
 
+### Thread: overnight verification lane beside GPT's role work — **held drafts, open**, 2026-12-31
+
+Nine draft PRs, sb #2967, #2969, #2971, #2973, #2975, #2976, #2977, #2979, #2981; none merged, deployed or tried in
+Discord. Heads, integration order, the one conflict (#2973 with #2976) and the open probe findings are in
+[sb #2838](https://github.com/menno420/superbot/issues/2838#issuecomment-8268483586). Owner choices:
+`OQ-SUPERBOT-HELD-DRAFTS-2026-12-31`. A PR whose base is not `main` gets no CI by itself; run `code-quality.yml`
+by `workflow_dispatch` on its branch.
+
 ### Thread: a held ChatGPT wave and a Sonnet game wave — **open**, 2026-12-29
 
 Read on 29 December at superbot `1057a8a`: nine ChatGPT sessions (01–09) hold draft PRs sb #2807–#2819
