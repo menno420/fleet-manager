@@ -62,6 +62,13 @@ Facts a fresh session needs that the repo will not volunteer
 
 ## Threads
 
+### Thread: adventure modes and a brainstorm — **live, and waiting for the owner**, 2027-01-01
+
+`/adventuremode` (sb #3012 and #3013) chooses how rough AI stories and pictures may get, for the server or one channel, and lets the
+owner change the AI limits. He is brainstorming about more, typed moves first:
+[the ideas page](https://github.com/menno420/superbot/blob/main/docs/ideas/adventure-brainstorm-2027-01-01.md). Nothing on it is
+approved. What to try in Discord is on [superbot#2838](https://github.com/menno420/superbot/issues/2838).
+
 ### Thread: the held work released — **sb #3008 and #3009**, 2027-01-01
 
 Owner, live: *"Make sure everything thats not released get released now. And find out why they keep sitting unreleased"*.
@@ -70,8 +77,9 @@ the role stack (sb #3000), which stops removing the previous time tier although 
 drafts from before sb #2844, and four dependency updates whose checks fail. Reasons per PR:
 [superbot card](https://github.com/menno420/superbot/blob/main/.sessions/2027-01-01-release-remaining.md).
 
-**Why it piled up:** his rule to merge right after review (superbot Q-0292) is only in `.claude/CLAUDE.md`. Superbot has no
-`AGENTS.md`, and the pages Codex and GPT sessions read tell them to respect holds and that a release needs its own authority.
+**Why it piled up** *(corrected the same day; this first said that GPT sessions never see the rule)*: they are pointed to his
+rule to merge right after review (superbot Q-0292), but at least two handoff prompts of 30 December pass a hold on beside it, and
+auto-merge covers `claude/*` branches only. Details: superbot `.sessions/2027-01-01-release-held-work.md`.
 
 ### Thread: overnight verification lane beside GPT's role work — **mostly released**, 2027-01-01
 

@@ -75,8 +75,9 @@ Master handover + priority order: [PROJECT-CLOSEOUT.md](PROJECT-CLOSEOUT.md) §3
   server removes a member from a shared adventure for good, and a demoted member is refused Help and Back on protected panels.
   **WHAT:** (1) the role stack (sb#3000) is not released, because it stops removing the previous time tier, which is the
   default setting: fix that first, then release? (2) `!warn` needs Manage Roles, the panel's Warn needs Timeout Members:
-  recommended Timeout Members for both. (3) Give Codex and GPT sessions the "merge right after review" rule (superbot Q-0292)
-  in a file they load, and remove the two lines that tell them to hold.
+  recommended Timeout Members for both. (3) Should a hold in a handoff prompt expire unless you
+  renew it? GPT sessions are pointed to your "merge right after review" rule (superbot Q-0292), yet at least two handoffs passed a
+  hold on next to it. Two lines in superbot's pages that support holding would change too.
   **WHERE:** [what stays open and why](https://github.com/menno420/superbot/blob/main/.sessions/2027-01-01-release-remaining.md).
   **HOW:** answer in any superbot session. **WHY-IT-MATTERS:** without (3) the pile grows back. **UNBLOCKS:** the role work.
   **VERIFIED-NEEDED:** the two releases were not tried in Discord; the checklist is on superbot#2838. Before the
