@@ -6,7 +6,7 @@
 > what needs your attention was spread across several surfaces you had to
 > already know about; it is swept from them so it cannot go stale.
 >
-> generated-at 2026-12-31T23:58:25Z
+> generated-at 2027-01-01T19:28:41Z
 
 **What is here:** things only you can decide · questions written for you ·
 documents waiting for your own words · piles that need triage. **What is
@@ -40,7 +40,7 @@ own WHAT / WHERE / WHY-IT-MATTERS / UNBLOCKS.
 
 **Open (42)**
 
-- **`OQ-SUPERBOT-HELD-DRAFTS-2026-12-31`** — 🟡 OPEN — held SuperBot drafts wait for a supervised release, and four choices.
+- **`OQ-SUPERBOT-HELD-DRAFTS-2026-12-31`** — 🟡 OPEN — the held fixes are released; the role stack and two small choices remain.
 - **`OQ-LOOSE-ENDS-2026-12`** — 🟡 OPEN — three open pull requests and 174 old
 - **`OQ-SUPERBOT-LIVE-PICKS`** — 🟡 OPEN — seven small calls on the live bot; none
 - **`OQ-SUPERBOT-SUCCESSOR-SCOPE`** — 🟡 OPEN — one question decides the successor's

@@ -69,16 +69,18 @@ Master handover + priority order: [PROJECT-CLOSEOUT.md](PROJECT-CLOSEOUT.md) §3
 > the same day — see their notes). Answers given in the sitting come back here
 > as entry updates; the agenda feeds this queue, it does not replace it.
 
-- **`OQ-SUPERBOT-HELD-DRAFTS-2026-12-31` 🟡 OPEN — held SuperBot drafts wait for a supervised release, and four choices.**
-  **WHAT:** merge nothing until a supervised sitting; merging SuperBot deploys the bot. **WHERE:**
-  [superbot#2838](https://github.com/menno420/superbot/issues/2838#issuecomment-8268483586) (heads, order, the one conflict).
-  **HOW:** (1) Release order: independent fixes first (#2975 with #2979, #2969, #2976, #2977, #2981), one at a time with a deploy
-  check; the role stack (#2960–#2965 and successors) stays held. (2) `!warn` needs Manage Roles, the panel's Warn needs Timeout
-  Members: recommended Timeout Members for both. (3) Leaving the server removes a member from a shared adventure for good (#2969):
-  keep or not? (4) A demoted member is now refused Help/Back on protected panels (#2977): keep or not?
-  **WHY-IT-MATTERS:** the fixes include a coin-minting double bet and lost stakes. **UNBLOCKS:** releases.
-  **VERIFIED-NEEDED:** nothing was tried in Discord; before #2961 is released, production needs a read-only look for XP rules
-  without a role id. *Default if unanswered:* everything stays held.
+- **`OQ-SUPERBOT-HELD-DRAFTS-2026-12-31` 🟡 OPEN — the held fixes are released; the role stack and two small choices remain.**
+  He said on 1 January to release everything. Done: [sb#3008](https://github.com/menno420/superbot/pull/3008) and
+  [sb#3009](https://github.com/menno420/superbot/pull/3009). Releasing answered two of the old choices as built: leaving the
+  server removes a member from a shared adventure for good, and a demoted member is refused Help and Back on protected panels.
+  **WHAT:** (1) the role stack (sb#3000) is not released, because it stops removing the previous time tier, which is the
+  default setting: fix that first, then release? (2) `!warn` needs Manage Roles, the panel's Warn needs Timeout Members:
+  recommended Timeout Members for both. (3) Give Codex and GPT sessions the "merge right after review" rule (superbot Q-0292)
+  in a file they load, and remove the two lines that tell them to hold.
+  **WHERE:** [what stays open and why](https://github.com/menno420/superbot/blob/main/.sessions/2027-01-01-release-remaining.md).
+  **HOW:** answer in any superbot session. **WHY-IT-MATTERS:** without (3) the pile grows back. **UNBLOCKS:** the role work.
+  **VERIFIED-NEEDED:** the two releases were not tried in Discord; the list is the newest comment on superbot#2838.
+  *Default if unanswered:* the role stack stays open.
 
 - **`OQ-LOOSE-ENDS-2026-12` 🟡 OPEN — three open pull requests and 174 old
   branches: close and delete them?** (added 2026-12-22.) **WHAT / WHERE:** one

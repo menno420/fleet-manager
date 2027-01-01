@@ -62,7 +62,18 @@ Facts a fresh session needs that the repo will not volunteer
 
 ## Threads
 
-### Thread: overnight verification lane beside GPT's role work — **held drafts, open**, 2026-12-31
+### Thread: the held work released — **sb #3008 and #3009**, 2027-01-01
+
+Owner, live: *"Make sure everything thats not released get released now. And find out why they keep sitting unreleased"*.
+Two releases carry the independent fixes, #3007, #2884 and the dependency updates whose checks passed. Not released:
+the role stack (sb #3000), which stops removing the previous time tier although that is the default setting, the AI
+drafts from before sb #2844, and four dependency updates whose checks fail. Reasons per PR:
+[superbot card](https://github.com/menno420/superbot/blob/main/.sessions/2027-01-01-release-remaining.md).
+
+**Why it piled up:** his rule to merge right after review (superbot Q-0292) is only in `.claude/CLAUDE.md`. Superbot has no
+`AGENTS.md`, and the pages Codex and GPT sessions read tell them to respect holds and that a release needs its own authority.
+
+### Thread: overnight verification lane beside GPT's role work — **released 2027-01-01 in sb #3008, except the role parts**, 2026-12-31
 
 Nine draft PRs, sb #2967, #2969, #2971, #2973, #2975, #2976, #2977, #2979, #2981; none merged, deployed or tried in
 Discord. Heads, integration order, the one conflict (#2973 with #2976) and the open probe findings are in
