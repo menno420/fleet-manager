@@ -79,8 +79,9 @@ Master handover + priority order: [PROJECT-CLOSEOUT.md](PROJECT-CLOSEOUT.md) §3
   in a file they load, and remove the two lines that tell them to hold.
   **WHERE:** [what stays open and why](https://github.com/menno420/superbot/blob/main/.sessions/2027-01-01-release-remaining.md).
   **HOW:** answer in any superbot session. **WHY-IT-MATTERS:** without (3) the pile grows back. **UNBLOCKS:** the role work.
-  **VERIFIED-NEEDED:** the two releases were not tried in Discord; the list is the newest comment on superbot#2838.
-  *Default if unanswered:* the role stack stays open.
+  **VERIFIED-NEEDED:** the two releases were not tried in Discord; the checklist is on superbot#2838. Before the
+  role stack is released, production also needs a read-only look for XP rules without a role id.
+  *Default if unanswered:* the released behaviour stays and the role stack stays open.
 
 - **`OQ-LOOSE-ENDS-2026-12` 🟡 OPEN — three open pull requests and 174 old
   branches: close and delete them?** (added 2026-12-22.) **WHAT / WHERE:** one
