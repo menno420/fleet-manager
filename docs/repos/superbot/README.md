@@ -62,10 +62,10 @@ Facts a fresh session needs that the repo will not volunteer
 
 ## Threads
 
-### Thread: overnight verification lane beside GPT's role work — **held drafts, open**, 2026-12-31
+### Thread: overnight verification lane beside GPT's role work — **mostly released**, 2027-01-01
 
-Nine draft PRs, sb #2967, #2969, #2971, #2973, #2975, #2976, #2977, #2979, #2981; none merged, deployed or tried in
-Discord. Heads, integration order, the one conflict (#2973 with #2976) and the open probe findings are in
+Nine PRs. **1 January: sb #2967, #2969, #2975, #2976, #2977, #2979 and #2981 are live** (sb #3008, `2ab826f5`), not yet
+tried in Discord. #2971 and #2973 are still open; #2973 is also missing from the role release #3000. Heads, integration order, the one conflict (#2973 with #2976) and the open probe findings are in
 [sb #2838](https://github.com/menno420/superbot/issues/2838#issuecomment-8268483586). Owner choices:
 `OQ-SUPERBOT-HELD-DRAFTS-2026-12-31`. A PR whose base is not `main` gets no CI by itself; run `code-quality.yml`
 by `workflow_dispatch` on its branch.
