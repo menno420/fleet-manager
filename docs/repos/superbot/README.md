@@ -62,6 +62,14 @@ Facts a fresh session needs that the repo will not volunteer
 
 ## Threads
 
+### Thread: `!` command menus show in the channel again — **live**, 2027-01-02
+
+Owner, live: *"any and all prefix commands should just open what they are supposed to open in the chat, visible to
+everyone. If you want to hide your commands you can use slash commands"*, with hiding as a toggle, off by default.
+[sb #3018](https://github.com/menno420/superbot/pull/3018) is merged (`2d518199`) and deployed. The toggle is
+`help.private_menus`. The bot owner's cross-server reports keep the button. `!setup` and `/myprofile` were not changed.
+**Keep this when adding a panel:** a `!` command posts publicly unless the server turned the toggle on. Not tried in Discord.
+
 ### Thread: adventure modes and a brainstorm — **live, and waiting for the owner**, 2027-01-01
 
 `/adventuremode` (sb #3012 and #3013) chooses how rough AI stories and pictures may get, for the server or one channel, and lets the
